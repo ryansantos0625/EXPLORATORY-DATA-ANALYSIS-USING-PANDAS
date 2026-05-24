@@ -1,0 +1,2001 @@
+order_id,customer_id,customer_age,customer_gender,product_category,product_price,quantity,payment_method,shipping_city,order_date,delivery_status,total_amount
+10001,6509,39,Male,Beauty,18789.55,4,GCash,Cebu,2026-03-14,Pending,75158.2
+10002,6074,35,Male,Beauty,47540.64,3,Credit Card,Davao,2026-04-25,In Transit,142621.91999999998
+10003,2881,63,Male,Clothing,36626.5,4,Bank Transfer,Manila,2026-02-20,Delivered,146506.0
+10004,1269,49,Female,Home Appliances,29973.06,2,Bank Transfer,Cavite,2026-04-23,Delivered,59946.12
+10005,2630,44,Male,Home Appliances,7885.33,2,GCash,Cebu,2026-05-26,Delivered,15770.66
+10006,5405,45,Male,Books,7884.13,1,Bank Transfer,Cebu,2026-06-20,Delivered,7884.13
+10007,7139,35,Female,Sports,2998.37,5,Bank Transfer,Manila,2026-01-12,In Transit,14991.849999999999
+10008,2574,56,Female,Books,43322.19,4,Maya,Cebu,2026-01-03,In Transit,173288.76
+10009,2695,46,Female,Beauty,30095.64,1,Cash on Delivery,Cavite,2026-04-30,Pending,30095.64
+10010,4258,35,Male,Clothing,35432.82,5,Bank Transfer,Cavite,2026-05-15,Pending,177164.1
+10011,4262,61,Female,Home Appliances,1127.17,4,Maya,Cavite,2026-05-14,Pending,4508.68
+10012,2445,25,Male,Clothing,48498.5,3,Credit Card,Manila,2026-03-23,Cancelled,145495.5
+10013,7263,48,Male,Electronics,41638.89,4,Bank Transfer,Baguio,2026-02-14,Pending,166555.56
+10014,9411,51,Female,Clothing,10695.72,2,Credit Card,Baguio,2026-05-07,In Transit,21391.44
+10015,1052,24,Male,Electronics,9173.07,2,Bank Transfer,Cebu,2026-03-27,Cancelled,18346.14
+10016,6570,53,Male,Books,9251.89,3,GCash,Cavite,2026-04-25,In Transit,27755.67
+10017,8579,35,Male,Books,15281.69,1,Maya,Cebu,2026-06-16,Cancelled,15281.69
+10018,2666,55,Male,Beauty,26285.35,5,Maya,Manila,2026-06-28,Pending,131426.75
+10019,7901,26,Female,Clothing,21654.06,4,GCash,Cebu,2026-01-09,Pending,86616.24
+10020,3785,26,Male,Clothing,14632.33,2,Cash on Delivery,Iloilo,2026-05-31,Pending,29264.66
+10021,1719,63,Female,Electronics,30631.46,1,Maya,Baguio,2026-01-12,Cancelled,30631.46
+10022,9597,25,Male,Books,7060.74,3,Credit Card,Cebu,2026-04-26,In Transit,21182.22
+10023,7855,52,Male,Electronics,14678.02,2,Maya,Cebu,2026-03-29,Delivered,29356.04
+10024,3294,35,Female,Books,18381.46,3,Cash on Delivery,Davao,2026-03-03,In Transit,55144.38
+10025,9263,22,Male,Electronics,22857.89,4,Credit Card,Cebu,2026-04-14,Pending,91431.56
+10026,5482,31,Male,Books,39280.28,5,Credit Card,Iloilo,2026-03-14,Cancelled,196401.4
+10027,1698,45,Male,Electronics,10063.72,2,GCash,Baguio,2026-03-18,Cancelled,20127.44
+10028,8243,47,Male,Books,25760.3,2,Bank Transfer,Davao,2026-02-09,Pending,51520.6
+10029,6918,21,Male,Sports,29661.49,4,GCash,Manila,2026-05-15,Cancelled,118645.96
+10030,1348,56,Male,Electronics,2417.88,1,Bank Transfer,Manila,2026-01-17,Pending,2417.88
+10031,6374,37,Female,Clothing,30416.49,5,GCash,Baguio,2026-04-29,In Transit,152082.45
+10032,8869,42,Female,Beauty,8609.15,2,Bank Transfer,Manila,2026-05-06,Cancelled,17218.3
+10033,1307,45,Female,Sports,3346.07,5,Maya,Iloilo,2026-06-27,Delivered,16730.350000000002
+10034,4416,29,Male,Sports,47449.39,2,Credit Card,Cebu,2026-01-24,Cancelled,94898.78
+10035,5820,19,Male,Electronics,48285.04,5,Bank Transfer,Baguio,2026-01-02,Pending,241425.2
+10036,4558,60,Male,Beauty,40439.03,3,Maya,Davao,2026-04-02,Delivered,121317.09
+10037,5478,31,Female,Clothing,15300.23,2,Cash on Delivery,Cebu,2026-06-10,Pending,30600.46
+10038,7531,39,Male,Sports,4973.84,5,GCash,Manila,2026-05-29,Cancelled,24869.2
+10039,5620,48,Female,Clothing,34243.23,1,Cash on Delivery,Manila,2026-04-27,Delivered,34243.23
+10040,3985,40,Male,Books,22063.61,3,Maya,Davao,2026-02-22,Delivered,66190.83
+10041,9112,37,Male,Beauty,6189.71,3,Cash on Delivery,Iloilo,2026-02-15,Cancelled,18569.13
+10042,9467,55,Male,Home Appliances,24809.33,1,Cash on Delivery,Davao,2026-02-14,Delivered,24809.33
+10043,3547,21,Female,Books,1815.99,5,Maya,Baguio,2026-01-09,In Transit,9079.95
+10044,1336,32,Male,Beauty,45475.09,4,Credit Card,Davao,2026-01-06,Delivered,181900.36
+10045,3979,41,Female,Electronics,13013.12,1,Bank Transfer,Manila,2026-02-20,Delivered,13013.12
+10046,4968,42,Male,Electronics,33159.86,5,GCash,Iloilo,2026-04-29,In Transit,165799.3
+10047,1910,18,Male,Clothing,15654.38,1,Bank Transfer,Iloilo,2026-02-04,Pending,15654.38
+10048,2996,24,Female,Sports,26051.39,1,GCash,Cavite,2026-03-23,Pending,26051.39
+10049,4129,48,Male,Home Appliances,27380.84,2,Bank Transfer,Davao,2026-05-27,In Transit,54761.68
+10050,6447,29,Male,Electronics,9324.24,5,Cash on Delivery,Baguio,2026-01-25,Delivered,46621.2
+10051,7129,59,Male,Beauty,48482.27,4,Credit Card,Manila,2026-05-19,Cancelled,193929.08
+10052,6850,22,Male,Sports,38779.13,2,Cash on Delivery,Cebu,2026-01-17,In Transit,77558.26
+10053,5204,61,Female,Sports,46981.0,1,Credit Card,Iloilo,2026-02-05,Cancelled,46981.0
+10054,8446,59,Female,Beauty,44751.88,1,Maya,Davao,2026-04-06,Pending,44751.88
+10055,9519,55,Male,Sports,29935.21,1,GCash,Cavite,2026-01-21,In Transit,29935.21
+10056,1314,29,Male,Electronics,46101.52,5,GCash,Baguio,2026-01-18,Cancelled,230507.59999999998
+10057,2134,56,Female,Beauty,4515.78,5,Maya,Baguio,2026-05-26,Delivered,22578.899999999998
+10058,5876,35,Male,Beauty,9879.54,2,Bank Transfer,Manila,2026-01-01,In Transit,19759.08
+10059,9102,19,Female,Clothing,2356.84,4,Maya,Iloilo,2026-05-22,Cancelled,9427.36
+10060,9347,27,Male,Home Appliances,16333.98,2,Maya,Manila,2026-05-16,In Transit,32667.96
+10061,6592,32,Female,Clothing,19495.0,3,Credit Card,Cavite,2026-02-20,In Transit,58485.0
+10062,2724,47,Female,Home Appliances,13640.32,1,Maya,Cebu,2026-03-20,Pending,13640.32
+10063,4343,61,Female,Beauty,41454.0,1,GCash,Cebu,2026-06-11,Pending,41454.0
+10064,1886,34,Female,Sports,17901.99,1,Cash on Delivery,Cebu,2026-02-05,Delivered,17901.99
+10065,1721,21,Male,Home Appliances,14118.63,2,Credit Card,Baguio,2026-03-03,Pending,28237.26
+10066,8678,24,Male,Beauty,27180.53,2,Credit Card,Iloilo,2026-05-09,Pending,54361.06
+10067,4357,58,Female,Beauty,7132.12,1,Bank Transfer,Manila,2026-03-26,Pending,7132.12
+10068,1870,48,Female,Clothing,40129.63,2,Cash on Delivery,Manila,2026-02-11,Cancelled,80259.26
+10069,7751,56,Female,Clothing,3820.08,5,Credit Card,Cavite,2026-01-01,In Transit,19100.4
+10070,1497,51,Female,Sports,49345.66,5,Maya,Cebu,2026-02-23,Pending,246728.30000000002
+10071,2756,23,Male,Books,38635.01,2,Credit Card,Iloilo,2026-06-24,Cancelled,77270.02
+10072,2117,55,Female,Electronics,10015.91,1,Credit Card,Iloilo,2026-04-10,In Transit,10015.91
+10073,3828,62,Female,Books,375.55,2,Credit Card,Cavite,2026-02-08,Pending,751.1
+10074,2647,51,Female,Books,40791.53,2,Bank Transfer,Davao,2026-06-07,Pending,81583.06
+10075,7992,61,Female,Sports,35372.18,2,Credit Card,Iloilo,2026-01-07,In Transit,70744.36
+10076,7771,32,Female,Home Appliances,36477.46,3,Credit Card,Iloilo,2026-05-30,Cancelled,109432.38
+10077,1142,31,Female,Sports,38586.39,5,Bank Transfer,Manila,2026-05-01,Cancelled,192931.95
+10078,3761,23,Female,Sports,3794.83,4,Cash on Delivery,Cavite,2026-06-27,Delivered,15179.32
+10079,4435,54,Male,Beauty,17987.44,4,GCash,Iloilo,2026-02-14,In Transit,71949.76
+10080,7622,49,Female,Beauty,5881.87,3,Bank Transfer,Iloilo,2026-03-15,Delivered,17645.61
+10081,8069,20,Female,Beauty,43168.86,2,Bank Transfer,Manila,2026-04-30,Cancelled,86337.72
+10082,5512,20,Female,Electronics,31202.58,3,Credit Card,Iloilo,2026-03-13,Pending,93607.74
+10083,2848,39,Male,Home Appliances,16611.81,3,Credit Card,Manila,2026-05-18,Delivered,49835.43000000001
+10084,3696,39,Male,Home Appliances,3271.56,1,GCash,Davao,2026-05-22,Cancelled,3271.56
+10085,2717,27,Male,Beauty,15618.02,5,Credit Card,Baguio,2026-02-15,Cancelled,78090.1
+10086,4072,20,Female,Books,16326.65,4,Maya,Manila,2026-05-03,Pending,65306.6
+10087,3786,29,Female,Electronics,36507.35,2,Credit Card,Manila,2026-04-28,In Transit,73014.7
+10088,4791,46,Female,Books,31914.12,4,Credit Card,Iloilo,2026-03-16,Cancelled,127656.48
+10089,4871,34,Male,Clothing,44371.92,4,Maya,Manila,2026-01-06,Delivered,177487.68
+10090,2806,24,Female,Home Appliances,23663.52,5,GCash,Cavite,2026-01-21,Pending,118317.6
+10091,2504,30,Male,Home Appliances,6067.75,4,Maya,Cebu,2026-05-27,In Transit,24271.0
+10092,4308,19,Male,Books,35690.91,4,Bank Transfer,Cebu,2026-04-13,In Transit,142763.64
+10093,8117,21,Male,Electronics,38063.17,3,Maya,Davao,2026-03-29,In Transit,114189.51
+10094,6048,27,Male,Home Appliances,28107.73,5,Cash on Delivery,Manila,2026-04-09,Cancelled,140538.65
+10095,9263,56,Male,Books,38571.26,1,Bank Transfer,Cavite,2026-03-03,In Transit,38571.26
+10096,2690,41,Female,Sports,24740.4,2,Credit Card,Iloilo,2026-04-17,Cancelled,49480.8
+10097,4303,34,Female,Sports,26184.37,4,Bank Transfer,Iloilo,2026-03-24,Pending,104737.48
+10098,4113,23,Male,Electronics,21434.3,2,GCash,Baguio,2026-06-01,Pending,42868.6
+10099,8850,36,Female,Books,1368.41,1,GCash,Davao,2026-02-25,In Transit,1368.41
+10100,7416,22,Female,Sports,5483.78,2,Maya,Cavite,2026-06-11,Pending,10967.56
+10101,2504,49,Male,Electronics,1668.32,1,Bank Transfer,Cavite,2026-01-22,Delivered,1668.32
+10102,9924,27,Male,Beauty,31856.88,3,Credit Card,Iloilo,2026-03-09,Delivered,95570.64
+10103,4924,26,Female,Electronics,15786.36,4,GCash,Baguio,2026-01-10,Cancelled,63145.44
+10104,9615,44,Female,Clothing,25477.68,1,Credit Card,Iloilo,2026-03-07,In Transit,25477.68
+10105,5485,30,Female,Beauty,45387.57,2,Cash on Delivery,Baguio,2026-01-08,Cancelled,90775.14
+10106,9100,36,Female,Books,12539.68,4,GCash,Cebu,2026-05-03,Pending,50158.72
+10107,9684,38,Male,Beauty,20578.11,3,Maya,Cavite,2026-02-07,In Transit,61734.33
+10108,1191,41,Female,Beauty,37802.0,4,Cash on Delivery,Cebu,2026-05-03,Cancelled,151208.0
+10109,9690,55,Male,Books,11517.03,1,Bank Transfer,Iloilo,2026-03-03,In Transit,11517.03
+10110,5917,21,Male,Books,3941.3,3,Credit Card,Davao,2026-06-05,In Transit,11823.900000000001
+10111,6831,41,Female,Sports,14558.6,2,GCash,Manila,2026-05-18,Cancelled,29117.2
+10112,5322,52,Female,Clothing,8144.94,3,Cash on Delivery,Davao,2026-02-14,In Transit,24434.82
+10113,7999,20,Female,Books,46491.91,3,Cash on Delivery,Davao,2026-03-06,Pending,139475.73
+10114,8282,21,Male,Home Appliances,40425.21,5,GCash,Manila,2026-03-08,Delivered,202126.05
+10115,2874,54,Male,Home Appliances,31706.85,3,Bank Transfer,Cavite,2026-05-17,Delivered,95120.54999999999
+10116,5763,57,Male,Clothing,43585.88,3,Bank Transfer,Cebu,2026-05-13,In Transit,130757.63999999998
+10117,9464,52,Male,Electronics,40203.24,4,Maya,Cebu,2026-04-16,Delivered,160812.96
+10118,2051,48,Female,Electronics,9409.85,2,Bank Transfer,Cavite,2026-05-18,In Transit,18819.7
+10119,8538,61,Male,Home Appliances,44638.69,4,Maya,Manila,2026-05-20,Cancelled,178554.76
+10120,8411,42,Male,Books,27013.18,4,Cash on Delivery,Baguio,2026-03-23,Pending,108052.72
+10121,7320,57,Female,Clothing,40391.26,1,GCash,Davao,2026-02-27,Delivered,40391.26
+10122,3105,30,Male,Electronics,44814.96,4,Bank Transfer,Iloilo,2026-05-29,Cancelled,179259.84
+10123,1307,21,Male,Electronics,15968.37,5,Maya,Cebu,2026-05-29,Pending,79841.85
+10124,8737,63,Female,Beauty,5591.59,5,Cash on Delivery,Cavite,2026-05-11,Delivered,27957.95
+10125,4359,31,Male,Home Appliances,11473.96,1,Bank Transfer,Iloilo,2026-03-10,Delivered,11473.96
+10126,4176,30,Male,Books,21412.68,2,Credit Card,Manila,2026-03-30,Pending,42825.36
+10127,2251,44,Male,Clothing,40918.94,2,Cash on Delivery,Iloilo,2026-03-05,Cancelled,81837.88
+10128,6366,23,Male,Electronics,43050.46,4,Bank Transfer,Iloilo,2026-06-26,Cancelled,172201.84
+10129,2517,34,Female,Beauty,446.91,4,Cash on Delivery,Davao,2026-03-13,Delivered,1787.64
+10130,7226,53,Male,Home Appliances,25586.29,4,GCash,Manila,2026-01-17,Pending,102345.16
+10131,6305,57,Female,Home Appliances,20928.81,2,GCash,Iloilo,2026-03-14,Cancelled,41857.62
+10132,6869,52,Male,Clothing,11183.18,3,GCash,Cebu,2026-06-09,Pending,33549.54
+10133,9039,34,Female,Electronics,6081.28,5,Credit Card,Manila,2026-03-11,Pending,30406.399999999998
+10134,5891,58,Female,Clothing,16947.0,3,GCash,Cebu,2026-04-23,Delivered,50841.0
+10135,5992,19,Female,Clothing,47151.19,3,Credit Card,Cavite,2026-01-21,Pending,141453.57
+10136,2961,30,Male,Sports,16227.83,2,GCash,Cavite,2026-05-15,Pending,32455.66
+10137,3863,19,Male,Beauty,25987.65,3,Cash on Delivery,Baguio,2026-01-07,In Transit,77962.95000000001
+10138,7603,45,Male,Home Appliances,35180.65,1,Bank Transfer,Cavite,2026-04-21,Pending,35180.65
+10139,5567,60,Female,Sports,18245.12,4,Bank Transfer,Iloilo,2026-01-27,Cancelled,72980.48
+10140,7513,43,Male,Books,48591.93,1,GCash,Manila,2026-01-08,Delivered,48591.93
+10141,5005,39,Male,Home Appliances,48126.12,5,Bank Transfer,Cavite,2026-01-28,Delivered,240630.6
+10142,1183,64,Male,Home Appliances,12663.94,4,GCash,Cebu,2026-02-16,Pending,50655.76
+10143,8755,60,Male,Beauty,24912.7,3,GCash,Iloilo,2026-03-27,Pending,74738.1
+10144,4358,20,Female,Books,15113.83,5,Maya,Cavite,2026-01-10,Cancelled,75569.15
+10145,7615,52,Female,Electronics,14313.54,4,Maya,Davao,2026-04-24,In Transit,57254.16
+10146,7797,29,Male,Books,1940.66,3,Maya,Cebu,2026-02-02,Delivered,5821.9800000000005
+10147,9728,41,Male,Electronics,30517.26,1,Credit Card,Cebu,2026-05-15,In Transit,30517.26
+10148,8678,22,Male,Books,25183.68,4,Maya,Baguio,2026-05-11,Cancelled,100734.72
+10149,6698,37,Female,Clothing,2668.79,3,GCash,Davao,2026-01-14,Delivered,8006.37
+10150,2273,56,Male,Books,14004.46,1,Cash on Delivery,Baguio,2026-06-21,Cancelled,14004.46
+10151,7653,56,Female,Sports,45422.47,5,Maya,Cavite,2026-02-15,Pending,227112.35
+10152,2096,30,Female,Sports,12054.14,5,Maya,Davao,2026-03-02,Cancelled,60270.7
+10153,9002,58,Male,Beauty,7330.25,5,Cash on Delivery,Cebu,2026-06-13,Pending,36651.25
+10154,5247,62,Male,Electronics,24523.69,5,GCash,Baguio,2026-01-13,In Transit,122618.45
+10155,6314,29,Male,Home Appliances,49283.96,2,Credit Card,Iloilo,2026-01-16,Delivered,98567.92
+10156,4354,30,Female,Beauty,12178.56,4,Maya,Davao,2026-05-13,Delivered,48714.24
+10157,1270,27,Female,Sports,33639.56,4,Cash on Delivery,Cebu,2026-02-07,In Transit,134558.24
+10158,2186,50,Male,Sports,38104.82,2,GCash,Manila,2026-06-27,Pending,76209.64
+10159,7305,57,Female,Electronics,11958.11,3,Bank Transfer,Davao,2026-02-07,Delivered,35874.33
+10160,3398,33,Male,Sports,36438.0,3,Credit Card,Davao,2026-04-13,Cancelled,109314.0
+10161,7995,62,Male,Sports,18452.38,5,Cash on Delivery,Cavite,2026-02-25,Pending,92261.90000000001
+10162,8299,52,Female,Electronics,31652.06,1,Cash on Delivery,Iloilo,2026-03-04,Delivered,31652.06
+10163,5182,20,Female,Sports,31713.13,3,Cash on Delivery,Cavite,2026-04-30,Cancelled,95139.39
+10164,3230,22,Female,Home Appliances,26835.16,1,Maya,Davao,2026-02-17,Cancelled,26835.16
+10165,7511,43,Female,Clothing,4605.46,4,Bank Transfer,Davao,2026-04-15,Delivered,18421.84
+10166,1128,28,Male,Beauty,41781.59,1,Credit Card,Iloilo,2026-02-28,In Transit,41781.59
+10167,4672,24,Male,Home Appliances,16106.93,4,GCash,Iloilo,2026-03-18,In Transit,64427.72
+10168,5765,27,Male,Home Appliances,9407.27,2,GCash,Baguio,2026-06-21,Delivered,18814.54
+10169,4970,59,Female,Clothing,2134.68,2,Bank Transfer,Cebu,2026-05-07,Cancelled,4269.36
+10170,8545,51,Male,Beauty,29585.56,5,Cash on Delivery,Cebu,2026-02-24,In Transit,147927.80000000002
+10171,6552,20,Female,Home Appliances,33910.46,3,Cash on Delivery,Baguio,2026-02-24,In Transit,101731.38
+10172,1627,25,Female,Sports,927.73,5,Cash on Delivery,Cebu,2026-05-09,In Transit,4638.65
+10173,7589,48,Female,Clothing,25653.44,4,Cash on Delivery,Davao,2026-05-16,Pending,102613.76
+10174,3044,28,Male,Beauty,11402.14,5,Cash on Delivery,Baguio,2026-05-07,In Transit,57010.7
+10175,3341,62,Female,Books,32294.12,1,Bank Transfer,Baguio,2026-05-12,Delivered,32294.12
+10176,6884,24,Female,Electronics,8800.88,4,Maya,Cebu,2026-03-26,Delivered,35203.52
+10177,9185,62,Female,Sports,34577.79,2,Credit Card,Manila,2026-04-25,Pending,69155.58
+10178,1249,19,Female,Clothing,19398.09,3,Cash on Delivery,Cebu,2026-02-27,Pending,58194.270000000004
+10179,3925,23,Female,Electronics,46842.83,4,Maya,Cavite,2026-02-06,Delivered,187371.32
+10180,6043,58,Female,Books,6962.3,4,GCash,Manila,2026-02-18,Pending,27849.2
+10181,1974,49,Female,Home Appliances,17119.21,1,Bank Transfer,Baguio,2026-03-08,In Transit,17119.21
+10182,8192,37,Female,Home Appliances,5762.33,3,Maya,Manila,2026-01-19,Cancelled,17286.989999999998
+10183,3672,51,Female,Beauty,46242.21,2,Cash on Delivery,Davao,2026-05-09,Cancelled,92484.42
+10184,8279,33,Female,Clothing,43879.23,4,Cash on Delivery,Iloilo,2026-01-29,Cancelled,175516.92
+10185,8531,42,Female,Clothing,12971.29,4,Cash on Delivery,Manila,2026-03-28,Delivered,51885.16
+10186,9662,29,Female,Beauty,33033.2,1,Maya,Cavite,2026-02-02,Pending,33033.2
+10187,2987,24,Male,Electronics,40879.39,5,Cash on Delivery,Iloilo,2026-04-29,Cancelled,204396.95
+10188,1090,56,Male,Home Appliances,27804.52,2,Maya,Davao,2026-06-29,In Transit,55609.04
+10189,9721,34,Female,Home Appliances,26529.56,3,Cash on Delivery,Cavite,2026-06-18,In Transit,79588.68000000001
+10190,5059,62,Female,Clothing,12168.43,4,GCash,Iloilo,2026-05-31,In Transit,48673.72
+10191,3773,28,Female,Clothing,4745.83,4,GCash,Davao,2026-05-13,Pending,18983.32
+10192,9383,23,Male,Beauty,44871.07,2,Credit Card,Iloilo,2026-03-12,Cancelled,89742.14
+10193,8409,40,Male,Books,45030.86,5,Cash on Delivery,Iloilo,2026-05-14,In Transit,225154.3
+10194,5440,44,Male,Electronics,31691.76,4,Cash on Delivery,Cebu,2026-06-26,Pending,126767.04
+10195,8347,63,Female,Sports,17017.59,2,Maya,Cavite,2026-01-22,In Transit,34035.18
+10196,2008,23,Female,Books,17525.56,1,Maya,Cavite,2026-03-18,Cancelled,17525.56
+10197,4783,55,Female,Books,36325.19,5,Cash on Delivery,Manila,2026-01-04,Cancelled,181625.95
+10198,7646,19,Female,Clothing,44865.8,3,Credit Card,Cavite,2026-03-13,Cancelled,134597.40000000002
+10199,5298,39,Male,Clothing,44365.61,4,Cash on Delivery,Cavite,2026-06-14,Cancelled,177462.44
+10200,5668,37,Female,Clothing,39015.79,2,Maya,Iloilo,2026-06-08,Cancelled,78031.58
+10201,5287,42,Male,Books,32137.38,1,Cash on Delivery,Baguio,2026-06-14,In Transit,32137.38
+10202,3052,32,Male,Electronics,4298.58,3,Maya,Cebu,2026-05-08,Cancelled,12895.74
+10203,7009,46,Female,Clothing,8165.27,2,Cash on Delivery,Manila,2026-02-14,In Transit,16330.54
+10204,2716,25,Male,Home Appliances,44937.85,2,Bank Transfer,Cebu,2026-05-16,Cancelled,89875.7
+10205,1310,54,Male,Electronics,30360.81,3,Maya,Manila,2026-06-17,In Transit,91082.43000000001
+10206,5538,50,Male,Home Appliances,558.93,1,Credit Card,Davao,2026-04-03,Cancelled,558.93
+10207,2260,39,Male,Electronics,5163.43,1,Bank Transfer,Iloilo,2026-01-05,In Transit,5163.43
+10208,4932,64,Female,Clothing,33208.74,5,Cash on Delivery,Cavite,2026-06-05,Cancelled,166043.69999999998
+10209,1584,22,Female,Sports,352.57,4,Maya,Cavite,2026-04-14,Pending,1410.28
+10210,8616,56,Male,Beauty,8124.32,3,Bank Transfer,Baguio,2026-03-22,In Transit,24372.96
+10211,9551,35,Female,Clothing,27481.82,3,Credit Card,Cebu,2026-03-28,Pending,82445.45999999999
+10212,3866,55,Male,Books,34625.57,3,Maya,Cebu,2026-05-17,In Transit,103876.70999999999
+10213,6898,54,Female,Sports,32632.87,1,Bank Transfer,Cebu,2026-05-10,In Transit,32632.87
+10214,3011,47,Female,Books,11291.04,4,Bank Transfer,Cavite,2026-03-04,In Transit,45164.16
+10215,7251,48,Female,Electronics,35637.74,5,Bank Transfer,Cebu,2026-02-20,Delivered,178188.69999999998
+10216,5939,27,Female,Books,11938.73,2,GCash,Iloilo,2026-04-26,Cancelled,23877.46
+10217,5006,32,Female,Sports,16337.44,2,Cash on Delivery,Manila,2026-04-23,Pending,32674.88
+10218,2625,59,Male,Sports,37349.92,3,Maya,Cavite,2026-01-31,Pending,112049.76
+10219,1890,61,Female,Clothing,32516.68,4,Maya,Iloilo,2026-01-07,In Transit,130066.72
+10220,7078,35,Male,Home Appliances,42476.25,1,Maya,Davao,2026-06-07,Pending,42476.25
+10221,8036,40,Male,Clothing,32914.88,4,Bank Transfer,Iloilo,2026-01-03,Pending,131659.52
+10222,9923,50,Female,Electronics,28458.6,4,Cash on Delivery,Iloilo,2026-02-20,Pending,113834.4
+10223,4961,33,Male,Books,4774.37,1,Credit Card,Davao,2026-02-25,Pending,4774.37
+10224,3504,55,Female,Home Appliances,18449.02,3,Maya,Iloilo,2026-03-14,Delivered,55347.06
+10225,9806,52,Male,Beauty,13333.6,4,Cash on Delivery,Manila,2026-01-10,In Transit,53334.4
+10226,4806,51,Male,Sports,12275.08,2,Cash on Delivery,Cavite,2026-03-02,Pending,24550.16
+10227,7100,45,Female,Home Appliances,48653.23,1,GCash,Baguio,2026-02-19,Delivered,48653.23
+10228,2719,19,Female,Home Appliances,19715.58,5,Maya,Davao,2026-05-02,Delivered,98577.90000000001
+10229,7686,47,Female,Clothing,44613.12,3,Bank Transfer,Cavite,2026-06-24,In Transit,133839.36000000002
+10230,2587,30,Female,Beauty,31593.82,1,Cash on Delivery,Cebu,2026-01-01,Cancelled,31593.82
+10231,8000,58,Male,Sports,39761.08,5,Cash on Delivery,Manila,2026-02-07,Cancelled,198805.40000000002
+10232,1896,33,Female,Electronics,25181.59,5,Credit Card,Baguio,2026-03-20,Cancelled,125907.95
+10233,6558,22,Male,Electronics,28887.5,4,GCash,Manila,2026-03-30,Pending,115550.0
+10234,9469,45,Male,Home Appliances,24676.63,4,Cash on Delivery,Manila,2026-03-23,In Transit,98706.52
+10235,5647,56,Male,Home Appliances,9842.63,4,Cash on Delivery,Cebu,2026-03-08,Cancelled,39370.52
+10236,3432,62,Male,Books,36150.36,1,Bank Transfer,Baguio,2026-01-17,Pending,36150.36
+10237,4904,37,Male,Beauty,14110.54,1,Bank Transfer,Manila,2026-05-07,In Transit,14110.54
+10238,7837,41,Male,Sports,1313.37,3,Credit Card,Cebu,2026-04-22,Pending,3940.1099999999997
+10239,2449,44,Female,Home Appliances,32309.07,4,Credit Card,Davao,2026-05-16,Cancelled,129236.28
+10240,5500,47,Male,Books,8937.82,5,Credit Card,Cebu,2026-03-01,Cancelled,44689.1
+10241,6454,62,Male,Beauty,47028.88,2,Bank Transfer,Iloilo,2026-02-09,Delivered,94057.76
+10242,5117,44,Male,Sports,47701.04,3,Bank Transfer,Cavite,2026-03-30,Delivered,143103.12
+10243,9869,43,Female,Electronics,45751.73,1,GCash,Cebu,2026-02-10,In Transit,45751.73
+10244,3028,24,Female,Books,18570.92,3,Maya,Cebu,2026-05-20,Pending,55712.759999999995
+10245,7845,59,Male,Beauty,871.29,3,Maya,Cebu,2026-04-25,Pending,2613.87
+10246,4758,64,Female,Books,46423.1,3,GCash,Manila,2026-04-10,Cancelled,139269.3
+10247,6904,55,Male,Home Appliances,21466.39,3,Maya,Baguio,2026-04-27,Cancelled,64399.17
+10248,5624,22,Female,Clothing,48336.08,2,Bank Transfer,Cebu,2026-03-30,In Transit,96672.16
+10249,9848,40,Male,Electronics,48184.64,4,Maya,Cebu,2026-04-03,Delivered,192738.56
+10250,1165,45,Female,Home Appliances,42665.17,5,Bank Transfer,Iloilo,2026-05-19,Cancelled,213325.84999999998
+10251,5591,51,Female,Home Appliances,14793.0,3,GCash,Iloilo,2026-03-01,Pending,44379.0
+10252,1589,32,Female,Beauty,19316.38,3,Credit Card,Davao,2026-03-09,Cancelled,57949.14
+10253,5524,49,Male,Books,42571.72,3,GCash,Davao,2026-03-19,Delivered,127715.16
+10254,3821,43,Male,Electronics,15914.41,4,Maya,Iloilo,2026-02-15,Pending,63657.64
+10255,7509,48,Male,Home Appliances,8557.69,1,Bank Transfer,Baguio,2026-02-07,Delivered,8557.69
+10256,8693,36,Female,Beauty,27884.38,1,Maya,Davao,2026-01-17,In Transit,27884.38
+10257,1071,26,Female,Electronics,46814.12,2,Maya,Cavite,2026-03-07,In Transit,93628.24
+10258,4580,46,Male,Books,34831.89,1,Credit Card,Cavite,2026-02-05,Delivered,34831.89
+10259,8962,56,Female,Home Appliances,28546.05,3,Maya,Baguio,2026-03-15,Pending,85638.15
+10260,1268,21,Male,Sports,4949.11,3,Credit Card,Iloilo,2026-01-07,Delivered,14847.329999999998
+10261,3462,20,Male,Home Appliances,30788.86,3,Bank Transfer,Davao,2026-01-16,Cancelled,92366.58
+10262,2015,46,Male,Home Appliances,49503.69,2,Bank Transfer,Cebu,2026-01-14,Cancelled,99007.38
+10263,8984,28,Male,Electronics,7090.19,3,Credit Card,Iloilo,2026-03-21,Delivered,21270.57
+10264,1406,50,Female,Electronics,25964.65,1,GCash,Davao,2026-01-25,Cancelled,25964.65
+10265,8384,55,Female,Electronics,43880.92,4,Bank Transfer,Baguio,2026-04-15,Delivered,175523.68
+10266,7049,28,Female,Electronics,37064.35,4,GCash,Cavite,2026-01-04,Cancelled,148257.4
+10267,7169,44,Male,Beauty,34881.09,5,Bank Transfer,Baguio,2026-06-06,Delivered,174405.44999999998
+10268,8982,50,Female,Clothing,35153.96,1,Bank Transfer,Davao,2026-05-07,Cancelled,35153.96
+10269,1985,38,Male,Beauty,18038.61,3,Cash on Delivery,Baguio,2026-02-25,Pending,54115.83
+10270,5485,56,Male,Home Appliances,14750.23,4,Maya,Davao,2026-01-06,Pending,59000.92
+10271,9901,48,Male,Beauty,40487.12,1,Maya,Davao,2026-05-09,Cancelled,40487.12
+10272,3618,55,Male,Books,40524.66,4,GCash,Baguio,2026-06-16,Delivered,162098.64
+10273,7289,63,Male,Sports,43366.91,3,Maya,Manila,2026-05-09,Cancelled,130100.73000000001
+10274,7928,19,Male,Electronics,45670.7,4,GCash,Cebu,2026-04-25,In Transit,182682.8
+10275,6368,44,Female,Books,25615.99,5,Bank Transfer,Iloilo,2026-02-26,In Transit,128079.95000000001
+10276,5621,53,Female,Sports,25125.66,5,Cash on Delivery,Cavite,2026-03-06,Delivered,125628.3
+10277,8566,28,Female,Books,39934.93,4,Cash on Delivery,Cebu,2026-03-06,Cancelled,159739.72
+10278,5670,64,Female,Home Appliances,32533.2,1,Bank Transfer,Iloilo,2026-04-13,Cancelled,32533.2
+10279,8658,35,Male,Electronics,35128.15,1,Credit Card,Iloilo,2026-01-21,Pending,35128.15
+10280,2003,18,Male,Books,39810.05,1,Credit Card,Cavite,2026-06-07,Delivered,39810.05
+10281,8504,52,Female,Home Appliances,44511.27,4,Maya,Cebu,2026-02-02,In Transit,178045.08
+10282,3466,52,Female,Electronics,16965.96,1,GCash,Cavite,2026-06-25,In Transit,16965.96
+10283,2939,48,Female,Clothing,18841.59,3,Cash on Delivery,Davao,2026-01-22,Delivered,56524.770000000004
+10284,2635,45,Female,Home Appliances,4789.7,5,Maya,Cavite,2026-04-20,In Transit,23948.5
+10285,9095,56,Female,Beauty,28956.18,3,Bank Transfer,Baguio,2026-01-04,Delivered,86868.54000000001
+10286,7265,18,Female,Electronics,1893.52,1,Cash on Delivery,Manila,2026-06-21,In Transit,1893.52
+10287,2895,42,Female,Books,23333.34,3,GCash,Manila,2026-05-20,In Transit,70000.02
+10288,7524,60,Female,Sports,27177.97,1,GCash,Manila,2026-03-15,Delivered,27177.97
+10289,2073,55,Male,Books,14398.41,4,Credit Card,Cebu,2026-04-29,Delivered,57593.64
+10290,6184,37,Male,Beauty,29582.58,3,Maya,Cebu,2026-06-29,In Transit,88747.74
+10291,3402,20,Male,Beauty,1621.96,4,Bank Transfer,Davao,2026-04-03,In Transit,6487.84
+10292,5895,19,Male,Books,1963.67,4,Cash on Delivery,Manila,2026-03-06,Pending,7854.68
+10293,8331,35,Female,Sports,41147.77,2,GCash,Davao,2026-03-06,Cancelled,82295.54
+10294,2956,61,Male,Electronics,18073.51,1,Cash on Delivery,Manila,2026-01-10,Delivered,18073.51
+10295,8023,27,Female,Home Appliances,6440.32,5,Bank Transfer,Cebu,2026-05-26,Delivered,32201.6
+10296,4907,22,Male,Beauty,26159.94,1,Cash on Delivery,Baguio,2026-02-16,Cancelled,26159.94
+10297,1807,26,Female,Beauty,38522.68,5,Maya,Baguio,2026-03-07,Pending,192613.4
+10298,9378,19,Female,Beauty,10869.47,1,Credit Card,Baguio,2026-02-18,In Transit,10869.47
+10299,5827,51,Male,Sports,31182.23,4,Cash on Delivery,Cavite,2026-01-22,In Transit,124728.92
+10300,5524,55,Male,Clothing,4358.84,3,Credit Card,Baguio,2026-03-27,Pending,13076.52
+10301,3284,48,Female,Sports,2678.92,3,Bank Transfer,Iloilo,2026-01-26,Pending,8036.76
+10302,6313,27,Female,Electronics,26614.6,2,Credit Card,Manila,2026-05-17,Cancelled,53229.2
+10303,1757,29,Female,Electronics,27077.69,5,Cash on Delivery,Baguio,2026-05-29,Cancelled,135388.44999999998
+10304,5887,53,Male,Electronics,31907.75,5,Cash on Delivery,Iloilo,2026-04-05,In Transit,159538.75
+10305,4854,38,Male,Electronics,36331.96,5,GCash,Iloilo,2026-04-17,Pending,181659.8
+10306,4558,64,Female,Electronics,48795.02,4,Cash on Delivery,Iloilo,2026-05-14,Pending,195180.08
+10307,1961,23,Male,Books,25863.39,5,Credit Card,Davao,2026-01-14,In Transit,129316.95
+10308,4847,20,Female,Beauty,16215.53,3,GCash,Davao,2026-06-10,In Transit,48646.590000000004
+10309,7726,27,Male,Sports,39779.79,4,Cash on Delivery,Iloilo,2026-03-12,In Transit,159119.16
+10310,4575,22,Male,Books,13614.53,1,Cash on Delivery,Cavite,2026-06-01,In Transit,13614.53
+10311,3418,63,Male,Sports,22004.67,5,Bank Transfer,Baguio,2026-03-16,In Transit,110023.34999999999
+10312,5198,43,Male,Clothing,4014.97,5,GCash,Manila,2026-04-30,Cancelled,20074.85
+10313,2001,38,Male,Home Appliances,1365.0,1,Bank Transfer,Cavite,2026-04-22,In Transit,1365.0
+10314,6244,62,Female,Beauty,48136.16,5,Bank Transfer,Cebu,2026-02-20,Pending,240680.80000000002
+10315,8119,43,Female,Clothing,41815.41,1,Bank Transfer,Davao,2026-05-10,Delivered,41815.41
+10316,5066,55,Male,Books,34829.11,4,Maya,Baguio,2026-05-23,Cancelled,139316.44
+10317,3845,61,Female,Home Appliances,20506.75,3,Bank Transfer,Baguio,2026-06-12,Pending,61520.25
+10318,9849,43,Female,Clothing,8747.39,1,Credit Card,Cebu,2026-02-05,Delivered,8747.39
+10319,6316,25,Male,Sports,7906.21,2,Cash on Delivery,Cebu,2026-04-28,Cancelled,15812.42
+10320,1422,22,Female,Home Appliances,12587.12,1,Maya,Baguio,2026-06-16,In Transit,12587.12
+10321,7715,32,Male,Sports,27506.41,5,Bank Transfer,Cebu,2026-01-04,Cancelled,137532.05
+10322,5266,33,Female,Clothing,35758.34,4,Cash on Delivery,Baguio,2026-01-06,In Transit,143033.36
+10323,8549,18,Female,Books,33043.85,4,GCash,Cavite,2026-06-07,In Transit,132175.4
+10324,7316,33,Female,Sports,14068.7,1,GCash,Cebu,2026-04-20,In Transit,14068.7
+10325,3710,54,Female,Home Appliances,47747.78,3,Cash on Delivery,Cavite,2026-04-09,Delivered,143243.34
+10326,9644,20,Female,Clothing,36921.06,2,Credit Card,Cavite,2026-05-02,Cancelled,73842.12
+10327,9069,64,Female,Sports,27762.27,4,Cash on Delivery,Cebu,2026-04-27,In Transit,111049.08
+10328,2657,48,Female,Books,30624.87,5,Cash on Delivery,Baguio,2026-04-06,Pending,153124.35
+10329,3541,30,Male,Beauty,21038.04,5,Maya,Iloilo,2026-03-08,Cancelled,105190.20000000001
+10330,7763,33,Male,Books,12461.78,3,GCash,Baguio,2026-04-30,Pending,37385.340000000004
+10331,4075,60,Male,Books,17863.04,4,GCash,Manila,2026-01-15,Delivered,71452.16
+10332,4164,38,Male,Beauty,37916.52,1,Bank Transfer,Cebu,2026-01-17,Delivered,37916.52
+10333,3053,19,Female,Books,818.24,5,Cash on Delivery,Davao,2026-01-18,Cancelled,4091.2
+10334,9479,44,Female,Beauty,5892.02,3,Cash on Delivery,Cebu,2026-04-25,Delivered,17676.06
+10335,6737,55,Female,Beauty,2395.53,4,Credit Card,Manila,2026-05-27,Delivered,9582.12
+10336,4217,43,Male,Sports,2132.37,4,GCash,Cavite,2026-03-17,Cancelled,8529.48
+10337,2447,55,Male,Sports,42787.48,4,Credit Card,Davao,2026-03-29,Pending,171149.92
+10338,7009,63,Male,Beauty,35212.53,4,Maya,Davao,2026-06-01,In Transit,140850.12
+10339,1607,42,Female,Clothing,23761.27,4,Bank Transfer,Baguio,2026-04-01,Cancelled,95045.08
+10340,5552,28,Male,Home Appliances,4981.92,5,Credit Card,Iloilo,2026-02-17,Cancelled,24909.6
+10341,2764,25,Female,Clothing,24631.63,3,GCash,Baguio,2026-06-07,In Transit,73894.89
+10342,3671,25,Male,Beauty,23726.24,4,Maya,Davao,2026-01-15,Pending,94904.96
+10343,7519,50,Female,Home Appliances,8742.77,2,Cash on Delivery,Davao,2026-06-24,In Transit,17485.54
+10344,4962,24,Male,Sports,21749.2,2,Maya,Iloilo,2026-05-03,In Transit,43498.4
+10345,4177,55,Female,Home Appliances,19985.39,3,Credit Card,Cebu,2026-05-07,Pending,59956.17
+10346,4722,38,Male,Beauty,30830.92,1,GCash,Iloilo,2026-06-21,Pending,30830.92
+10347,5906,25,Male,Sports,31791.17,1,Credit Card,Cavite,2026-04-08,In Transit,31791.17
+10348,8263,38,Female,Home Appliances,2360.67,1,Cash on Delivery,Baguio,2026-06-04,In Transit,2360.67
+10349,6054,37,Female,Home Appliances,18793.17,2,Cash on Delivery,Cebu,2026-03-25,Cancelled,37586.34
+10350,1808,25,Male,Clothing,31330.41,1,GCash,Baguio,2026-02-10,Pending,31330.41
+10351,1725,63,Female,Home Appliances,25206.5,5,Bank Transfer,Iloilo,2026-04-06,Delivered,126032.5
+10352,8701,48,Male,Beauty,42838.84,4,Maya,Cebu,2026-03-09,Pending,171355.36
+10353,2216,46,Female,Electronics,32968.81,2,Maya,Iloilo,2026-01-05,In Transit,65937.62
+10354,5051,26,Male,Electronics,8230.43,3,Cash on Delivery,Cavite,2026-02-22,In Transit,24691.29
+10355,3197,32,Female,Electronics,3621.38,3,Credit Card,Manila,2026-05-02,In Transit,10864.14
+10356,3806,47,Male,Beauty,32156.72,4,Credit Card,Davao,2026-05-16,In Transit,128626.88
+10357,9970,43,Male,Electronics,1422.91,2,Bank Transfer,Cebu,2026-01-22,Delivered,2845.82
+10358,1972,27,Male,Clothing,29330.2,1,Credit Card,Davao,2026-04-16,Pending,29330.2
+10359,6634,46,Female,Beauty,47017.49,1,Maya,Manila,2026-01-07,Delivered,47017.49
+10360,8483,33,Male,Sports,28816.16,5,Credit Card,Cebu,2026-05-30,Delivered,144080.8
+10361,3123,53,Female,Beauty,19469.68,5,Bank Transfer,Davao,2026-02-15,In Transit,97348.4
+10362,9790,37,Female,Beauty,32200.08,1,Maya,Davao,2026-01-30,Delivered,32200.08
+10363,1224,62,Female,Home Appliances,22966.82,3,Credit Card,Cebu,2026-05-06,In Transit,68900.45999999999
+10364,2814,54,Male,Home Appliances,27326.28,3,Maya,Davao,2026-04-11,In Transit,81978.84
+10365,2106,39,Female,Home Appliances,47079.09,5,Cash on Delivery,Davao,2026-05-24,In Transit,235395.44999999998
+10366,1124,24,Female,Books,19366.52,4,Cash on Delivery,Cebu,2026-03-20,Delivered,77466.08
+10367,4246,40,Female,Clothing,48063.41,1,Cash on Delivery,Davao,2026-05-13,In Transit,48063.41
+10368,3931,58,Male,Beauty,45277.0,5,Credit Card,Davao,2026-03-08,Delivered,226385.0
+10369,3971,57,Female,Beauty,9869.98,5,Bank Transfer,Baguio,2026-01-23,Pending,49349.899999999994
+10370,3017,46,Female,Home Appliances,3561.13,1,Maya,Cavite,2026-03-15,In Transit,3561.13
+10371,8415,33,Female,Beauty,5128.82,1,GCash,Baguio,2026-01-05,Cancelled,5128.82
+10372,3415,55,Female,Sports,1009.27,3,Cash on Delivery,Manila,2026-05-31,Cancelled,3027.81
+10373,4096,45,Male,Beauty,4812.7,4,Cash on Delivery,Baguio,2026-03-23,Cancelled,19250.8
+10374,2609,55,Male,Electronics,34182.04,4,GCash,Baguio,2026-01-25,Cancelled,136728.16
+10375,1717,48,Female,Sports,3652.31,1,GCash,Manila,2026-01-08,Cancelled,3652.31
+10376,4561,31,Female,Sports,16016.88,2,Credit Card,Davao,2026-05-29,Delivered,32033.76
+10377,7782,50,Female,Beauty,42259.28,5,Maya,Davao,2026-01-02,Pending,211296.4
+10378,2048,26,Female,Books,1261.27,5,Cash on Delivery,Baguio,2026-01-22,Delivered,6306.35
+10379,9307,44,Male,Home Appliances,40741.98,1,Bank Transfer,Manila,2026-03-13,In Transit,40741.98
+10380,8905,41,Male,Clothing,14164.55,2,Credit Card,Davao,2026-03-28,Pending,28329.1
+10381,6578,30,Male,Clothing,5996.42,3,Credit Card,Iloilo,2026-03-13,Pending,17989.260000000002
+10382,2620,43,Male,Electronics,34867.18,1,Bank Transfer,Cebu,2026-03-09,Pending,34867.18
+10383,7548,46,Female,Clothing,31484.25,1,Bank Transfer,Cebu,2026-03-05,Pending,31484.25
+10384,8381,60,Female,Clothing,43885.85,5,Bank Transfer,Cavite,2026-04-04,Cancelled,219429.25
+10385,5780,45,Male,Home Appliances,36780.05,1,GCash,Cebu,2026-01-19,In Transit,36780.05
+10386,4792,45,Male,Home Appliances,40193.7,1,Cash on Delivery,Baguio,2026-05-08,Pending,40193.7
+10387,3941,25,Female,Books,14173.53,1,GCash,Cebu,2026-03-28,Pending,14173.53
+10388,6695,40,Female,Electronics,8954.23,5,Cash on Delivery,Cebu,2026-03-23,Cancelled,44771.149999999994
+10389,7401,46,Female,Clothing,37555.68,3,GCash,Iloilo,2026-03-28,Delivered,112667.04000000001
+10390,7197,22,Female,Books,40361.05,3,Maya,Davao,2026-04-07,Delivered,121083.15000000001
+10391,6450,59,Female,Electronics,49526.21,1,Cash on Delivery,Iloilo,2026-02-21,Delivered,49526.21
+10392,9975,24,Male,Sports,20689.62,5,Credit Card,Baguio,2026-06-24,In Transit,103448.09999999999
+10393,9432,59,Male,Clothing,18663.7,3,Cash on Delivery,Cebu,2026-03-23,Delivered,55991.100000000006
+10394,6874,53,Female,Clothing,38843.01,3,Cash on Delivery,Davao,2026-06-21,Pending,116529.03
+10395,2553,58,Female,Home Appliances,17106.1,3,Cash on Delivery,Cavite,2026-04-07,Cancelled,51318.299999999996
+10396,2012,44,Male,Beauty,46544.79,5,Maya,Cavite,2026-05-15,Cancelled,232723.95
+10397,9378,63,Female,Electronics,42934.8,5,GCash,Cebu,2026-04-25,Delivered,214674.0
+10398,2881,19,Male,Clothing,21506.8,1,Credit Card,Cebu,2026-04-02,Cancelled,21506.8
+10399,7799,42,Male,Electronics,37568.47,4,GCash,Cavite,2026-01-01,Pending,150273.88
+10400,5586,26,Male,Books,37751.69,3,GCash,Cavite,2026-03-04,Delivered,113255.07
+10401,9622,44,Male,Books,5245.88,4,Bank Transfer,Baguio,2026-06-16,Pending,20983.52
+10402,9430,18,Female,Beauty,45137.39,5,Maya,Cebu,2026-01-19,In Transit,225686.95
+10403,7447,40,Female,Clothing,25312.09,5,Bank Transfer,Cavite,2026-01-31,Pending,126560.45
+10404,3345,27,Male,Home Appliances,41340.23,5,Maya,Manila,2026-03-18,Pending,206701.15000000002
+10405,1075,59,Female,Clothing,16070.48,4,GCash,Cavite,2026-05-01,Pending,64281.92
+10406,6877,42,Female,Electronics,44786.61,5,GCash,Davao,2026-01-24,Pending,223933.05
+10407,7785,20,Female,Sports,19521.16,1,Maya,Davao,2026-03-10,In Transit,19521.16
+10408,5922,23,Female,Books,640.8,5,GCash,Manila,2026-06-10,Delivered,3204.0
+10409,9090,23,Male,Electronics,45278.56,2,GCash,Baguio,2026-02-28,Pending,90557.12
+10410,3330,19,Female,Beauty,4655.21,4,Credit Card,Cebu,2026-04-24,Delivered,18620.84
+10411,5686,35,Male,Books,16033.75,2,Bank Transfer,Cebu,2026-06-10,Cancelled,32067.5
+10412,2902,40,Male,Home Appliances,47508.09,5,Bank Transfer,Cavite,2026-06-09,Pending,237540.44999999998
+10413,5670,19,Female,Books,47535.3,1,Bank Transfer,Davao,2026-04-11,Pending,47535.3
+10414,8143,29,Male,Sports,28714.55,3,Cash on Delivery,Baguio,2026-06-18,Cancelled,86143.65
+10415,3059,39,Female,Clothing,31628.68,5,Credit Card,Baguio,2026-01-12,Delivered,158143.4
+10416,1140,54,Female,Sports,22477.43,1,Bank Transfer,Baguio,2026-04-29,In Transit,22477.43
+10417,2789,37,Male,Sports,14731.22,4,Bank Transfer,Cavite,2026-05-19,Pending,58924.88
+10418,1016,56,Female,Clothing,16500.36,2,Credit Card,Cebu,2026-04-07,Cancelled,33000.72
+10419,1464,41,Male,Books,33658.67,2,GCash,Baguio,2026-05-27,Cancelled,67317.34
+10420,5471,37,Male,Beauty,37643.49,2,Bank Transfer,Cavite,2026-02-26,Pending,75286.98
+10421,2827,18,Female,Clothing,39599.79,4,GCash,Cavite,2026-02-11,Delivered,158399.16
+10422,9711,18,Female,Clothing,39501.95,1,Bank Transfer,Manila,2026-04-08,Delivered,39501.95
+10423,6956,34,Female,Home Appliances,4651.18,4,Maya,Iloilo,2026-01-31,Pending,18604.72
+10424,1089,18,Male,Books,24771.57,2,Cash on Delivery,Baguio,2026-06-29,Cancelled,49543.14
+10425,5815,62,Female,Clothing,2972.18,5,Bank Transfer,Iloilo,2026-01-02,Pending,14860.9
+10426,3851,47,Male,Beauty,27521.49,3,Maya,Cebu,2026-06-15,In Transit,82564.47
+10427,3843,58,Male,Electronics,22132.37,4,Credit Card,Cavite,2026-02-01,In Transit,88529.48
+10428,7543,64,Female,Books,44396.44,4,Maya,Baguio,2026-05-18,Delivered,177585.76
+10429,6901,20,Female,Home Appliances,17610.66,1,Credit Card,Davao,2026-04-15,In Transit,17610.66
+10430,1969,63,Female,Sports,5941.64,1,Bank Transfer,Cebu,2026-05-16,Cancelled,5941.64
+10431,2094,28,Male,Clothing,7235.28,4,Credit Card,Manila,2026-03-16,In Transit,28941.12
+10432,7124,41,Female,Beauty,38099.38,2,Maya,Manila,2026-04-15,Pending,76198.76
+10433,8347,39,Male,Books,30949.08,3,Cash on Delivery,Iloilo,2026-05-28,Cancelled,92847.24
+10434,4195,61,Female,Beauty,5146.02,1,GCash,Cavite,2026-05-28,Delivered,5146.02
+10435,2404,62,Female,Beauty,4296.93,2,GCash,Iloilo,2026-05-07,Delivered,8593.86
+10436,7940,43,Male,Sports,35078.36,5,Cash on Delivery,Davao,2026-01-09,In Transit,175391.8
+10437,5290,30,Male,Home Appliances,3730.87,1,GCash,Davao,2026-01-15,Delivered,3730.87
+10438,4982,18,Female,Books,41110.82,2,Bank Transfer,Manila,2026-04-07,Pending,82221.64
+10439,6555,41,Female,Clothing,35341.49,2,Bank Transfer,Baguio,2026-04-15,Cancelled,70682.98
+10440,8954,27,Female,Home Appliances,4159.3,3,Maya,Manila,2026-03-04,Pending,12477.900000000001
+10441,5713,52,Female,Clothing,4333.4,3,Maya,Manila,2026-01-21,Pending,13000.199999999999
+10442,4092,41,Female,Electronics,49333.31,5,Credit Card,Davao,2026-01-05,Pending,246666.55
+10443,5159,45,Male,Beauty,18776.11,2,Maya,Iloilo,2026-05-05,Pending,37552.22
+10444,7308,53,Male,Electronics,18595.04,2,Bank Transfer,Davao,2026-06-12,Cancelled,37190.08
+10445,8478,33,Male,Beauty,40658.7,3,Maya,Cavite,2026-03-26,Cancelled,121976.09999999999
+10446,9476,57,Male,Sports,47367.7,1,GCash,Davao,2026-04-23,Pending,47367.7
+10447,5933,33,Female,Home Appliances,49301.45,1,Credit Card,Davao,2026-06-25,Pending,49301.45
+10448,5926,34,Male,Clothing,37693.57,4,Credit Card,Manila,2026-03-21,Delivered,150774.28
+10449,4969,32,Male,Sports,18875.35,3,Bank Transfer,Baguio,2026-04-26,Delivered,56626.049999999996
+10450,3965,33,Male,Clothing,4266.69,4,Maya,Manila,2026-06-12,Cancelled,17066.76
+10451,5319,32,Female,Home Appliances,38879.63,3,GCash,Cebu,2026-04-07,Delivered,116638.88999999998
+10452,9975,51,Male,Books,27964.37,5,Maya,Davao,2026-01-21,Cancelled,139821.85
+10453,8108,28,Female,Electronics,21268.68,2,Cash on Delivery,Davao,2026-03-21,Cancelled,42537.36
+10454,4939,18,Male,Electronics,45327.08,5,Maya,Cebu,2026-02-08,In Transit,226635.40000000002
+10455,1044,32,Female,Clothing,5648.75,3,Bank Transfer,Davao,2026-06-11,Cancelled,16946.25
+10456,2810,43,Male,Clothing,24681.99,2,Maya,Davao,2026-05-01,Delivered,49363.98
+10457,5566,21,Female,Clothing,666.55,1,Credit Card,Cavite,2026-05-04,In Transit,666.55
+10458,2909,60,Male,Home Appliances,23486.17,1,GCash,Davao,2026-05-23,Delivered,23486.17
+10459,7364,22,Female,Books,2909.53,4,Bank Transfer,Cebu,2026-01-06,Cancelled,11638.12
+10460,3581,52,Female,Electronics,6029.01,3,Cash on Delivery,Manila,2026-02-25,Cancelled,18087.03
+10461,1691,30,Male,Sports,5964.56,3,GCash,Davao,2026-02-18,Pending,17893.68
+10462,1931,27,Female,Beauty,32495.59,1,GCash,Baguio,2026-04-02,Cancelled,32495.59
+10463,8910,28,Female,Home Appliances,37327.64,5,Credit Card,Cebu,2026-05-09,In Transit,186638.2
+10464,7382,35,Male,Electronics,29210.1,2,Credit Card,Iloilo,2026-03-06,Cancelled,58420.2
+10465,4406,51,Male,Books,48112.41,5,Credit Card,Cavite,2026-01-28,Pending,240562.05000000002
+10466,9339,56,Female,Home Appliances,18806.04,5,Bank Transfer,Cebu,2026-04-10,Cancelled,94030.20000000001
+10467,2032,58,Male,Sports,14357.03,1,Maya,Manila,2026-05-28,Cancelled,14357.03
+10468,2311,59,Male,Electronics,43443.1,1,GCash,Cebu,2026-06-25,Cancelled,43443.1
+10469,9579,40,Male,Home Appliances,11257.43,1,Maya,Iloilo,2026-03-13,Pending,11257.43
+10470,4121,24,Female,Electronics,48164.8,4,Maya,Cavite,2026-03-06,Delivered,192659.2
+10471,2873,56,Female,Electronics,706.51,5,Credit Card,Baguio,2026-02-20,Cancelled,3532.55
+10472,7781,20,Female,Books,48496.95,3,Maya,Iloilo,2026-06-20,In Transit,145490.84999999998
+10473,4748,29,Female,Beauty,2253.68,2,GCash,Cebu,2026-02-18,Pending,4507.36
+10474,1277,24,Female,Books,44568.04,4,GCash,Iloilo,2026-06-02,In Transit,178272.16
+10475,2859,43,Female,Electronics,26432.29,3,Cash on Delivery,Cebu,2026-03-15,Cancelled,79296.87
+10476,6929,50,Female,Home Appliances,49648.94,5,Bank Transfer,Baguio,2026-06-18,Pending,248244.7
+10477,7792,54,Male,Sports,3782.45,1,Maya,Baguio,2026-01-12,Cancelled,3782.45
+10478,5713,32,Female,Books,27737.33,5,Bank Transfer,Manila,2026-04-14,In Transit,138686.65000000002
+10479,5675,19,Female,Beauty,48468.2,2,Bank Transfer,Baguio,2026-03-22,Pending,96936.4
+10480,2170,58,Male,Electronics,26202.58,4,Bank Transfer,Davao,2026-05-07,Delivered,104810.32
+10481,9681,24,Male,Sports,31506.99,4,Bank Transfer,Iloilo,2026-01-14,Delivered,126027.96
+10482,6308,49,Male,Books,34817.86,2,GCash,Iloilo,2026-02-03,Delivered,69635.72
+10483,3462,21,Female,Books,22781.6,3,Maya,Cebu,2026-02-17,Cancelled,68344.79999999999
+10484,1287,37,Male,Books,31415.15,3,Cash on Delivery,Baguio,2026-03-02,Pending,94245.45000000001
+10485,6953,53,Female,Books,29257.28,4,Bank Transfer,Manila,2026-02-04,In Transit,117029.12
+10486,5282,49,Female,Sports,45067.78,4,Cash on Delivery,Manila,2026-04-29,In Transit,180271.12
+10487,2907,45,Female,Home Appliances,2367.77,1,GCash,Manila,2026-03-06,Cancelled,2367.77
+10488,2161,30,Male,Beauty,14120.06,3,GCash,Cavite,2026-02-28,Cancelled,42360.18
+10489,1129,18,Male,Beauty,47525.53,2,Credit Card,Davao,2026-02-05,In Transit,95051.06
+10490,7337,52,Female,Electronics,44524.16,3,Bank Transfer,Baguio,2026-05-27,Pending,133572.48
+10491,3363,47,Female,Clothing,22837.27,1,Credit Card,Manila,2026-02-11,Cancelled,22837.27
+10492,9151,53,Female,Home Appliances,31044.62,4,Cash on Delivery,Davao,2026-03-10,Pending,124178.48
+10493,6983,42,Male,Electronics,13941.32,4,Maya,Iloilo,2026-05-27,In Transit,55765.28
+10494,1143,33,Female,Electronics,9487.25,1,Credit Card,Cebu,2026-04-17,Pending,9487.25
+10495,9207,36,Male,Books,23238.55,2,GCash,Baguio,2026-02-08,Delivered,46477.1
+10496,8469,18,Female,Clothing,17732.28,4,Bank Transfer,Baguio,2026-03-10,In Transit,70929.12
+10497,1244,22,Male,Clothing,29224.44,5,Cash on Delivery,Cavite,2026-06-29,Delivered,146122.19999999998
+10498,1926,39,Female,Home Appliances,3978.96,4,GCash,Iloilo,2026-01-12,In Transit,15915.84
+10499,4178,41,Male,Clothing,48722.3,5,Maya,Baguio,2026-03-24,Delivered,243611.5
+10500,3176,60,Male,Electronics,49311.92,1,Bank Transfer,Cavite,2026-06-24,Pending,49311.92
+10501,6002,62,Male,Clothing,34938.27,1,Maya,Cavite,2026-02-05,In Transit,34938.27
+10502,1886,54,Male,Clothing,26851.21,4,Maya,Cavite,2026-05-06,In Transit,107404.84
+10503,9532,53,Male,Beauty,15545.43,3,Bank Transfer,Baguio,2026-03-04,Delivered,46636.29
+10504,4398,53,Male,Electronics,40708.37,5,Bank Transfer,Baguio,2026-03-17,Pending,203541.85
+10505,9497,21,Female,Sports,34268.09,2,Maya,Baguio,2026-03-23,In Transit,68536.18
+10506,3654,53,Female,Clothing,8214.59,4,Cash on Delivery,Davao,2026-02-20,Cancelled,32858.36
+10507,8392,35,Female,Clothing,45555.27,2,Bank Transfer,Cavite,2026-02-12,Delivered,91110.54
+10508,2371,33,Female,Books,41144.61,4,GCash,Davao,2026-02-03,In Transit,164578.44
+10509,8135,58,Male,Clothing,47495.02,3,Credit Card,Cebu,2026-04-07,Pending,142485.06
+10510,1320,35,Female,Clothing,36313.4,3,Cash on Delivery,Baguio,2026-02-18,Pending,108940.20000000001
+10511,5654,39,Male,Beauty,30709.42,3,Bank Transfer,Iloilo,2026-05-26,Pending,92128.26
+10512,6300,19,Male,Electronics,20970.33,3,Bank Transfer,Manila,2026-05-05,Pending,62910.990000000005
+10513,7761,38,Male,Home Appliances,46643.15,1,Cash on Delivery,Cebu,2026-02-26,Delivered,46643.15
+10514,7854,53,Female,Electronics,43316.59,1,Credit Card,Manila,2026-04-03,In Transit,43316.59
+10515,6505,61,Male,Books,2356.41,5,Maya,Manila,2026-04-19,Delivered,11782.05
+10516,7553,56,Female,Electronics,1415.71,2,GCash,Baguio,2026-01-05,Delivered,2831.42
+10517,5042,64,Female,Clothing,18885.52,4,Bank Transfer,Iloilo,2026-01-24,Pending,75542.08
+10518,8498,56,Female,Books,40546.61,4,Credit Card,Manila,2026-02-28,Cancelled,162186.44
+10519,7636,46,Female,Electronics,49365.08,1,GCash,Cavite,2026-02-07,Pending,49365.08
+10520,8362,43,Female,Books,7605.8,4,Cash on Delivery,Manila,2026-06-10,Cancelled,30423.2
+10521,1011,38,Male,Home Appliances,29747.12,1,Bank Transfer,Cebu,2026-01-10,Delivered,29747.12
+10522,1194,34,Male,Electronics,19106.45,5,Maya,Iloilo,2026-06-14,Pending,95532.25
+10523,3537,33,Female,Sports,48498.73,2,Cash on Delivery,Iloilo,2026-05-06,Pending,96997.46
+10524,3842,48,Male,Clothing,42121.73,5,Bank Transfer,Manila,2026-01-11,Delivered,210608.65000000002
+10525,3229,26,Female,Books,41932.6,3,Credit Card,Iloilo,2026-01-24,Pending,125797.79999999999
+10526,4009,48,Male,Sports,23487.79,3,GCash,Cebu,2026-03-29,In Transit,70463.37
+10527,8984,31,Male,Sports,20799.49,3,GCash,Cebu,2026-04-24,Cancelled,62398.47
+10528,3077,54,Male,Beauty,13743.01,5,Bank Transfer,Cebu,2026-01-21,Cancelled,68715.05
+10529,8845,19,Male,Books,2913.14,4,Cash on Delivery,Cavite,2026-05-28,Cancelled,11652.56
+10530,4867,63,Male,Sports,43249.65,2,Maya,Baguio,2026-01-10,Pending,86499.3
+10531,5873,31,Male,Beauty,40663.76,3,Credit Card,Manila,2026-06-24,In Transit,121991.28
+10532,9635,50,Male,Sports,49985.91,3,Bank Transfer,Iloilo,2026-06-24,Pending,149957.73
+10533,1297,52,Male,Clothing,49832.18,3,Credit Card,Cebu,2026-05-23,Cancelled,149496.54
+10534,6856,56,Male,Home Appliances,27816.04,2,GCash,Manila,2026-06-21,Pending,55632.08
+10535,2015,64,Male,Beauty,38472.47,3,Maya,Manila,2026-05-14,Cancelled,115417.41
+10536,2384,37,Male,Home Appliances,47243.81,2,Credit Card,Baguio,2026-03-07,Delivered,94487.62
+10537,9745,19,Male,Books,42497.4,3,Bank Transfer,Cavite,2026-05-02,Cancelled,127492.20000000001
+10538,3350,58,Male,Clothing,12442.67,5,Maya,Iloilo,2026-05-12,Delivered,62213.35
+10539,2269,36,Female,Beauty,22582.15,5,Cash on Delivery,Cavite,2026-01-23,Delivered,112910.75
+10540,2260,54,Male,Books,6545.05,2,Bank Transfer,Iloilo,2026-01-13,Delivered,13090.1
+10541,8701,35,Male,Sports,47707.15,5,Credit Card,Cebu,2026-06-08,Cancelled,238535.75
+10542,9376,33,Male,Electronics,30348.11,2,Maya,Cebu,2026-01-16,In Transit,60696.22
+10543,5563,21,Male,Books,11509.28,5,Bank Transfer,Manila,2026-02-10,Cancelled,57546.4
+10544,7897,29,Male,Home Appliances,33617.86,5,Maya,Iloilo,2026-01-01,Pending,168089.3
+10545,6672,46,Male,Clothing,30944.6,2,Maya,Iloilo,2026-04-21,Pending,61889.2
+10546,6593,24,Female,Clothing,17972.32,4,Maya,Cavite,2026-01-12,In Transit,71889.28
+10547,7155,31,Female,Books,5766.52,5,Credit Card,Cebu,2026-04-29,In Transit,28832.600000000002
+10548,6543,29,Female,Sports,33611.5,3,Bank Transfer,Davao,2026-06-27,In Transit,100834.5
+10549,8240,52,Male,Electronics,26063.35,4,GCash,Manila,2026-01-20,Delivered,104253.4
+10550,5683,22,Male,Home Appliances,38638.69,2,GCash,Iloilo,2026-02-05,In Transit,77277.38
+10551,2881,34,Male,Books,26056.16,4,Credit Card,Baguio,2026-03-20,In Transit,104224.64
+10552,9713,59,Female,Books,42623.86,1,Credit Card,Baguio,2026-06-15,In Transit,42623.86
+10553,4809,49,Male,Clothing,27640.15,1,Maya,Davao,2026-05-30,Cancelled,27640.15
+10554,6807,27,Male,Home Appliances,28090.8,5,Bank Transfer,Cebu,2026-04-18,Pending,140454.0
+10555,5883,60,Female,Electronics,43845.01,5,Bank Transfer,Cebu,2026-06-27,Pending,219225.05000000002
+10556,8206,34,Female,Clothing,20233.8,3,Cash on Delivery,Cebu,2026-04-06,In Transit,60701.399999999994
+10557,5155,22,Male,Books,6787.36,4,Cash on Delivery,Cavite,2026-02-28,Pending,27149.44
+10558,5673,62,Male,Clothing,1536.26,1,GCash,Baguio,2026-01-20,Cancelled,1536.26
+10559,2409,59,Male,Clothing,37781.35,5,Cash on Delivery,Cebu,2026-06-13,Pending,188906.75
+10560,6197,26,Male,Beauty,31053.45,4,Cash on Delivery,Baguio,2026-05-06,Delivered,124213.8
+10561,8452,50,Female,Clothing,35233.58,5,GCash,Davao,2026-04-07,Cancelled,176167.90000000002
+10562,9718,53,Male,Sports,10726.91,5,GCash,Manila,2026-05-23,Pending,53634.55
+10563,3172,53,Male,Clothing,6904.94,1,Cash on Delivery,Cavite,2026-03-03,Pending,6904.94
+10564,1279,35,Female,Sports,825.78,1,Bank Transfer,Iloilo,2026-05-11,Cancelled,825.78
+10565,4977,26,Male,Home Appliances,17594.32,5,Cash on Delivery,Davao,2026-04-03,Pending,87971.6
+10566,3669,46,Male,Clothing,29536.89,2,Maya,Baguio,2026-04-01,Pending,59073.78
+10567,8825,31,Female,Electronics,19672.98,5,Maya,Davao,2026-05-13,In Transit,98364.9
+10568,4981,42,Female,Sports,21930.0,5,Maya,Iloilo,2026-05-03,Delivered,109650.0
+10569,5769,32,Male,Sports,45217.52,3,Credit Card,Cavite,2026-06-08,Cancelled,135652.56
+10570,6247,23,Female,Books,17477.95,3,Maya,Manila,2026-03-27,In Transit,52433.850000000006
+10571,5427,59,Female,Home Appliances,25748.08,3,Bank Transfer,Iloilo,2026-06-12,Pending,77244.24
+10572,7135,46,Male,Clothing,39204.29,2,Credit Card,Cavite,2026-04-28,Cancelled,78408.58
+10573,6573,32,Female,Electronics,19887.48,2,Credit Card,Baguio,2026-01-26,Cancelled,39774.96
+10574,5131,46,Male,Books,31142.13,5,Maya,Iloilo,2026-04-28,Delivered,155710.65
+10575,8189,21,Male,Home Appliances,43131.95,3,Cash on Delivery,Davao,2026-01-01,Delivered,129395.84999999999
+10576,5535,35,Male,Sports,47481.08,2,GCash,Cebu,2026-01-07,Cancelled,94962.16
+10577,3776,61,Male,Electronics,7438.97,1,Cash on Delivery,Davao,2026-06-13,Delivered,7438.97
+10578,8697,56,Female,Clothing,46336.72,5,Cash on Delivery,Baguio,2026-03-17,Delivered,231683.6
+10579,9386,33,Male,Beauty,24656.6,4,Credit Card,Manila,2026-03-28,Pending,98626.4
+10580,1662,28,Male,Beauty,12986.39,5,Credit Card,Iloilo,2026-06-02,Delivered,64931.95
+10581,9671,31,Male,Home Appliances,23010.87,4,Credit Card,Manila,2026-04-04,Delivered,92043.48
+10582,9044,20,Male,Electronics,49003.63,3,Bank Transfer,Baguio,2026-03-02,In Transit,147010.88999999998
+10583,5218,59,Female,Books,24681.64,4,Bank Transfer,Iloilo,2026-01-29,Pending,98726.56
+10584,6060,55,Female,Electronics,16504.71,3,GCash,Cavite,2026-04-05,Pending,49514.13
+10585,6874,62,Female,Sports,31706.7,1,Credit Card,Cavite,2026-01-18,Cancelled,31706.7
+10586,6581,59,Male,Beauty,12083.27,4,Maya,Davao,2026-02-10,Delivered,48333.08
+10587,3014,35,Female,Home Appliances,3885.58,5,Credit Card,Davao,2026-05-27,In Transit,19427.9
+10588,4789,37,Female,Clothing,6531.1,3,Bank Transfer,Baguio,2026-05-12,In Transit,19593.300000000003
+10589,8148,42,Male,Electronics,6489.49,5,Credit Card,Cavite,2026-02-10,Pending,32447.449999999997
+10590,8766,55,Female,Beauty,7679.94,2,Bank Transfer,Iloilo,2026-05-03,Delivered,15359.88
+10591,3364,30,Male,Books,7027.48,3,Credit Card,Cavite,2026-05-23,In Transit,21082.44
+10592,4629,21,Female,Home Appliances,32079.65,4,Maya,Davao,2026-05-23,Cancelled,128318.6
+10593,6919,31,Female,Clothing,9175.82,3,GCash,Baguio,2026-06-27,Delivered,27527.46
+10594,6675,50,Female,Electronics,17348.8,5,Maya,Cavite,2026-01-22,Delivered,86744.0
+10595,9872,45,Female,Books,44849.74,1,Bank Transfer,Baguio,2026-05-26,Delivered,44849.74
+10596,7638,54,Male,Clothing,23750.69,3,Cash on Delivery,Cavite,2026-03-21,In Transit,71252.06999999999
+10597,5651,25,Male,Sports,33411.13,4,Maya,Manila,2026-05-10,Pending,133644.52
+10598,1609,61,Female,Beauty,8698.76,2,Credit Card,Cavite,2026-02-05,Pending,17397.52
+10599,8940,51,Male,Sports,9695.22,1,GCash,Davao,2026-01-20,Cancelled,9695.22
+10600,4866,61,Female,Beauty,2139.34,2,Credit Card,Iloilo,2026-05-24,In Transit,4278.68
+10601,1371,22,Female,Books,8529.86,3,Credit Card,Davao,2026-03-08,Delivered,25589.58
+10602,7998,22,Female,Sports,14001.66,5,Maya,Davao,2026-04-30,Cancelled,70008.3
+10603,1615,48,Female,Beauty,8932.82,5,GCash,Davao,2026-06-07,Cancelled,44664.1
+10604,7911,62,Female,Home Appliances,4526.26,4,Cash on Delivery,Baguio,2026-02-24,Pending,18105.04
+10605,7010,26,Female,Books,6119.73,5,Credit Card,Cebu,2026-03-07,Delivered,30598.649999999998
+10606,3253,59,Male,Beauty,23092.86,1,GCash,Cebu,2026-01-26,Delivered,23092.86
+10607,5942,49,Male,Electronics,10396.05,5,Cash on Delivery,Manila,2026-05-10,In Transit,51980.25
+10608,1864,50,Female,Beauty,18277.07,4,Credit Card,Davao,2026-02-25,In Transit,73108.28
+10609,2268,20,Male,Sports,25220.52,3,GCash,Cebu,2026-02-03,In Transit,75661.56
+10610,8454,47,Female,Home Appliances,34550.7,3,Maya,Manila,2026-02-25,Cancelled,103652.09999999999
+10611,9976,29,Male,Clothing,2061.68,5,Credit Card,Baguio,2026-02-24,Delivered,10308.4
+10612,5571,46,Male,Clothing,39990.58,2,Credit Card,Davao,2026-01-20,Pending,79981.16
+10613,6229,20,Male,Beauty,31432.23,3,GCash,Iloilo,2026-02-19,Cancelled,94296.69
+10614,3237,43,Female,Clothing,4179.78,5,Credit Card,Baguio,2026-06-02,Cancelled,20898.899999999998
+10615,5054,47,Male,Beauty,43691.57,4,Cash on Delivery,Manila,2026-03-25,Pending,174766.28
+10616,1935,26,Female,Home Appliances,46051.53,5,Credit Card,Baguio,2026-06-02,Pending,230257.65
+10617,7394,43,Female,Clothing,3147.79,3,Bank Transfer,Iloilo,2026-02-22,In Transit,9443.369999999999
+10618,8891,19,Female,Sports,13916.19,4,Cash on Delivery,Baguio,2026-05-22,Pending,55664.76
+10619,1325,20,Male,Sports,40329.44,5,GCash,Manila,2026-04-21,Pending,201647.2
+10620,8774,63,Male,Electronics,37438.16,1,Cash on Delivery,Iloilo,2026-06-20,Pending,37438.16
+10621,4861,21,Male,Beauty,9307.6,4,Bank Transfer,Iloilo,2026-04-22,Pending,37230.4
+10622,2985,42,Female,Clothing,10546.53,1,Bank Transfer,Baguio,2026-03-10,In Transit,10546.53
+10623,5932,30,Female,Sports,18586.56,2,Credit Card,Iloilo,2026-01-02,Cancelled,37173.12
+10624,5603,56,Male,Home Appliances,24277.7,4,Credit Card,Baguio,2026-01-16,Delivered,97110.8
+10625,3778,61,Female,Home Appliances,30950.91,1,Maya,Davao,2026-04-04,Delivered,30950.91
+10626,9832,52,Male,Electronics,18508.79,3,Cash on Delivery,Iloilo,2026-06-20,Cancelled,55526.37
+10627,8754,40,Male,Home Appliances,23180.48,3,Maya,Baguio,2026-06-15,Delivered,69541.44
+10628,5078,26,Male,Home Appliances,37398.8,2,Bank Transfer,Davao,2026-02-14,Delivered,74797.6
+10629,2367,19,Male,Clothing,1930.49,4,Credit Card,Iloilo,2026-05-06,Cancelled,7721.96
+10630,5042,58,Female,Beauty,12696.6,4,Credit Card,Davao,2026-06-28,Delivered,50786.4
+10631,3575,61,Male,Books,35696.14,4,Credit Card,Cavite,2026-06-19,Delivered,142784.56
+10632,7754,48,Male,Home Appliances,44770.82,2,GCash,Iloilo,2026-01-24,Cancelled,89541.64
+10633,2581,61,Male,Home Appliances,25632.7,4,Bank Transfer,Cavite,2026-04-25,Delivered,102530.8
+10634,2986,64,Male,Books,26652.46,3,Credit Card,Manila,2026-06-07,Pending,79957.38
+10635,3240,19,Male,Home Appliances,5447.88,1,Bank Transfer,Manila,2026-06-14,Cancelled,5447.88
+10636,4966,49,Male,Clothing,22425.88,3,Credit Card,Baguio,2026-05-03,In Transit,67277.64
+10637,8604,35,Male,Clothing,26677.6,3,Cash on Delivery,Cebu,2026-05-19,Delivered,80032.79999999999
+10638,9320,30,Female,Books,12199.28,1,Bank Transfer,Cavite,2026-03-19,In Transit,12199.28
+10639,6968,63,Female,Sports,13535.24,3,Maya,Cavite,2026-05-31,Delivered,40605.72
+10640,8493,22,Female,Home Appliances,18926.48,2,GCash,Manila,2026-04-27,Pending,37852.96
+10641,5103,59,Female,Sports,1101.55,1,Maya,Cavite,2026-03-21,Cancelled,1101.55
+10642,3076,61,Male,Home Appliances,16171.75,3,Bank Transfer,Cebu,2026-02-19,In Transit,48515.25
+10643,6231,27,Female,Beauty,10651.26,5,Credit Card,Davao,2026-03-26,Cancelled,53256.3
+10644,3994,60,Female,Home Appliances,16442.12,3,Bank Transfer,Davao,2026-01-04,In Transit,49326.36
+10645,4744,42,Female,Clothing,6076.13,2,GCash,Cebu,2026-03-02,Delivered,12152.26
+10646,6594,51,Male,Electronics,44537.31,4,Bank Transfer,Cavite,2026-04-21,Pending,178149.24
+10647,8531,54,Female,Electronics,29720.26,3,Credit Card,Cavite,2026-03-19,In Transit,89160.78
+10648,8371,47,Female,Electronics,33987.21,4,Maya,Cavite,2026-03-24,In Transit,135948.84
+10649,2644,24,Male,Electronics,39479.64,5,Cash on Delivery,Baguio,2026-05-13,Pending,197398.2
+10650,4144,23,Female,Sports,24972.27,3,Maya,Iloilo,2026-04-10,Pending,74916.81
+10651,1242,20,Male,Sports,4437.32,1,Credit Card,Cebu,2026-05-26,Pending,4437.32
+10652,5085,30,Female,Home Appliances,26901.62,4,Credit Card,Cebu,2026-06-21,Pending,107606.48
+10653,8954,20,Male,Sports,29383.37,5,GCash,Cebu,2026-01-31,Pending,146916.85
+10654,8269,43,Female,Home Appliances,37297.43,1,Bank Transfer,Cebu,2026-04-29,Cancelled,37297.43
+10655,8130,41,Female,Beauty,21639.81,1,Bank Transfer,Cebu,2026-04-04,Delivered,21639.81
+10656,7828,23,Female,Home Appliances,6466.26,1,Maya,Cavite,2026-05-29,Delivered,6466.26
+10657,9362,60,Male,Electronics,14260.42,1,Cash on Delivery,Baguio,2026-06-24,In Transit,14260.42
+10658,9844,59,Female,Books,18217.81,3,Cash on Delivery,Manila,2026-01-30,Pending,54653.43000000001
+10659,7331,29,Male,Books,32331.27,3,GCash,Cavite,2026-02-24,Cancelled,96993.81
+10660,4512,53,Male,Clothing,28581.84,3,Credit Card,Cavite,2026-04-15,Cancelled,85745.52
+10661,2499,19,Male,Clothing,17869.23,5,GCash,Iloilo,2026-02-10,In Transit,89346.15
+10662,3158,28,Male,Home Appliances,49327.11,5,Bank Transfer,Manila,2026-06-22,Pending,246635.55
+10663,6162,56,Female,Books,30328.16,5,Credit Card,Cebu,2026-03-15,Delivered,151640.8
+10664,5039,51,Female,Electronics,11937.62,2,GCash,Manila,2026-06-07,Pending,23875.24
+10665,3035,43,Female,Sports,5178.95,5,Maya,Baguio,2026-03-18,Cancelled,25894.75
+10666,8977,35,Male,Electronics,7727.67,3,Bank Transfer,Davao,2026-03-26,Pending,23183.010000000002
+10667,1857,38,Female,Electronics,12373.29,3,Cash on Delivery,Cavite,2026-06-22,Delivered,37119.87
+10668,4823,53,Male,Home Appliances,8118.0,2,GCash,Manila,2026-04-14,Delivered,16236.0
+10669,7770,57,Male,Home Appliances,9409.69,2,Bank Transfer,Iloilo,2026-06-22,In Transit,18819.38
+10670,1298,63,Male,Beauty,14326.25,5,Bank Transfer,Baguio,2026-03-20,Cancelled,71631.25
+10671,8244,61,Female,Electronics,8751.34,4,Cash on Delivery,Davao,2026-03-25,Pending,35005.36
+10672,1923,39,Female,Electronics,44848.59,2,Cash on Delivery,Baguio,2026-06-22,Pending,89697.18
+10673,5232,47,Male,Home Appliances,4103.66,1,Cash on Delivery,Cebu,2026-05-13,In Transit,4103.66
+10674,5306,60,Female,Home Appliances,26273.12,3,GCash,Davao,2026-05-04,In Transit,78819.36
+10675,3799,47,Female,Beauty,20578.8,1,Cash on Delivery,Iloilo,2026-02-01,In Transit,20578.8
+10676,7578,25,Male,Beauty,49120.69,3,Maya,Davao,2026-01-06,Cancelled,147362.07
+10677,5875,51,Male,Clothing,5690.74,3,Bank Transfer,Iloilo,2026-04-04,Pending,17072.22
+10678,6326,64,Female,Books,19952.99,2,Cash on Delivery,Cebu,2026-01-26,In Transit,39905.98
+10679,7582,26,Male,Electronics,48476.57,2,Bank Transfer,Iloilo,2026-02-06,Cancelled,96953.14
+10680,2802,37,Male,Electronics,43288.81,1,Credit Card,Baguio,2026-01-13,Pending,43288.81
+10681,3657,57,Female,Beauty,40871.9,3,Credit Card,Manila,2026-04-03,Delivered,122615.70000000001
+10682,4346,42,Female,Beauty,12969.35,1,Cash on Delivery,Baguio,2026-01-25,In Transit,12969.35
+10683,3949,36,Male,Clothing,8627.29,4,Bank Transfer,Cavite,2026-05-21,Cancelled,34509.16
+10684,1941,22,Female,Books,33465.3,1,Credit Card,Baguio,2026-01-20,Pending,33465.3
+10685,2907,28,Male,Clothing,46475.86,5,Cash on Delivery,Davao,2026-03-13,Pending,232379.3
+10686,5837,32,Male,Books,27882.47,1,Bank Transfer,Cebu,2026-05-29,In Transit,27882.47
+10687,9105,25,Female,Sports,28623.47,5,Cash on Delivery,Cavite,2026-04-25,In Transit,143117.35
+10688,2243,36,Male,Electronics,14070.96,5,Bank Transfer,Cavite,2026-05-07,Pending,70354.79999999999
+10689,6696,40,Male,Clothing,38497.7,5,Credit Card,Cavite,2026-01-26,Cancelled,192488.5
+10690,2466,44,Male,Beauty,9433.48,4,Cash on Delivery,Manila,2026-02-23,Delivered,37733.92
+10691,4957,57,Female,Clothing,16251.59,1,Credit Card,Iloilo,2026-06-19,Pending,16251.59
+10692,2966,49,Female,Sports,21329.28,1,Cash on Delivery,Davao,2026-05-19,Cancelled,21329.28
+10693,1375,43,Female,Clothing,25429.76,4,GCash,Cebu,2026-06-14,In Transit,101719.04
+10694,1262,44,Male,Electronics,12196.25,3,Credit Card,Manila,2026-05-05,Pending,36588.75
+10695,5362,36,Male,Sports,5830.36,2,Credit Card,Baguio,2026-01-11,In Transit,11660.72
+10696,7502,59,Female,Beauty,30569.94,1,Maya,Cebu,2026-01-27,Delivered,30569.94
+10697,8833,46,Female,Beauty,14502.66,2,Credit Card,Cavite,2026-04-04,In Transit,29005.32
+10698,2893,56,Female,Home Appliances,29103.79,4,Bank Transfer,Cebu,2026-03-24,Delivered,116415.16
+10699,9106,58,Male,Sports,7802.7,3,Cash on Delivery,Cebu,2026-02-03,In Transit,23408.1
+10700,2652,50,Female,Home Appliances,24108.89,3,GCash,Baguio,2026-02-07,In Transit,72326.67
+10701,6540,36,Male,Home Appliances,26676.21,3,Bank Transfer,Iloilo,2026-03-28,Delivered,80028.63
+10702,4892,54,Female,Electronics,2685.99,4,Bank Transfer,Davao,2026-03-06,In Transit,10743.96
+10703,1599,36,Male,Clothing,16896.55,5,Bank Transfer,Cavite,2026-05-11,Cancelled,84482.75
+10704,5815,50,Male,Beauty,6807.29,5,Bank Transfer,Iloilo,2026-06-05,In Transit,34036.45
+10705,2912,64,Female,Beauty,3262.41,2,GCash,Manila,2026-05-22,Pending,6524.82
+10706,9792,33,Male,Clothing,49499.02,5,Maya,Cavite,2026-02-21,In Transit,247495.09999999998
+10707,9572,40,Female,Beauty,16185.46,5,Credit Card,Davao,2026-01-30,Cancelled,80927.29999999999
+10708,5213,24,Male,Clothing,40512.73,3,Bank Transfer,Manila,2026-04-23,Pending,121538.19
+10709,4637,43,Male,Sports,12806.57,3,Credit Card,Baguio,2026-05-23,Cancelled,38419.71
+10710,6599,49,Female,Electronics,34106.99,2,Credit Card,Iloilo,2026-06-15,Pending,68213.98
+10711,7448,29,Male,Electronics,38035.37,1,Bank Transfer,Cavite,2026-05-22,In Transit,38035.37
+10712,9557,25,Female,Electronics,29822.37,2,Maya,Cebu,2026-01-08,Cancelled,59644.74
+10713,8382,22,Female,Clothing,23631.65,2,Credit Card,Davao,2026-03-13,In Transit,47263.3
+10714,9982,59,Female,Clothing,20650.86,4,Cash on Delivery,Cavite,2026-05-27,Pending,82603.44
+10715,4569,45,Male,Books,17508.53,4,Credit Card,Cebu,2026-02-01,Cancelled,70034.12
+10716,8707,22,Male,Beauty,46483.5,2,Bank Transfer,Cavite,2026-04-05,Delivered,92967.0
+10717,1746,43,Male,Beauty,41547.91,2,GCash,Manila,2026-06-06,Cancelled,83095.82
+10718,9504,22,Female,Books,48254.84,2,Credit Card,Cebu,2026-02-10,In Transit,96509.68
+10719,5633,39,Female,Books,6302.43,5,Maya,Cebu,2026-03-16,Delivered,31512.15
+10720,1920,32,Male,Electronics,36570.29,4,Cash on Delivery,Cavite,2026-02-14,Delivered,146281.16
+10721,8008,30,Male,Books,46923.19,2,Cash on Delivery,Baguio,2026-01-13,Pending,93846.38
+10722,3381,45,Female,Clothing,9143.53,3,GCash,Baguio,2026-06-04,Delivered,27430.590000000004
+10723,4618,50,Male,Home Appliances,3418.16,3,GCash,Iloilo,2026-01-19,Delivered,10254.48
+10724,9989,60,Female,Clothing,37081.92,5,Credit Card,Manila,2026-06-03,Pending,185409.59999999998
+10725,5443,40,Male,Books,28766.21,5,Bank Transfer,Baguio,2026-02-22,Cancelled,143831.05
+10726,1272,50,Female,Beauty,42107.26,1,Maya,Cavite,2026-06-28,In Transit,42107.26
+10727,2773,60,Male,Clothing,7074.64,1,Cash on Delivery,Baguio,2026-06-14,Cancelled,7074.64
+10728,3547,35,Male,Beauty,39783.84,1,GCash,Iloilo,2026-05-17,Delivered,39783.84
+10729,4164,47,Female,Clothing,10161.2,5,Maya,Davao,2026-06-29,In Transit,50806.0
+10730,5780,43,Female,Beauty,8266.43,5,Bank Transfer,Iloilo,2026-01-03,Cancelled,41332.15
+10731,1946,33,Female,Sports,8296.86,5,Cash on Delivery,Cebu,2026-04-06,In Transit,41484.3
+10732,1506,30,Male,Clothing,40747.28,3,Cash on Delivery,Cebu,2026-05-16,Delivered,122241.84
+10733,7719,56,Female,Beauty,33293.34,5,Bank Transfer,Baguio,2026-01-14,Cancelled,166466.69999999998
+10734,9435,50,Female,Home Appliances,26200.96,3,Cash on Delivery,Baguio,2026-04-30,In Transit,78602.88
+10735,9697,43,Male,Electronics,18005.64,1,Bank Transfer,Iloilo,2026-05-11,In Transit,18005.64
+10736,7360,18,Female,Clothing,43872.31,1,Cash on Delivery,Iloilo,2026-06-01,Cancelled,43872.31
+10737,8657,55,Female,Home Appliances,19683.01,1,Credit Card,Cavite,2026-01-13,Cancelled,19683.01
+10738,4590,19,Female,Electronics,40848.31,2,Bank Transfer,Manila,2026-06-20,Delivered,81696.62
+10739,2192,23,Male,Clothing,22012.83,2,Maya,Cavite,2026-06-06,Pending,44025.66
+10740,2464,63,Male,Home Appliances,18909.53,4,Credit Card,Cebu,2026-03-13,In Transit,75638.12
+10741,1390,55,Male,Home Appliances,23187.72,4,Maya,Cavite,2026-06-28,Cancelled,92750.88
+10742,6615,59,Female,Sports,15138.76,4,Cash on Delivery,Iloilo,2026-06-19,Cancelled,60555.04
+10743,7106,41,Male,Home Appliances,37405.71,2,Maya,Cavite,2026-06-08,Cancelled,74811.42
+10744,9864,35,Female,Sports,25185.75,2,Credit Card,Davao,2026-06-03,In Transit,50371.5
+10745,3560,44,Female,Books,11687.41,4,Bank Transfer,Manila,2026-05-26,Delivered,46749.64
+10746,6867,58,Female,Beauty,44988.77,4,GCash,Iloilo,2026-03-23,Pending,179955.08
+10747,2211,25,Male,Electronics,19256.17,5,Maya,Baguio,2026-02-26,In Transit,96280.84999999999
+10748,2539,45,Male,Beauty,27223.29,4,GCash,Cavite,2026-01-07,Delivered,108893.16
+10749,1643,27,Female,Beauty,45332.96,5,Maya,Iloilo,2026-04-22,In Transit,226664.8
+10750,9693,34,Female,Sports,31249.48,3,Maya,Baguio,2026-02-17,In Transit,93748.44
+10751,9921,46,Male,Beauty,5933.21,2,Bank Transfer,Baguio,2026-03-21,Cancelled,11866.42
+10752,2283,23,Male,Home Appliances,46997.62,4,Cash on Delivery,Cebu,2026-04-29,Delivered,187990.48
+10753,8680,31,Male,Sports,31422.63,2,Credit Card,Cebu,2026-04-30,Cancelled,62845.26
+10754,8345,39,Female,Beauty,16811.79,2,Credit Card,Iloilo,2026-03-01,Cancelled,33623.58
+10755,5386,23,Male,Sports,7049.68,2,Credit Card,Iloilo,2026-02-02,Delivered,14099.36
+10756,1919,43,Male,Books,39721.86,3,Cash on Delivery,Davao,2026-04-25,Cancelled,119165.58
+10757,3339,56,Male,Sports,31041.63,1,GCash,Manila,2026-05-08,Cancelled,31041.63
+10758,9947,29,Female,Clothing,26719.71,4,Credit Card,Manila,2026-01-03,Pending,106878.84
+10759,6930,52,Male,Home Appliances,44705.24,1,GCash,Iloilo,2026-01-04,Delivered,44705.24
+10760,6402,31,Female,Electronics,39451.0,1,Cash on Delivery,Cebu,2026-04-10,Delivered,39451.0
+10761,6663,39,Female,Clothing,7668.58,1,Cash on Delivery,Cavite,2026-01-04,Cancelled,7668.58
+10762,6275,40,Female,Clothing,15654.93,2,Bank Transfer,Davao,2026-02-11,Cancelled,31309.86
+10763,1507,24,Male,Clothing,12499.61,5,Credit Card,Manila,2026-01-09,Delivered,62498.05
+10764,2436,57,Male,Beauty,37222.92,2,Bank Transfer,Iloilo,2026-02-20,Delivered,74445.84
+10765,9750,42,Male,Sports,1773.27,2,Credit Card,Cebu,2026-05-25,In Transit,3546.54
+10766,8354,30,Female,Sports,28537.5,1,Cash on Delivery,Cebu,2026-05-25,Delivered,28537.5
+10767,5516,38,Male,Beauty,38146.69,2,Cash on Delivery,Cebu,2026-04-07,In Transit,76293.38
+10768,4622,58,Female,Home Appliances,43850.61,1,Maya,Cavite,2026-01-20,Cancelled,43850.61
+10769,5399,27,Male,Beauty,17169.88,5,Maya,Baguio,2026-05-22,Pending,85849.40000000001
+10770,6037,26,Male,Beauty,41080.74,4,Cash on Delivery,Cavite,2026-01-22,Pending,164322.96
+10771,9111,32,Male,Beauty,5620.52,1,Cash on Delivery,Cebu,2026-06-29,In Transit,5620.52
+10772,4715,19,Male,Home Appliances,42337.97,5,GCash,Iloilo,2026-01-27,Cancelled,211689.85
+10773,8837,42,Female,Home Appliances,6461.68,4,GCash,Davao,2026-02-12,Cancelled,25846.72
+10774,2301,30,Female,Books,19924.64,3,Bank Transfer,Cavite,2026-05-11,Cancelled,59773.92
+10775,8370,51,Female,Books,39885.04,1,Maya,Iloilo,2026-04-04,Delivered,39885.04
+10776,6185,51,Female,Books,7580.88,1,Maya,Cebu,2026-01-08,Cancelled,7580.88
+10777,3155,52,Male,Books,11539.64,3,Cash on Delivery,Davao,2026-03-27,Delivered,34618.92
+10778,7411,55,Female,Sports,36140.4,3,Cash on Delivery,Manila,2026-03-30,In Transit,108421.20000000001
+10779,7365,20,Female,Clothing,36029.82,1,Bank Transfer,Manila,2026-05-18,Pending,36029.82
+10780,1692,59,Female,Clothing,32093.27,3,Maya,Iloilo,2026-04-23,In Transit,96279.81
+10781,2478,23,Male,Books,34728.03,2,GCash,Davao,2026-06-06,Cancelled,69456.06
+10782,7396,36,Female,Books,27181.95,4,Credit Card,Iloilo,2026-06-17,Cancelled,108727.8
+10783,9448,20,Female,Electronics,12664.77,4,Bank Transfer,Davao,2026-01-21,In Transit,50659.08
+10784,1441,35,Male,Clothing,17350.23,4,Credit Card,Davao,2026-06-01,Delivered,69400.92
+10785,3646,56,Male,Electronics,9161.73,2,GCash,Iloilo,2026-06-03,Delivered,18323.46
+10786,6209,26,Female,Electronics,45431.68,3,GCash,Davao,2026-01-09,Delivered,136295.04
+10787,7533,29,Female,Beauty,29211.25,5,Credit Card,Cavite,2026-05-28,Pending,146056.25
+10788,5677,22,Male,Sports,20102.49,3,Bank Transfer,Cebu,2026-02-05,Pending,60307.47
+10789,8211,20,Female,Home Appliances,23154.09,1,Credit Card,Davao,2026-02-05,Cancelled,23154.09
+10790,3645,28,Male,Clothing,47369.44,4,Bank Transfer,Cavite,2026-03-14,In Transit,189477.76
+10791,9210,47,Female,Books,7752.24,3,Bank Transfer,Davao,2026-05-30,In Transit,23256.72
+10792,8933,21,Female,Books,29352.87,5,Cash on Delivery,Cavite,2026-01-01,Cancelled,146764.35
+10793,6476,22,Female,Home Appliances,25343.85,1,Maya,Iloilo,2026-03-10,Delivered,25343.85
+10794,8928,18,Female,Clothing,30611.57,2,Maya,Manila,2026-02-06,Pending,61223.14
+10795,3080,44,Female,Books,1003.7,2,GCash,Baguio,2026-03-13,In Transit,2007.4
+10796,7089,45,Male,Books,43618.98,5,Cash on Delivery,Davao,2026-04-17,Cancelled,218094.90000000002
+10797,8396,46,Male,Beauty,46612.7,1,Maya,Baguio,2026-04-06,Delivered,46612.7
+10798,8797,35,Female,Electronics,28300.15,4,Bank Transfer,Davao,2026-05-21,Delivered,113200.6
+10799,1861,29,Female,Books,34862.88,3,Bank Transfer,Iloilo,2026-03-25,Pending,104588.63999999998
+10800,9346,30,Female,Sports,46132.72,1,Credit Card,Iloilo,2026-02-12,Pending,46132.72
+10801,4494,58,Male,Clothing,35391.21,2,Credit Card,Cavite,2026-02-06,Cancelled,70782.42
+10802,1904,19,Male,Sports,7711.7,5,Bank Transfer,Davao,2026-01-25,Cancelled,38558.5
+10803,2269,54,Male,Home Appliances,28856.79,5,Bank Transfer,Iloilo,2026-05-29,Delivered,144283.95
+10804,1404,62,Male,Beauty,30375.08,3,Credit Card,Iloilo,2026-06-18,Delivered,91125.24
+10805,2184,33,Male,Clothing,21264.12,5,Maya,Davao,2026-03-14,In Transit,106320.59999999999
+10806,9938,41,Male,Beauty,36848.57,5,GCash,Cavite,2026-06-19,Delivered,184242.85
+10807,2725,52,Male,Electronics,46724.91,1,Credit Card,Cavite,2026-02-11,Cancelled,46724.91
+10808,9462,39,Male,Books,46285.87,4,Maya,Cavite,2026-01-02,Pending,185143.48
+10809,6811,53,Female,Clothing,22596.88,3,Maya,Cavite,2026-05-16,Cancelled,67790.64
+10810,6606,28,Male,Home Appliances,5750.58,1,Maya,Manila,2026-04-06,In Transit,5750.58
+10811,4956,63,Male,Electronics,49243.58,4,Cash on Delivery,Davao,2026-03-02,In Transit,196974.32
+10812,1171,46,Male,Electronics,41961.01,1,Cash on Delivery,Manila,2026-01-14,Pending,41961.01
+10813,9465,52,Male,Beauty,6320.67,1,Maya,Iloilo,2026-04-23,Cancelled,6320.67
+10814,3306,32,Female,Electronics,46050.01,5,Bank Transfer,Manila,2026-03-18,In Transit,230250.05000000002
+10815,1421,48,Male,Clothing,43507.83,4,Cash on Delivery,Cavite,2026-01-21,Cancelled,174031.32
+10816,6540,59,Female,Beauty,25990.02,3,Credit Card,Iloilo,2026-06-01,In Transit,77970.06
+10817,5675,58,Female,Electronics,29604.64,3,Cash on Delivery,Manila,2026-06-27,Pending,88813.92
+10818,7748,60,Female,Home Appliances,20010.23,4,Bank Transfer,Manila,2026-06-22,In Transit,80040.92
+10819,7103,33,Male,Sports,2832.61,5,GCash,Davao,2026-03-05,Cancelled,14163.050000000001
+10820,2473,27,Male,Clothing,16826.34,2,Cash on Delivery,Manila,2026-06-03,Cancelled,33652.68
+10821,4243,49,Male,Home Appliances,40162.39,1,Maya,Iloilo,2026-06-09,In Transit,40162.39
+10822,3181,19,Female,Home Appliances,331.14,5,Maya,Cavite,2026-02-26,Delivered,1655.6999999999998
+10823,4096,41,Female,Beauty,16741.61,4,Maya,Davao,2026-04-29,Pending,66966.44
+10824,7646,40,Female,Books,19968.62,1,GCash,Manila,2026-06-10,Pending,19968.62
+10825,6882,19,Female,Beauty,26916.04,3,Bank Transfer,Davao,2026-02-21,In Transit,80748.12
+10826,6982,55,Male,Clothing,46000.8,2,Credit Card,Baguio,2026-04-05,In Transit,92001.6
+10827,6798,48,Male,Clothing,17382.67,3,Bank Transfer,Davao,2026-05-26,Delivered,52148.009999999995
+10828,9415,57,Male,Beauty,17412.96,4,GCash,Cavite,2026-06-12,Pending,69651.84
+10829,9411,43,Female,Books,36901.31,1,Maya,Baguio,2026-05-20,Delivered,36901.31
+10830,9456,46,Female,Beauty,22665.68,4,Bank Transfer,Baguio,2026-06-28,Pending,90662.72
+10831,5524,20,Male,Clothing,11307.78,1,Credit Card,Davao,2026-03-30,In Transit,11307.78
+10832,7559,31,Male,Books,22676.73,5,Maya,Iloilo,2026-01-10,Pending,113383.65
+10833,8620,42,Female,Clothing,7128.77,2,Credit Card,Cavite,2026-02-21,Pending,14257.54
+10834,3774,18,Male,Books,8901.71,5,Cash on Delivery,Iloilo,2026-02-03,Pending,44508.549999999996
+10835,6673,20,Male,Books,24968.55,5,Credit Card,Cavite,2026-04-25,Delivered,124842.75
+10836,4124,43,Female,Beauty,21004.38,4,Maya,Cavite,2026-06-16,Delivered,84017.52
+10837,9671,35,Female,Beauty,45750.81,2,Cash on Delivery,Iloilo,2026-05-16,Pending,91501.62
+10838,2353,26,Female,Beauty,18183.46,1,Maya,Cebu,2026-05-05,Cancelled,18183.46
+10839,4854,55,Male,Books,29071.36,1,Maya,Baguio,2026-06-06,Delivered,29071.36
+10840,9134,40,Female,Books,31649.99,3,Cash on Delivery,Davao,2026-05-30,In Transit,94949.97
+10841,1924,38,Male,Clothing,753.41,1,Credit Card,Iloilo,2026-02-12,In Transit,753.41
+10842,3170,18,Male,Home Appliances,33210.51,4,GCash,Iloilo,2026-06-26,Pending,132842.04
+10843,6506,38,Female,Beauty,8983.99,5,GCash,Davao,2026-01-29,In Transit,44919.95
+10844,3395,44,Male,Sports,48057.41,5,GCash,Baguio,2026-04-16,Delivered,240287.05000000002
+10845,9220,59,Female,Clothing,7518.27,5,GCash,Davao,2026-04-30,Cancelled,37591.350000000006
+10846,9226,23,Female,Clothing,20789.74,2,Bank Transfer,Cavite,2026-03-22,Cancelled,41579.48
+10847,6515,61,Male,Electronics,4358.95,1,GCash,Cebu,2026-01-31,Cancelled,4358.95
+10848,3670,53,Male,Beauty,49844.03,4,Cash on Delivery,Cavite,2026-06-11,In Transit,199376.12
+10849,4365,45,Female,Clothing,25159.53,2,GCash,Cebu,2026-05-08,Pending,50319.06
+10850,1588,62,Female,Electronics,29809.71,3,Maya,Davao,2026-02-07,In Transit,89429.13
+10851,4138,34,Female,Sports,3447.12,4,GCash,Cavite,2026-04-11,Pending,13788.48
+10852,7663,57,Female,Sports,37523.03,4,Credit Card,Baguio,2026-05-12,Cancelled,150092.12
+10853,5086,20,Female,Beauty,10574.29,4,Cash on Delivery,Cavite,2026-05-10,Delivered,42297.16
+10854,9531,29,Female,Books,44912.91,5,Cash on Delivery,Iloilo,2026-01-12,In Transit,224564.55000000002
+10855,5270,56,Male,Electronics,10336.47,4,Bank Transfer,Cebu,2026-02-04,Delivered,41345.88
+10856,7019,29,Male,Books,9615.32,1,Maya,Cebu,2026-04-20,Cancelled,9615.32
+10857,1556,19,Male,Sports,1923.83,4,Cash on Delivery,Baguio,2026-03-13,Pending,7695.32
+10858,9022,63,Male,Sports,23656.14,5,Credit Card,Cebu,2026-05-29,Delivered,118280.7
+10859,6452,39,Female,Home Appliances,28285.57,4,GCash,Cebu,2026-04-20,In Transit,113142.28
+10860,4567,40,Male,Home Appliances,3378.86,3,Cash on Delivery,Baguio,2026-03-02,Delivered,10136.58
+10861,4899,47,Male,Home Appliances,38798.83,3,Credit Card,Cavite,2026-06-12,Delivered,116396.49
+10862,7477,22,Female,Home Appliances,22719.11,5,GCash,Davao,2026-02-17,In Transit,113595.55
+10863,8500,26,Male,Clothing,26267.07,1,Bank Transfer,Cavite,2026-05-23,Pending,26267.07
+10864,2016,38,Female,Home Appliances,22094.06,1,Cash on Delivery,Iloilo,2026-03-12,In Transit,22094.06
+10865,7470,28,Female,Clothing,20098.08,2,Cash on Delivery,Iloilo,2026-05-23,Cancelled,40196.16
+10866,3062,22,Female,Clothing,28026.05,5,Credit Card,Cebu,2026-05-14,Pending,140130.25
+10867,5321,52,Female,Beauty,7846.49,4,Maya,Iloilo,2026-03-09,Delivered,31385.96
+10868,4496,44,Female,Clothing,9178.21,5,Bank Transfer,Davao,2026-01-22,In Transit,45891.049999999996
+10869,2813,19,Male,Clothing,43103.1,2,Maya,Cebu,2026-02-01,Cancelled,86206.2
+10870,7256,41,Male,Home Appliances,47311.16,5,Cash on Delivery,Iloilo,2026-05-03,In Transit,236555.80000000002
+10871,3313,48,Male,Clothing,18728.13,5,Maya,Manila,2026-01-22,Pending,93640.65000000001
+10872,2231,50,Female,Books,13610.16,2,GCash,Manila,2026-06-04,Cancelled,27220.32
+10873,6831,56,Male,Home Appliances,32235.58,1,Bank Transfer,Manila,2026-04-20,Delivered,32235.58
+10874,3999,47,Male,Electronics,20495.84,4,Maya,Manila,2026-01-15,Pending,81983.36
+10875,4440,63,Male,Home Appliances,1366.78,2,GCash,Cavite,2026-05-04,Cancelled,2733.56
+10876,5056,54,Male,Clothing,7892.01,3,Credit Card,Manila,2026-02-13,Pending,23676.03
+10877,1305,45,Female,Books,35827.01,1,Maya,Cebu,2026-04-25,Delivered,35827.01
+10878,2689,48,Male,Home Appliances,32980.3,3,Bank Transfer,Baguio,2026-01-09,Cancelled,98940.90000000001
+10879,4917,28,Female,Books,1452.09,1,GCash,Cavite,2026-02-03,In Transit,1452.09
+10880,8080,40,Female,Electronics,11176.41,4,Maya,Baguio,2026-03-14,In Transit,44705.64
+10881,9611,19,Male,Sports,11630.63,4,Credit Card,Cebu,2026-05-23,Delivered,46522.52
+10882,3936,57,Female,Electronics,33627.45,5,Maya,Cebu,2026-02-14,Cancelled,168137.25
+10883,4862,58,Female,Sports,1083.56,3,GCash,Davao,2026-03-13,Delivered,3250.68
+10884,6649,44,Female,Beauty,5295.02,1,Maya,Cavite,2026-02-27,Delivered,5295.02
+10885,4261,52,Female,Sports,40015.81,4,Bank Transfer,Baguio,2026-04-25,Pending,160063.24
+10886,2819,19,Female,Beauty,9009.38,2,Cash on Delivery,Manila,2026-01-19,In Transit,18018.76
+10887,2342,56,Female,Home Appliances,32672.03,4,GCash,Cebu,2026-01-16,Delivered,130688.12
+10888,6560,54,Female,Beauty,11985.32,2,GCash,Manila,2026-03-16,Pending,23970.64
+10889,3226,38,Male,Books,5062.13,1,GCash,Baguio,2026-04-16,Delivered,5062.13
+10890,2079,22,Male,Beauty,12234.29,4,GCash,Cavite,2026-05-16,Delivered,48937.16
+10891,5206,62,Female,Books,36141.12,4,Maya,Iloilo,2026-06-10,Delivered,144564.48
+10892,7280,38,Female,Sports,42799.25,1,Bank Transfer,Iloilo,2026-03-15,In Transit,42799.25
+10893,8235,46,Male,Sports,41527.97,4,Credit Card,Cebu,2026-01-18,Cancelled,166111.88
+10894,1813,37,Male,Sports,19919.46,2,Bank Transfer,Davao,2026-06-12,In Transit,39838.92
+10895,6089,55,Male,Beauty,33437.45,4,GCash,Manila,2026-02-12,Pending,133749.8
+10896,3031,37,Male,Sports,10328.72,3,Maya,Cebu,2026-02-19,Cancelled,30986.159999999996
+10897,9514,42,Female,Beauty,14728.07,5,Maya,Davao,2026-01-03,Pending,73640.35
+10898,6911,19,Female,Beauty,44827.16,2,GCash,Manila,2026-02-28,Delivered,89654.32
+10899,3653,49,Male,Clothing,748.8,3,Maya,Baguio,2026-01-28,Cancelled,2246.3999999999996
+10900,4340,43,Male,Clothing,4366.88,1,GCash,Iloilo,2026-02-15,Pending,4366.88
+10901,8876,23,Male,Beauty,10473.52,2,Bank Transfer,Davao,2026-03-05,Delivered,20947.04
+10902,2141,58,Male,Books,1423.96,5,Cash on Delivery,Manila,2026-03-11,Pending,7119.8
+10903,9558,20,Female,Home Appliances,9153.63,5,Maya,Cebu,2026-02-16,Pending,45768.149999999994
+10904,3897,50,Male,Electronics,29193.77,1,GCash,Manila,2026-05-22,In Transit,29193.77
+10905,5041,18,Male,Clothing,21129.09,1,GCash,Cebu,2026-05-15,Delivered,21129.09
+10906,3038,22,Male,Beauty,44644.32,2,Maya,Iloilo,2026-06-08,In Transit,89288.64
+10907,5270,30,Female,Electronics,40890.43,4,Credit Card,Iloilo,2026-04-16,Cancelled,163561.72
+10908,5683,36,Female,Clothing,17156.69,1,GCash,Manila,2026-03-22,Delivered,17156.69
+10909,1494,29,Female,Home Appliances,13045.23,4,Maya,Manila,2026-02-20,In Transit,52180.92
+10910,8116,42,Male,Books,19046.65,3,GCash,Cebu,2026-01-29,In Transit,57139.950000000004
+10911,2784,52,Male,Beauty,29555.72,5,Credit Card,Cebu,2026-04-23,Cancelled,147778.6
+10912,4510,29,Male,Home Appliances,13476.38,4,Cash on Delivery,Davao,2026-05-23,Pending,53905.52
+10913,4786,47,Female,Clothing,31245.03,5,Credit Card,Davao,2026-05-08,Pending,156225.15
+10914,6266,22,Female,Beauty,20529.64,4,Bank Transfer,Davao,2026-03-31,Pending,82118.56
+10915,6428,51,Male,Electronics,27647.15,3,Maya,Manila,2026-01-25,Cancelled,82941.45000000001
+10916,7681,39,Male,Sports,21862.71,1,Credit Card,Cavite,2026-02-10,In Transit,21862.71
+10917,7893,56,Female,Books,14793.84,3,Cash on Delivery,Cavite,2026-03-10,Delivered,44381.520000000004
+10918,5658,30,Male,Clothing,47427.82,1,GCash,Cavite,2026-01-04,Cancelled,47427.82
+10919,8082,64,Male,Books,38203.93,1,Maya,Cavite,2026-04-15,Pending,38203.93
+10920,7869,20,Male,Beauty,7091.65,5,Credit Card,Davao,2026-01-31,Pending,35458.25
+10921,8607,37,Female,Sports,43436.55,3,Cash on Delivery,Manila,2026-05-11,Delivered,130309.65000000001
+10922,8669,48,Male,Home Appliances,24422.82,4,Credit Card,Cavite,2026-04-27,Cancelled,97691.28
+10923,7219,22,Male,Books,44738.16,3,Bank Transfer,Iloilo,2026-03-31,Pending,134214.48
+10924,5534,41,Male,Electronics,40012.78,5,Maya,Baguio,2026-06-27,Cancelled,200063.9
+10925,6979,57,Male,Clothing,21318.15,1,GCash,Iloilo,2026-05-25,In Transit,21318.15
+10926,9890,50,Female,Electronics,1221.22,5,Cash on Delivery,Manila,2026-03-07,Cancelled,6106.1
+10927,2312,25,Female,Books,13507.0,2,Credit Card,Manila,2026-03-29,In Transit,27014.0
+10928,3962,41,Female,Sports,27127.55,2,Maya,Baguio,2026-01-24,Delivered,54255.1
+10929,3938,37,Male,Home Appliances,31710.56,4,Credit Card,Cebu,2026-04-09,In Transit,126842.24
+10930,4197,33,Female,Home Appliances,12968.6,5,Maya,Cebu,2026-06-09,In Transit,64843.0
+10931,6296,29,Male,Electronics,7053.87,4,Bank Transfer,Cebu,2026-04-15,Delivered,28215.48
+10932,8204,30,Female,Beauty,41763.02,4,Credit Card,Davao,2026-01-19,Pending,167052.08
+10933,6730,62,Male,Beauty,49221.67,2,Bank Transfer,Cebu,2026-03-07,Delivered,98443.34
+10934,1126,59,Female,Sports,26331.94,4,Cash on Delivery,Davao,2026-03-01,Cancelled,105327.76
+10935,6602,56,Female,Home Appliances,8666.8,2,Bank Transfer,Davao,2026-04-25,Delivered,17333.6
+10936,2191,42,Female,Electronics,13688.14,1,Maya,Cebu,2026-01-15,Cancelled,13688.14
+10937,3639,63,Male,Electronics,1017.69,5,Cash on Delivery,Cebu,2026-03-26,Pending,5088.450000000001
+10938,2366,49,Male,Electronics,45723.51,4,Credit Card,Baguio,2026-06-12,Cancelled,182894.04
+10939,7453,41,Male,Books,5975.78,2,Credit Card,Cavite,2026-06-04,Delivered,11951.56
+10940,7671,64,Female,Sports,28868.17,3,Maya,Baguio,2026-03-29,Delivered,86604.51
+10941,7683,61,Male,Beauty,13775.36,4,GCash,Davao,2026-01-07,Pending,55101.44
+10942,5539,26,Male,Beauty,27753.48,1,GCash,Baguio,2026-01-06,Delivered,27753.48
+10943,9876,57,Male,Books,32605.88,1,Credit Card,Davao,2026-05-05,Pending,32605.88
+10944,3887,40,Male,Clothing,41504.12,3,Maya,Manila,2026-02-02,Pending,124512.36000000002
+10945,5086,30,Male,Books,10400.42,2,GCash,Davao,2026-02-27,Delivered,20800.84
+10946,3261,49,Male,Sports,648.69,4,Bank Transfer,Davao,2026-06-26,In Transit,2594.76
+10947,5180,32,Female,Electronics,6930.59,2,Credit Card,Baguio,2026-05-25,Cancelled,13861.18
+10948,3841,53,Female,Books,45010.93,1,Bank Transfer,Cavite,2026-04-20,In Transit,45010.93
+10949,7040,22,Male,Electronics,43707.11,2,Maya,Manila,2026-02-11,Pending,87414.22
+10950,4560,39,Female,Sports,29910.91,1,Bank Transfer,Iloilo,2026-04-04,Cancelled,29910.91
+10951,5758,33,Female,Sports,30065.79,2,GCash,Iloilo,2026-06-17,In Transit,60131.58
+10952,1626,58,Male,Home Appliances,33285.33,3,GCash,Cavite,2026-06-23,Delivered,99855.99
+10953,6014,27,Male,Electronics,8851.03,5,Cash on Delivery,Iloilo,2026-05-09,In Transit,44255.15
+10954,2375,41,Female,Beauty,45729.16,3,Credit Card,Manila,2026-03-20,Cancelled,137187.48
+10955,2181,35,Male,Books,20996.65,3,Maya,Cebu,2026-04-05,Cancelled,62989.950000000004
+10956,6708,35,Female,Sports,19218.61,5,Credit Card,Manila,2026-04-21,Cancelled,96093.05
+10957,1490,24,Female,Electronics,25993.99,5,Bank Transfer,Baguio,2026-04-07,Cancelled,129969.95000000001
+10958,4729,21,Female,Clothing,2443.6,4,Maya,Davao,2026-06-29,In Transit,9774.4
+10959,6974,43,Male,Home Appliances,8397.54,4,Maya,Davao,2026-06-12,Delivered,33590.16
+10960,4534,22,Female,Clothing,36927.88,3,GCash,Baguio,2026-04-29,Delivered,110783.63999999998
+10961,4296,33,Male,Sports,4231.65,3,Bank Transfer,Baguio,2026-03-10,Cancelled,12694.949999999999
+10962,2940,52,Male,Clothing,30197.29,1,GCash,Davao,2026-05-13,Delivered,30197.29
+10963,6014,43,Male,Clothing,12342.92,1,GCash,Cavite,2026-05-25,In Transit,12342.92
+10964,2882,35,Male,Home Appliances,19525.85,4,Cash on Delivery,Cebu,2026-02-21,Delivered,78103.4
+10965,5908,46,Male,Home Appliances,14505.82,4,GCash,Cebu,2026-05-22,Pending,58023.28
+10966,3987,40,Female,Home Appliances,17848.07,1,Credit Card,Cebu,2026-05-02,Delivered,17848.07
+10967,6585,31,Male,Home Appliances,35980.39,1,Maya,Baguio,2026-01-29,Cancelled,35980.39
+10968,4159,32,Male,Clothing,14926.37,2,GCash,Davao,2026-05-16,Delivered,29852.74
+10969,5530,50,Male,Beauty,28363.59,2,Credit Card,Cavite,2026-04-14,Delivered,56727.18
+10970,1681,42,Male,Beauty,23854.92,1,Bank Transfer,Davao,2026-01-01,Delivered,23854.92
+10971,6254,38,Male,Home Appliances,33217.19,2,Maya,Davao,2026-01-29,Delivered,66434.38
+10972,2073,34,Female,Books,46847.8,5,Bank Transfer,Cavite,2026-06-13,Pending,234239.0
+10973,3387,40,Male,Electronics,36655.35,4,Credit Card,Manila,2026-06-28,In Transit,146621.4
+10974,3693,60,Male,Sports,10825.52,4,Bank Transfer,Cavite,2026-06-14,Cancelled,43302.08
+10975,5340,34,Female,Books,1656.04,1,Bank Transfer,Manila,2026-03-10,Cancelled,1656.04
+10976,3156,31,Male,Sports,13186.98,3,Bank Transfer,Iloilo,2026-02-22,Delivered,39560.94
+10977,8966,46,Female,Books,29794.39,1,GCash,Manila,2026-05-04,In Transit,29794.39
+10978,3580,37,Female,Books,2666.15,2,GCash,Cebu,2026-06-29,Delivered,5332.3
+10979,8257,47,Female,Beauty,24868.68,3,GCash,Cebu,2026-03-29,Pending,74606.04000000001
+10980,3159,36,Female,Electronics,29882.46,2,Maya,Cavite,2026-03-24,In Transit,59764.92
+10981,7772,56,Male,Books,16778.77,5,Credit Card,Cebu,2026-01-12,In Transit,83893.85
+10982,2627,30,Male,Home Appliances,38568.52,2,GCash,Cebu,2026-02-21,In Transit,77137.04
+10983,9219,35,Female,Sports,5419.25,5,Bank Transfer,Iloilo,2026-05-09,In Transit,27096.25
+10984,8080,40,Female,Beauty,3849.38,5,Bank Transfer,Cebu,2026-05-15,Delivered,19246.9
+10985,2985,63,Male,Sports,36436.62,2,Bank Transfer,Baguio,2026-05-25,Pending,72873.24
+10986,9488,50,Female,Home Appliances,24825.02,2,Bank Transfer,Baguio,2026-05-07,In Transit,49650.04
+10987,3181,56,Female,Home Appliances,34451.28,5,Cash on Delivery,Baguio,2026-06-20,Cancelled,172256.4
+10988,3296,57,Female,Books,21797.88,3,Maya,Manila,2026-03-12,Cancelled,65393.64
+10989,8164,35,Male,Home Appliances,12395.46,5,Credit Card,Cavite,2026-01-17,Pending,61977.299999999996
+10990,3597,26,Female,Electronics,40973.21,4,Credit Card,Cavite,2026-01-03,Cancelled,163892.84
+10991,1901,50,Male,Home Appliances,39990.85,5,GCash,Davao,2026-01-29,Delivered,199954.25
+10992,7060,49,Male,Books,34765.35,3,Cash on Delivery,Iloilo,2026-01-22,Delivered,104296.04999999999
+10993,2677,34,Male,Sports,13680.04,4,Credit Card,Baguio,2026-06-15,Pending,54720.16
+10994,3881,36,Female,Home Appliances,29552.51,1,Maya,Baguio,2026-02-23,In Transit,29552.51
+10995,6622,44,Female,Beauty,18112.6,1,Bank Transfer,Cebu,2026-04-17,Cancelled,18112.6
+10996,9052,23,Male,Beauty,4669.95,3,GCash,Baguio,2026-06-27,Cancelled,14009.849999999999
+10997,2378,52,Male,Beauty,45873.95,5,Maya,Cebu,2026-03-10,Pending,229369.75
+10998,2248,54,Male,Sports,6927.25,2,Credit Card,Cebu,2026-06-07,Pending,13854.5
+10999,6650,51,Female,Clothing,47516.84,3,Cash on Delivery,Davao,2026-05-31,Cancelled,142550.52
+11000,7079,37,Female,Beauty,22355.69,4,GCash,Manila,2026-04-30,In Transit,89422.76
+11001,8036,42,Male,Beauty,9338.13,4,Credit Card,Cebu,2026-02-16,Pending,37352.52
+11002,7487,21,Male,Clothing,27140.86,1,GCash,Cebu,2026-05-29,Delivered,27140.86
+11003,2058,27,Female,Sports,43660.0,4,Credit Card,Cavite,2026-01-20,Cancelled,174640.0
+11004,3048,27,Male,Beauty,36638.02,3,Bank Transfer,Davao,2026-05-31,Pending,109914.06
+11005,7115,41,Female,Books,40347.4,4,Cash on Delivery,Cebu,2026-05-29,Pending,161389.6
+11006,5248,38,Female,Sports,32973.29,3,Bank Transfer,Iloilo,2026-01-21,Pending,98919.87
+11007,3476,28,Male,Beauty,34644.6,2,Credit Card,Manila,2026-01-01,Cancelled,69289.2
+11008,5603,44,Male,Beauty,42474.86,1,Maya,Iloilo,2026-05-23,Delivered,42474.86
+11009,4553,33,Female,Clothing,12558.43,4,Bank Transfer,Baguio,2026-01-17,Delivered,50233.72
+11010,1220,43,Female,Books,24522.31,3,Maya,Manila,2026-02-20,Cancelled,73566.93000000001
+11011,5818,47,Female,Sports,11138.35,5,Credit Card,Baguio,2026-01-14,Pending,55691.75
+11012,8192,33,Female,Home Appliances,49384.63,1,Cash on Delivery,Cavite,2026-02-28,Cancelled,49384.63
+11013,5623,24,Female,Electronics,47208.56,2,Maya,Cebu,2026-03-24,Cancelled,94417.12
+11014,8349,33,Male,Books,2067.4,3,Credit Card,Davao,2026-02-19,Pending,6202.200000000001
+11015,6618,52,Female,Home Appliances,35308.2,2,Maya,Iloilo,2026-05-04,Cancelled,70616.4
+11016,8209,33,Female,Books,46269.89,2,Bank Transfer,Baguio,2026-02-03,In Transit,92539.78
+11017,5576,57,Female,Home Appliances,9110.71,4,Credit Card,Cebu,2026-01-06,Delivered,36442.84
+11018,2871,29,Male,Home Appliances,28440.47,4,Bank Transfer,Iloilo,2026-04-19,In Transit,113761.88
+11019,8915,52,Male,Books,45782.87,3,GCash,Iloilo,2026-02-18,In Transit,137348.61000000002
+11020,2462,38,Female,Clothing,1793.9,5,Credit Card,Cavite,2026-01-06,In Transit,8969.5
+11021,6521,60,Female,Books,34901.27,3,Maya,Cavite,2026-04-27,Cancelled,104703.81
+11022,9536,53,Male,Books,14937.72,5,GCash,Baguio,2026-04-28,Pending,74688.59999999999
+11023,9236,34,Male,Home Appliances,46227.37,2,Bank Transfer,Cebu,2026-01-07,Cancelled,92454.74
+11024,8813,49,Male,Electronics,48555.81,1,Bank Transfer,Davao,2026-04-07,Delivered,48555.81
+11025,3068,58,Male,Home Appliances,47218.9,3,Maya,Baguio,2026-06-28,Cancelled,141656.7
+11026,6753,23,Female,Beauty,23763.29,3,GCash,Iloilo,2026-04-28,Cancelled,71289.87
+11027,8237,41,Male,Books,43115.93,5,Cash on Delivery,Iloilo,2026-05-09,Cancelled,215579.65
+11028,8016,44,Female,Sports,42243.01,2,Maya,Manila,2026-05-21,Cancelled,84486.02
+11029,7191,37,Female,Books,16023.11,2,Bank Transfer,Cebu,2026-06-20,In Transit,32046.22
+11030,2514,42,Male,Clothing,41462.88,5,Credit Card,Manila,2026-01-27,Pending,207314.4
+11031,3598,19,Male,Sports,1946.68,2,GCash,Cavite,2026-04-26,Delivered,3893.36
+11032,2001,26,Male,Home Appliances,29853.87,4,Cash on Delivery,Davao,2026-05-11,Delivered,119415.48
+11033,2033,45,Male,Clothing,11577.44,1,Credit Card,Baguio,2026-02-27,Delivered,11577.44
+11034,7899,55,Female,Books,6116.29,3,GCash,Iloilo,2026-03-30,Cancelled,18348.87
+11035,9465,20,Female,Home Appliances,3939.96,1,Maya,Cebu,2026-04-07,Delivered,3939.96
+11036,6051,37,Female,Home Appliances,34844.81,3,Maya,Iloilo,2026-01-17,In Transit,104534.43
+11037,5476,23,Male,Beauty,17059.76,4,GCash,Cavite,2026-06-22,Pending,68239.04
+11038,1478,56,Female,Beauty,36265.86,2,Cash on Delivery,Manila,2026-04-11,Cancelled,72531.72
+11039,1515,50,Male,Electronics,3361.28,5,GCash,Manila,2026-01-29,Cancelled,16806.4
+11040,2191,18,Female,Beauty,15832.99,4,Credit Card,Baguio,2026-04-12,In Transit,63331.96
+11041,7297,54,Male,Sports,27020.62,1,Credit Card,Cebu,2026-05-03,Delivered,27020.62
+11042,1271,23,Female,Home Appliances,39557.09,5,Maya,Cavite,2026-02-23,Cancelled,197785.44999999998
+11043,9334,62,Female,Beauty,16005.75,2,GCash,Cebu,2026-01-27,Cancelled,32011.5
+11044,8778,51,Male,Electronics,31331.98,4,Maya,Baguio,2026-04-12,In Transit,125327.92
+11045,7008,64,Female,Books,44310.29,5,Cash on Delivery,Cavite,2026-04-27,In Transit,221551.45
+11046,8987,32,Female,Sports,30831.57,4,Credit Card,Cavite,2026-04-14,Delivered,123326.28
+11047,4332,62,Male,Beauty,11724.68,4,Bank Transfer,Manila,2026-02-14,Pending,46898.72
+11048,1787,43,Male,Home Appliances,1317.6,2,Bank Transfer,Manila,2026-04-24,Pending,2635.2
+11049,7222,31,Male,Books,43517.93,3,GCash,Manila,2026-03-28,Delivered,130553.79000000001
+11050,1622,24,Male,Home Appliances,1161.34,5,GCash,Iloilo,2026-01-31,Pending,5806.7
+11051,4841,63,Male,Books,43747.61,2,Bank Transfer,Davao,2026-06-13,In Transit,87495.22
+11052,4676,48,Female,Sports,26493.96,4,GCash,Manila,2026-02-06,In Transit,105975.84
+11053,3572,41,Male,Home Appliances,46959.48,2,Credit Card,Davao,2026-02-05,In Transit,93918.96
+11054,7915,48,Female,Beauty,39959.28,3,Cash on Delivery,Davao,2026-04-29,Pending,119877.84
+11055,6033,46,Female,Beauty,49896.91,5,Cash on Delivery,Cebu,2026-01-05,Pending,249484.55000000002
+11056,8788,59,Male,Electronics,17600.52,3,Maya,Baguio,2026-06-23,Cancelled,52801.56
+11057,6214,49,Female,Books,38382.7,1,Credit Card,Iloilo,2026-02-21,Cancelled,38382.7
+11058,5712,34,Female,Electronics,20156.35,5,GCash,Davao,2026-02-18,Cancelled,100781.75
+11059,1066,31,Male,Clothing,24045.79,3,GCash,Iloilo,2026-01-06,Pending,72137.37
+11060,8533,57,Female,Beauty,31412.52,4,Maya,Cebu,2026-05-03,Cancelled,125650.08
+11061,5616,53,Male,Books,43696.49,5,Maya,Manila,2026-05-18,In Transit,218482.44999999998
+11062,2140,41,Male,Sports,49205.77,5,GCash,Cavite,2026-04-28,Pending,246028.84999999998
+11063,6730,62,Male,Electronics,38436.84,2,GCash,Davao,2026-01-23,Delivered,76873.68
+11064,8465,44,Female,Sports,20946.56,4,Credit Card,Baguio,2026-05-25,Pending,83786.24
+11065,5471,42,Female,Sports,21125.71,1,Maya,Cavite,2026-04-20,Cancelled,21125.71
+11066,4339,49,Female,Sports,36905.36,3,Credit Card,Cebu,2026-02-13,Pending,110716.08
+11067,1548,35,Female,Electronics,12014.98,2,GCash,Iloilo,2026-02-10,Cancelled,24029.96
+11068,8675,63,Male,Clothing,5612.66,3,Bank Transfer,Manila,2026-05-23,Cancelled,16837.98
+11069,9264,35,Female,Electronics,17795.65,1,Bank Transfer,Iloilo,2026-06-21,Delivered,17795.65
+11070,1198,54,Male,Home Appliances,14433.23,1,GCash,Baguio,2026-02-19,Delivered,14433.23
+11071,1571,43,Female,Beauty,14885.78,5,Maya,Davao,2026-02-21,In Transit,74428.90000000001
+11072,1790,26,Female,Electronics,11757.03,1,Bank Transfer,Baguio,2026-03-11,Cancelled,11757.03
+11073,2174,52,Female,Electronics,2200.45,3,Maya,Iloilo,2026-05-31,Pending,6601.349999999999
+11074,1178,25,Female,Clothing,991.91,4,Bank Transfer,Iloilo,2026-06-21,Delivered,3967.64
+11075,3244,37,Female,Home Appliances,49387.35,4,Maya,Cavite,2026-04-19,Delivered,197549.4
+11076,5086,59,Male,Electronics,21445.88,5,Bank Transfer,Baguio,2026-04-28,Cancelled,107229.40000000001
+11077,1734,39,Female,Beauty,19277.9,3,Maya,Baguio,2026-04-19,Pending,57833.700000000004
+11078,7232,36,Female,Beauty,34014.4,3,Credit Card,Baguio,2026-04-05,Delivered,102043.20000000001
+11079,1798,47,Female,Electronics,10990.87,1,Maya,Manila,2026-02-13,Delivered,10990.87
+11080,8601,45,Female,Sports,47503.06,3,Credit Card,Iloilo,2026-06-29,Pending,142509.18
+11081,9979,52,Male,Sports,39338.62,2,Credit Card,Cebu,2026-03-08,Delivered,78677.24
+11082,3795,60,Female,Home Appliances,4561.61,1,GCash,Manila,2026-06-05,Pending,4561.61
+11083,5588,28,Male,Beauty,20937.28,2,Credit Card,Manila,2026-03-08,Cancelled,41874.56
+11084,8297,48,Female,Sports,43968.0,5,Cash on Delivery,Manila,2026-01-18,Delivered,219840.0
+11085,4084,56,Male,Beauty,47242.13,4,Credit Card,Cavite,2026-06-04,Cancelled,188968.52
+11086,1731,53,Male,Home Appliances,23423.34,5,Maya,Cebu,2026-06-28,Pending,117116.7
+11087,2129,47,Male,Home Appliances,30709.23,4,Credit Card,Baguio,2026-03-01,Cancelled,122836.92
+11088,2605,40,Male,Sports,8434.99,5,Maya,Cavite,2026-03-15,Cancelled,42174.95
+11089,3933,36,Male,Electronics,49559.31,3,Maya,Iloilo,2026-02-18,Cancelled,148677.93
+11090,9516,29,Female,Books,11660.42,2,Cash on Delivery,Davao,2026-01-15,In Transit,23320.84
+11091,6074,32,Male,Clothing,47142.32,4,Credit Card,Cavite,2026-03-14,Pending,188569.28
+11092,8099,48,Female,Books,32517.37,1,Credit Card,Davao,2026-05-23,Pending,32517.37
+11093,2490,60,Male,Books,30426.07,2,Bank Transfer,Iloilo,2026-06-28,Pending,60852.14
+11094,1893,54,Male,Beauty,25683.16,1,Bank Transfer,Cebu,2026-02-17,Pending,25683.16
+11095,2390,54,Female,Home Appliances,11610.42,2,GCash,Davao,2026-03-13,Pending,23220.84
+11096,4389,32,Male,Beauty,8908.75,2,Maya,Manila,2026-04-23,Delivered,17817.5
+11097,5239,46,Male,Sports,11102.26,5,Cash on Delivery,Cavite,2026-05-09,Delivered,55511.3
+11098,5479,60,Male,Clothing,9403.27,4,Bank Transfer,Davao,2026-05-15,Delivered,37613.08
+11099,3263,43,Male,Sports,39001.27,4,Credit Card,Iloilo,2026-02-22,Cancelled,156005.08
+11100,4432,61,Female,Electronics,17571.25,2,GCash,Manila,2026-06-08,Cancelled,35142.5
+11101,3371,19,Male,Clothing,2986.35,3,Cash on Delivery,Davao,2026-01-18,Pending,8959.05
+11102,5312,37,Male,Beauty,48458.22,3,Credit Card,Iloilo,2026-01-12,In Transit,145374.66
+11103,2515,32,Female,Beauty,44200.92,1,Credit Card,Cebu,2026-02-17,Pending,44200.92
+11104,7326,21,Female,Sports,46394.84,1,Maya,Iloilo,2026-01-30,Delivered,46394.84
+11105,8088,39,Male,Beauty,49745.9,5,Maya,Cebu,2026-04-07,Pending,248729.5
+11106,6586,55,Male,Beauty,8777.37,2,Bank Transfer,Manila,2026-01-07,Cancelled,17554.74
+11107,3917,40,Female,Books,19872.48,1,Bank Transfer,Iloilo,2026-04-02,Pending,19872.48
+11108,6731,43,Male,Electronics,37936.1,1,Credit Card,Baguio,2026-04-23,Delivered,37936.1
+11109,8686,28,Female,Books,34831.43,2,Credit Card,Cavite,2026-01-03,Pending,69662.86
+11110,2167,45,Male,Beauty,7779.41,5,Bank Transfer,Baguio,2026-04-17,Cancelled,38897.05
+11111,9302,19,Female,Home Appliances,40810.07,1,Bank Transfer,Baguio,2026-03-04,In Transit,40810.07
+11112,6109,25,Female,Books,11299.58,5,Credit Card,Baguio,2026-05-14,Delivered,56497.9
+11113,5327,46,Female,Beauty,11268.5,4,Cash on Delivery,Cavite,2026-04-12,Pending,45074.0
+11114,6810,28,Male,Beauty,26895.02,5,Credit Card,Baguio,2026-01-15,Cancelled,134475.1
+11115,4655,54,Male,Electronics,29687.7,3,Cash on Delivery,Cebu,2026-06-20,Delivered,89063.1
+11116,4793,35,Male,Sports,29046.3,3,Cash on Delivery,Iloilo,2026-04-01,Delivered,87138.9
+11117,7738,31,Male,Clothing,4665.19,5,Credit Card,Manila,2026-03-22,Cancelled,23325.949999999997
+11118,2577,27,Female,Books,43885.3,3,GCash,Baguio,2026-05-26,Pending,131655.90000000002
+11119,3220,52,Female,Books,13353.44,4,Bank Transfer,Baguio,2026-05-30,Pending,53413.76
+11120,2030,26,Female,Books,6562.79,2,Maya,Manila,2026-03-02,Pending,13125.58
+11121,7691,52,Male,Beauty,44448.53,3,Credit Card,Manila,2026-04-30,Delivered,133345.59
+11122,4992,28,Male,Electronics,47787.01,3,Cash on Delivery,Baguio,2026-03-02,In Transit,143361.03
+11123,1913,61,Male,Beauty,43120.17,5,Credit Card,Cebu,2026-02-22,Delivered,215600.84999999998
+11124,7358,29,Female,Beauty,40494.85,4,Bank Transfer,Manila,2026-01-26,Pending,161979.4
+11125,3181,20,Male,Sports,32796.57,2,Cash on Delivery,Iloilo,2026-04-25,Delivered,65593.14
+11126,4197,56,Male,Home Appliances,27587.78,5,Maya,Iloilo,2026-02-09,In Transit,137938.9
+11127,7040,31,Female,Electronics,4440.64,5,Maya,Cebu,2026-03-29,Delivered,22203.2
+11128,2462,45,Female,Books,20481.82,4,Maya,Cavite,2026-04-26,Cancelled,81927.28
+11129,8037,28,Male,Clothing,18697.16,2,GCash,Davao,2026-05-16,Pending,37394.32
+11130,5994,56,Female,Books,13061.71,4,Cash on Delivery,Cebu,2026-01-21,Pending,52246.84
+11131,6308,42,Male,Beauty,36198.66,2,Cash on Delivery,Baguio,2026-02-12,Pending,72397.32
+11132,7221,38,Female,Electronics,24844.2,4,GCash,Davao,2026-01-21,Delivered,99376.8
+11133,8090,27,Female,Electronics,4144.21,5,Cash on Delivery,Baguio,2026-05-11,Delivered,20721.05
+11134,8769,60,Female,Electronics,11087.14,5,GCash,Iloilo,2026-01-31,Delivered,55435.7
+11135,1687,32,Male,Home Appliances,34194.61,1,Credit Card,Manila,2026-06-04,Pending,34194.61
+11136,5661,36,Male,Books,3898.93,3,Bank Transfer,Baguio,2026-01-27,Delivered,11696.789999999999
+11137,2894,39,Male,Home Appliances,42575.23,4,Maya,Iloilo,2026-03-14,Pending,170300.92
+11138,8389,38,Female,Sports,24807.81,1,GCash,Cebu,2026-04-07,Delivered,24807.81
+11139,5922,61,Female,Clothing,24081.27,3,GCash,Baguio,2026-06-10,Pending,72243.81
+11140,7322,49,Female,Sports,29661.15,4,GCash,Iloilo,2026-03-31,Cancelled,118644.6
+11141,4183,40,Female,Beauty,41251.58,2,Credit Card,Manila,2026-02-13,Delivered,82503.16
+11142,4797,30,Male,Home Appliances,17455.68,3,GCash,Baguio,2026-02-12,Pending,52367.04
+11143,6178,22,Male,Home Appliances,33933.01,5,Bank Transfer,Cavite,2026-01-31,Cancelled,169665.05000000002
+11144,4968,21,Male,Sports,28330.03,1,Bank Transfer,Iloilo,2026-04-27,Cancelled,28330.03
+11145,3716,45,Female,Beauty,13424.71,3,Maya,Baguio,2026-03-17,In Transit,40274.13
+11146,1190,31,Female,Electronics,43943.64,3,Credit Card,Manila,2026-05-25,Delivered,131830.91999999998
+11147,2335,25,Male,Beauty,39891.56,5,Bank Transfer,Baguio,2026-05-23,Pending,199457.8
+11148,9181,26,Female,Books,32956.75,4,Cash on Delivery,Baguio,2026-02-03,In Transit,131827.0
+11149,1378,52,Male,Sports,42544.03,2,Cash on Delivery,Cavite,2026-03-21,Delivered,85088.06
+11150,4829,54,Female,Beauty,43377.98,5,Cash on Delivery,Iloilo,2026-01-04,Cancelled,216889.90000000002
+11151,7380,38,Female,Electronics,35447.31,2,GCash,Davao,2026-03-13,Delivered,70894.62
+11152,1615,35,Male,Beauty,41866.97,4,GCash,Baguio,2026-04-08,Pending,167467.88
+11153,3330,50,Male,Home Appliances,34903.83,3,Cash on Delivery,Davao,2026-04-20,Cancelled,104711.49
+11154,2754,25,Female,Clothing,34039.02,2,Maya,Cebu,2026-01-28,In Transit,68078.04
+11155,1463,34,Male,Home Appliances,30968.71,1,Maya,Baguio,2026-05-10,Delivered,30968.71
+11156,5267,60,Male,Clothing,37660.56,1,GCash,Davao,2026-01-17,Delivered,37660.56
+11157,4158,48,Female,Beauty,8014.39,5,Cash on Delivery,Cebu,2026-02-27,In Transit,40071.950000000004
+11158,4624,51,Female,Books,44055.45,4,Maya,Cavite,2026-05-07,Delivered,176221.8
+11159,5938,23,Female,Beauty,43604.99,5,GCash,Iloilo,2026-01-09,Delivered,218024.94999999998
+11160,6417,39,Male,Electronics,1559.44,5,Cash on Delivery,Baguio,2026-01-31,Delivered,7797.200000000001
+11161,7004,31,Female,Beauty,41308.26,5,Credit Card,Iloilo,2026-03-29,Cancelled,206541.30000000002
+11162,9881,20,Female,Clothing,6530.61,1,Cash on Delivery,Cebu,2026-03-03,Cancelled,6530.61
+11163,6603,29,Female,Home Appliances,16822.43,1,Cash on Delivery,Iloilo,2026-01-19,Pending,16822.43
+11164,3212,53,Female,Books,37201.06,5,Bank Transfer,Iloilo,2026-03-22,Delivered,186005.3
+11165,7120,29,Female,Beauty,8121.92,1,Bank Transfer,Manila,2026-04-17,Pending,8121.92
+11166,6818,62,Male,Beauty,40916.55,4,Credit Card,Cebu,2026-02-24,Cancelled,163666.2
+11167,1382,19,Female,Home Appliances,41623.5,5,Credit Card,Iloilo,2026-06-05,Delivered,208117.5
+11168,3256,19,Female,Books,25422.64,1,Cash on Delivery,Davao,2026-04-22,Pending,25422.64
+11169,2412,32,Male,Sports,418.65,2,Maya,Cebu,2026-05-03,Delivered,837.3
+11170,7146,40,Female,Beauty,14423.2,5,Credit Card,Manila,2026-06-27,Delivered,72116.0
+11171,1371,46,Female,Beauty,30884.65,5,Cash on Delivery,Baguio,2026-03-06,In Transit,154423.25
+11172,6806,34,Male,Sports,49061.19,4,GCash,Cavite,2026-05-04,Pending,196244.76
+11173,6565,49,Female,Clothing,31627.49,3,Bank Transfer,Iloilo,2026-01-03,Cancelled,94882.47
+11174,9802,24,Male,Clothing,13064.2,3,Maya,Davao,2026-06-29,Pending,39192.600000000006
+11175,9307,47,Female,Electronics,31736.88,4,Cash on Delivery,Manila,2026-05-18,Pending,126947.52
+11176,8437,45,Male,Home Appliances,27045.27,4,GCash,Cebu,2026-01-21,Pending,108181.08
+11177,1446,31,Male,Books,39014.29,4,Bank Transfer,Cavite,2026-02-06,In Transit,156057.16
+11178,2391,61,Female,Beauty,5438.33,3,GCash,Cavite,2026-01-15,Delivered,16314.99
+11179,2340,47,Male,Beauty,38075.29,4,Cash on Delivery,Iloilo,2026-03-28,Cancelled,152301.16
+11180,3939,34,Male,Electronics,27109.2,1,Credit Card,Manila,2026-04-30,In Transit,27109.2
+11181,6969,49,Female,Beauty,48153.3,5,Bank Transfer,Manila,2026-05-17,Cancelled,240766.5
+11182,5813,63,Female,Home Appliances,17159.42,5,GCash,Davao,2026-02-13,In Transit,85797.09999999999
+11183,4569,23,Male,Electronics,31667.83,2,Credit Card,Baguio,2026-02-08,Delivered,63335.66
+11184,6454,41,Female,Home Appliances,46608.2,2,Maya,Baguio,2026-05-13,Cancelled,93216.4
+11185,4150,23,Male,Electronics,5215.24,5,Cash on Delivery,Baguio,2026-01-25,Pending,26076.199999999997
+11186,7414,44,Male,Beauty,46867.7,1,Cash on Delivery,Cavite,2026-02-25,In Transit,46867.7
+11187,5657,35,Female,Electronics,34425.5,3,Bank Transfer,Cavite,2026-05-01,Cancelled,103276.5
+11188,7947,41,Female,Clothing,3485.07,3,GCash,Cebu,2026-03-31,Delivered,10455.210000000001
+11189,8943,54,Male,Books,15118.08,1,Maya,Cavite,2026-03-05,Cancelled,15118.08
+11190,4662,41,Female,Beauty,35437.79,3,Bank Transfer,Cavite,2026-06-29,In Transit,106313.37
+11191,5482,55,Female,Sports,3460.8,4,Bank Transfer,Manila,2026-03-30,Delivered,13843.2
+11192,5797,51,Male,Books,29150.31,5,GCash,Cebu,2026-04-22,Pending,145751.55000000002
+11193,6068,57,Male,Beauty,17359.56,5,Maya,Manila,2026-03-17,In Transit,86797.8
+11194,6480,64,Male,Books,31083.68,1,GCash,Davao,2026-05-17,In Transit,31083.68
+11195,9033,32,Male,Clothing,2382.53,3,Cash on Delivery,Davao,2026-05-18,Delivered,7147.59
+11196,1983,28,Male,Books,43589.69,2,Credit Card,Cebu,2026-01-10,In Transit,87179.38
+11197,6607,39,Male,Electronics,48677.1,2,Cash on Delivery,Cebu,2026-03-03,Cancelled,97354.2
+11198,9543,41,Female,Books,48447.0,3,Cash on Delivery,Cavite,2026-03-31,Pending,145341.0
+11199,2907,18,Male,Beauty,37507.63,2,Bank Transfer,Davao,2026-03-01,Cancelled,75015.26
+11200,7924,35,Female,Sports,6591.3,1,Cash on Delivery,Iloilo,2026-05-27,Delivered,6591.3
+11201,9737,61,Female,Sports,37937.33,1,Maya,Baguio,2026-04-17,In Transit,37937.33
+11202,5174,29,Male,Home Appliances,1326.89,3,Cash on Delivery,Cavite,2026-02-07,Pending,3980.67
+11203,8265,60,Female,Books,1203.97,2,Maya,Baguio,2026-05-14,Delivered,2407.94
+11204,2990,45,Male,Sports,16248.15,1,GCash,Davao,2026-05-23,Cancelled,16248.15
+11205,6596,57,Female,Books,24483.3,1,Bank Transfer,Baguio,2026-02-16,In Transit,24483.3
+11206,4998,24,Male,Sports,38543.33,4,Maya,Iloilo,2026-06-22,In Transit,154173.32
+11207,4775,40,Male,Books,34196.44,4,Cash on Delivery,Iloilo,2026-05-13,Delivered,136785.76
+11208,5645,38,Male,Beauty,22350.55,1,Bank Transfer,Manila,2026-03-19,Cancelled,22350.55
+11209,3061,51,Male,Books,13753.97,3,Bank Transfer,Cebu,2026-02-22,In Transit,41261.909999999996
+11210,5487,28,Female,Beauty,49856.51,5,Maya,Baguio,2026-03-03,Cancelled,249282.55000000002
+11211,5435,39,Female,Beauty,21366.45,5,Maya,Iloilo,2026-01-23,Pending,106832.25
+11212,3644,59,Female,Home Appliances,22624.21,1,Credit Card,Cebu,2026-02-13,In Transit,22624.21
+11213,2045,52,Female,Sports,8264.83,1,Credit Card,Cebu,2026-02-21,Pending,8264.83
+11214,8951,46,Female,Electronics,39761.0,1,Bank Transfer,Manila,2026-02-15,In Transit,39761.0
+11215,7449,59,Male,Beauty,34714.74,3,Credit Card,Cebu,2026-05-27,Delivered,104144.22
+11216,3681,45,Male,Sports,11116.4,4,Cash on Delivery,Cebu,2026-03-25,In Transit,44465.6
+11217,4199,35,Male,Clothing,4210.81,1,GCash,Cavite,2026-02-16,In Transit,4210.81
+11218,7768,31,Male,Books,34056.92,1,Bank Transfer,Davao,2026-04-01,Cancelled,34056.92
+11219,8440,35,Male,Clothing,32760.11,2,GCash,Manila,2026-02-21,Cancelled,65520.22
+11220,9633,45,Female,Books,13735.65,3,Credit Card,Manila,2026-01-24,Pending,41206.95
+11221,3550,41,Male,Home Appliances,47548.09,1,Maya,Baguio,2026-05-25,Pending,47548.09
+11222,5225,25,Male,Beauty,7637.79,2,Bank Transfer,Cebu,2026-03-30,Pending,15275.58
+11223,1596,59,Female,Electronics,21673.51,5,Credit Card,Baguio,2026-06-23,In Transit,108367.54999999999
+11224,7054,62,Female,Beauty,47186.43,1,Cash on Delivery,Cavite,2026-03-05,In Transit,47186.43
+11225,2505,25,Male,Books,21044.39,1,Bank Transfer,Iloilo,2026-04-29,Pending,21044.39
+11226,7468,21,Male,Electronics,31962.44,2,Bank Transfer,Cebu,2026-06-05,Delivered,63924.88
+11227,8236,44,Female,Beauty,19939.96,3,Maya,Iloilo,2026-06-27,Delivered,59819.88
+11228,2551,53,Male,Electronics,13783.34,1,Bank Transfer,Davao,2026-03-05,In Transit,13783.34
+11229,7852,22,Male,Books,49200.48,5,Maya,Cavite,2026-06-05,Delivered,246002.40000000002
+11230,2449,50,Male,Home Appliances,20525.77,1,Credit Card,Cebu,2026-03-27,Delivered,20525.77
+11231,6953,51,Female,Home Appliances,44715.55,5,Cash on Delivery,Baguio,2026-02-25,Pending,223577.75
+11232,9456,47,Male,Beauty,11574.73,4,Cash on Delivery,Baguio,2026-02-28,Delivered,46298.92
+11233,9042,25,Male,Clothing,10733.92,4,Bank Transfer,Cebu,2026-05-13,Delivered,42935.68
+11234,3659,56,Female,Books,1653.59,5,Bank Transfer,Baguio,2026-06-21,In Transit,8267.949999999999
+11235,8509,64,Female,Beauty,32618.17,3,Credit Card,Cebu,2026-06-19,In Transit,97854.51
+11236,8893,43,Female,Beauty,18489.46,1,Maya,Manila,2026-05-05,In Transit,18489.46
+11237,8445,54,Male,Home Appliances,43231.48,1,Cash on Delivery,Baguio,2026-02-16,Delivered,43231.48
+11238,3721,51,Female,Electronics,23713.17,4,Maya,Cebu,2026-05-01,Pending,94852.68
+11239,3925,24,Male,Books,48412.85,5,Credit Card,Cebu,2026-06-02,Cancelled,242064.25
+11240,8104,57,Female,Electronics,9357.72,1,Cash on Delivery,Baguio,2026-04-12,In Transit,9357.72
+11241,7240,45,Male,Sports,43444.3,1,Cash on Delivery,Manila,2026-02-13,In Transit,43444.3
+11242,1512,56,Female,Sports,38852.18,3,GCash,Baguio,2026-01-15,In Transit,116556.54000000001
+11243,1215,56,Male,Books,38569.0,2,Credit Card,Cebu,2026-04-15,Pending,77138.0
+11244,8299,45,Male,Clothing,42254.68,4,Credit Card,Manila,2026-02-20,Cancelled,169018.72
+11245,4153,31,Female,Sports,38075.1,4,GCash,Iloilo,2026-02-22,Cancelled,152300.4
+11246,8450,55,Female,Home Appliances,31348.39,2,Maya,Davao,2026-02-03,In Transit,62696.78
+11247,2706,21,Male,Clothing,6649.12,1,GCash,Baguio,2026-05-04,Delivered,6649.12
+11248,2567,59,Female,Beauty,1723.06,3,Credit Card,Cavite,2026-03-18,In Transit,5169.18
+11249,2128,35,Male,Sports,46050.31,3,Maya,Cebu,2026-05-16,In Transit,138150.93
+11250,4510,61,Female,Home Appliances,30870.85,4,Cash on Delivery,Manila,2026-05-03,Delivered,123483.4
+11251,8867,42,Female,Beauty,39847.21,3,GCash,Manila,2026-03-11,Delivered,119541.63
+11252,3365,24,Male,Clothing,24127.97,2,Maya,Iloilo,2026-01-21,In Transit,48255.94
+11253,6583,55,Female,Books,5953.68,1,Maya,Baguio,2026-04-18,Pending,5953.68
+11254,5897,45,Female,Beauty,6346.77,2,Maya,Cavite,2026-04-18,Pending,12693.54
+11255,6718,22,Male,Electronics,34309.71,5,GCash,Manila,2026-05-15,Delivered,171548.55
+11256,7001,20,Male,Books,21572.26,4,Cash on Delivery,Iloilo,2026-03-31,In Transit,86289.04
+11257,5567,61,Female,Books,10106.18,3,Maya,Cebu,2026-03-20,Pending,30318.54
+11258,3741,48,Male,Clothing,24630.57,5,GCash,Iloilo,2026-06-26,In Transit,123152.85
+11259,4020,64,Female,Clothing,3304.03,3,Credit Card,Baguio,2026-02-11,In Transit,9912.09
+11260,7256,59,Female,Home Appliances,29140.37,1,GCash,Iloilo,2026-05-31,In Transit,29140.37
+11261,1228,37,Male,Home Appliances,13522.77,1,GCash,Manila,2026-02-21,Pending,13522.77
+11262,9362,36,Male,Electronics,39898.2,1,GCash,Manila,2026-04-12,Cancelled,39898.2
+11263,1294,28,Male,Books,15587.06,3,Maya,Davao,2026-04-15,In Transit,46761.18
+11264,5284,57,Male,Electronics,22815.49,5,GCash,Iloilo,2026-03-20,Pending,114077.45000000001
+11265,9617,20,Male,Electronics,679.86,1,Credit Card,Cebu,2026-04-22,Cancelled,679.86
+11266,7801,40,Male,Clothing,3715.1,5,Maya,Cavite,2026-04-14,Delivered,18575.5
+11267,1918,24,Female,Electronics,19685.43,3,Credit Card,Cavite,2026-01-16,Pending,59056.29
+11268,1498,40,Female,Electronics,24048.95,5,Bank Transfer,Baguio,2026-04-06,Cancelled,120244.75
+11269,3809,24,Male,Beauty,30041.03,3,GCash,Davao,2026-02-06,Pending,90123.09
+11270,5961,63,Female,Home Appliances,14653.96,3,Maya,Iloilo,2026-05-26,Cancelled,43961.88
+11271,4779,51,Female,Home Appliances,34779.6,4,Maya,Cebu,2026-05-28,Cancelled,139118.4
+11272,3118,59,Female,Books,43020.11,3,GCash,Davao,2026-02-15,Pending,129060.33
+11273,7391,36,Female,Home Appliances,39014.56,3,Cash on Delivery,Manila,2026-01-02,Delivered,117043.68
+11274,1145,26,Male,Sports,2076.98,2,Cash on Delivery,Baguio,2026-04-29,In Transit,4153.96
+11275,8942,35,Female,Books,24077.3,1,Credit Card,Iloilo,2026-03-28,Cancelled,24077.3
+11276,5565,58,Female,Beauty,5336.02,4,GCash,Cavite,2026-04-04,In Transit,21344.08
+11277,1192,62,Male,Home Appliances,12178.05,4,GCash,Cebu,2026-01-03,Delivered,48712.2
+11278,6187,59,Male,Beauty,49334.46,4,Bank Transfer,Manila,2026-06-23,In Transit,197337.84
+11279,7637,42,Male,Home Appliances,7210.53,2,Cash on Delivery,Davao,2026-04-21,In Transit,14421.06
+11280,9243,31,Male,Home Appliances,24994.52,3,Cash on Delivery,Baguio,2026-06-26,Pending,74983.56
+11281,3410,61,Female,Beauty,30945.97,1,GCash,Davao,2026-01-01,Pending,30945.97
+11282,2820,42,Male,Electronics,35153.0,5,Credit Card,Cavite,2026-04-15,Delivered,175765.0
+11283,3964,36,Female,Electronics,28026.47,3,GCash,Davao,2026-01-22,Pending,84079.41
+11284,3521,56,Female,Electronics,587.57,2,Credit Card,Cebu,2026-05-22,Cancelled,1175.14
+11285,3568,32,Male,Sports,16390.42,3,Cash on Delivery,Manila,2026-06-22,Delivered,49171.259999999995
+11286,6882,33,Male,Electronics,25933.81,3,Bank Transfer,Iloilo,2026-05-14,Pending,77801.43000000001
+11287,2867,44,Male,Home Appliances,4484.54,2,Maya,Cebu,2026-03-06,Pending,8969.08
+11288,8465,57,Male,Clothing,17596.28,4,Cash on Delivery,Cavite,2026-01-21,Delivered,70385.12
+11289,8602,27,Male,Beauty,1756.84,4,Credit Card,Baguio,2026-01-04,Cancelled,7027.36
+11290,4199,21,Male,Clothing,4021.07,1,GCash,Cavite,2026-05-11,Delivered,4021.07
+11291,7103,36,Female,Sports,19906.47,1,Cash on Delivery,Cavite,2026-04-23,Pending,19906.47
+11292,1240,45,Female,Clothing,6722.52,4,Bank Transfer,Davao,2026-01-30,Pending,26890.08
+11293,4440,38,Female,Books,28420.29,5,Credit Card,Baguio,2026-01-31,Delivered,142101.45
+11294,5631,64,Female,Electronics,34504.3,3,GCash,Cebu,2026-06-11,Cancelled,103512.90000000001
+11295,9274,31,Male,Sports,40049.28,5,Maya,Cavite,2026-01-20,Cancelled,200246.4
+11296,6077,50,Male,Home Appliances,10087.5,3,Credit Card,Cebu,2026-02-23,In Transit,30262.5
+11297,4768,27,Female,Electronics,8457.38,4,GCash,Iloilo,2026-05-06,Cancelled,33829.52
+11298,8995,36,Female,Electronics,5317.94,1,Maya,Davao,2026-06-02,Delivered,5317.94
+11299,9802,47,Female,Clothing,31857.87,1,GCash,Cebu,2026-01-15,Cancelled,31857.87
+11300,7429,39,Male,Books,35353.14,5,Maya,Baguio,2026-06-15,Cancelled,176765.7
+11301,4605,20,Male,Electronics,1676.15,1,Maya,Cavite,2026-05-31,In Transit,1676.15
+11302,3173,54,Male,Beauty,46816.99,4,Maya,Iloilo,2026-06-29,Cancelled,187267.96
+11303,7568,58,Female,Beauty,2693.37,5,GCash,Baguio,2026-02-26,In Transit,13466.849999999999
+11304,3601,35,Female,Electronics,27110.69,3,Maya,Davao,2026-03-20,In Transit,81332.06999999999
+11305,3657,28,Male,Clothing,35482.12,1,Credit Card,Iloilo,2026-06-29,Cancelled,35482.12
+11306,7080,19,Male,Clothing,43561.36,2,Bank Transfer,Iloilo,2026-06-12,Pending,87122.72
+11307,8325,29,Female,Home Appliances,35732.94,1,Bank Transfer,Iloilo,2026-01-14,Delivered,35732.94
+11308,3159,23,Female,Sports,40106.23,3,Maya,Cavite,2026-04-01,Delivered,120318.69
+11309,4830,60,Male,Sports,17038.56,5,Bank Transfer,Manila,2026-01-14,Cancelled,85192.8
+11310,9313,57,Female,Sports,40759.77,3,Bank Transfer,Iloilo,2026-04-09,Delivered,122279.31
+11311,5368,61,Male,Books,4097.73,2,Maya,Baguio,2026-02-02,Delivered,8195.46
+11312,2317,46,Male,Clothing,44751.35,4,Maya,Baguio,2026-06-29,In Transit,179005.4
+11313,5493,47,Female,Home Appliances,27424.86,1,Credit Card,Davao,2026-01-01,Pending,27424.86
+11314,2230,19,Female,Beauty,40883.16,5,Cash on Delivery,Cebu,2026-02-03,Delivered,204415.80000000002
+11315,2133,26,Female,Sports,22670.68,4,GCash,Cebu,2026-01-19,Pending,90682.72
+11316,8607,64,Male,Beauty,32214.53,3,Maya,Manila,2026-06-01,Delivered,96643.59
+11317,2301,19,Female,Beauty,26367.49,5,Maya,Cavite,2026-01-04,Pending,131837.45
+11318,2910,46,Female,Electronics,36606.32,4,Bank Transfer,Cavite,2026-06-13,Pending,146425.28
+11319,9082,50,Male,Books,4173.34,5,Credit Card,Iloilo,2026-03-18,Delivered,20866.7
+11320,9107,27,Male,Home Appliances,3111.57,2,Bank Transfer,Manila,2026-02-27,In Transit,6223.14
+11321,8970,51,Female,Books,12430.45,2,Maya,Davao,2026-06-09,Pending,24860.9
+11322,2916,61,Male,Electronics,8061.28,1,Maya,Davao,2026-05-17,Pending,8061.28
+11323,7996,25,Male,Home Appliances,43602.0,1,Bank Transfer,Cebu,2026-04-13,Delivered,43602.0
+11324,3757,54,Male,Home Appliances,11038.78,2,Maya,Davao,2026-03-08,Pending,22077.56
+11325,7464,50,Female,Clothing,48795.68,5,Cash on Delivery,Iloilo,2026-04-26,Pending,243978.4
+11326,1178,64,Female,Books,16911.1,2,GCash,Baguio,2026-05-28,In Transit,33822.2
+11327,7362,23,Male,Books,9187.68,1,GCash,Davao,2026-04-30,Pending,9187.68
+11328,9683,61,Male,Clothing,39505.96,2,GCash,Manila,2026-01-22,In Transit,79011.92
+11329,1060,57,Male,Beauty,32969.52,2,Cash on Delivery,Iloilo,2026-04-22,Pending,65939.04
+11330,7681,62,Female,Electronics,24959.97,5,Maya,Davao,2026-03-16,Pending,124799.85
+11331,3895,36,Male,Books,27812.64,4,Bank Transfer,Cavite,2026-06-25,In Transit,111250.56
+11332,1585,49,Male,Clothing,35988.17,1,Credit Card,Davao,2026-05-16,In Transit,35988.17
+11333,6823,44,Female,Home Appliances,11499.89,5,Maya,Cavite,2026-05-23,Cancelled,57499.45
+11334,1534,18,Male,Sports,49817.06,2,Cash on Delivery,Iloilo,2026-02-01,Pending,99634.12
+11335,4462,60,Female,Clothing,48742.18,2,Cash on Delivery,Davao,2026-03-08,In Transit,97484.36
+11336,5011,50,Female,Sports,32551.25,4,GCash,Cavite,2026-01-04,Pending,130205.0
+11337,4398,57,Female,Beauty,10057.17,1,Maya,Baguio,2026-01-30,Pending,10057.17
+11338,3155,49,Male,Electronics,34043.39,1,GCash,Cebu,2026-01-13,Pending,34043.39
+11339,6966,22,Male,Sports,3702.7,3,Credit Card,Iloilo,2026-01-21,Delivered,11108.099999999999
+11340,8329,34,Female,Beauty,1629.56,1,GCash,Cavite,2026-02-10,Cancelled,1629.56
+11341,7957,25,Male,Sports,12958.38,4,Credit Card,Manila,2026-05-01,Delivered,51833.52
+11342,6325,59,Female,Home Appliances,23184.89,3,Cash on Delivery,Davao,2026-01-19,Cancelled,69554.67
+11343,9518,51,Male,Home Appliances,43426.8,3,GCash,Cavite,2026-02-17,Pending,130280.40000000001
+11344,5703,26,Female,Home Appliances,36385.74,2,GCash,Cavite,2026-03-27,Pending,72771.48
+11345,3706,40,Female,Home Appliances,37161.06,2,Bank Transfer,Cavite,2026-03-04,In Transit,74322.12
+11346,1001,52,Male,Clothing,21332.12,1,Cash on Delivery,Cebu,2026-05-28,Cancelled,21332.12
+11347,9316,24,Male,Home Appliances,17362.16,3,Bank Transfer,Manila,2026-02-06,Cancelled,52086.479999999996
+11348,2104,32,Male,Home Appliances,18614.83,2,Credit Card,Manila,2026-01-31,Delivered,37229.66
+11349,2861,37,Male,Clothing,49383.71,4,Credit Card,Baguio,2026-03-15,Cancelled,197534.84
+11350,6269,42,Female,Home Appliances,2101.45,2,Cash on Delivery,Cebu,2026-05-26,Pending,4202.9
+11351,7943,20,Female,Beauty,43364.87,2,Credit Card,Cavite,2026-04-17,In Transit,86729.74
+11352,9320,63,Male,Beauty,28975.9,3,Cash on Delivery,Iloilo,2026-04-13,Delivered,86927.70000000001
+11353,1437,41,Male,Books,21986.91,3,Credit Card,Cebu,2026-04-20,In Transit,65960.73
+11354,5846,51,Female,Beauty,36290.36,5,Maya,Cebu,2026-01-20,Cancelled,181451.8
+11355,4129,63,Male,Electronics,24384.78,4,GCash,Manila,2026-05-19,Cancelled,97539.12
+11356,9081,39,Male,Electronics,43683.82,3,Maya,Baguio,2026-03-27,Delivered,131051.45999999999
+11357,1901,28,Male,Electronics,45045.02,1,Cash on Delivery,Baguio,2026-02-13,Cancelled,45045.02
+11358,6398,25,Male,Clothing,21143.87,4,Cash on Delivery,Cebu,2026-03-23,In Transit,84575.48
+11359,7678,56,Female,Beauty,13913.71,4,Maya,Cebu,2026-03-05,Pending,55654.84
+11360,6529,60,Female,Electronics,29658.28,3,GCash,Davao,2026-05-02,Delivered,88974.84
+11361,7604,52,Male,Books,45626.93,4,GCash,Cavite,2026-06-11,Cancelled,182507.72
+11362,4918,63,Female,Clothing,10612.04,3,Bank Transfer,Manila,2026-03-28,In Transit,31836.120000000003
+11363,2067,55,Male,Books,31186.03,2,Credit Card,Cavite,2026-03-06,Pending,62372.06
+11364,1026,25,Male,Beauty,31614.85,5,Bank Transfer,Iloilo,2026-02-24,Cancelled,158074.25
+11365,7937,54,Male,Home Appliances,36682.34,2,GCash,Iloilo,2026-03-15,Delivered,73364.68
+11366,8264,44,Female,Books,6665.23,3,Maya,Baguio,2026-04-27,Cancelled,19995.69
+11367,8118,45,Female,Home Appliances,35819.67,3,Credit Card,Manila,2026-05-09,Cancelled,107459.01
+11368,1547,57,Female,Clothing,45460.72,2,Maya,Cavite,2026-06-15,Cancelled,90921.44
+11369,9758,51,Female,Books,9066.19,1,Bank Transfer,Baguio,2026-05-17,Pending,9066.19
+11370,9895,49,Female,Books,11953.41,1,Cash on Delivery,Iloilo,2026-04-05,Pending,11953.41
+11371,6338,32,Male,Sports,48572.62,1,Maya,Cebu,2026-05-25,Cancelled,48572.62
+11372,4140,61,Male,Clothing,9130.75,3,Bank Transfer,Manila,2026-04-09,Cancelled,27392.25
+11373,8996,34,Female,Clothing,42733.82,4,Bank Transfer,Manila,2026-04-22,Delivered,170935.28
+11374,2590,50,Female,Electronics,24664.67,3,Bank Transfer,Cavite,2026-02-21,Cancelled,73994.01
+11375,8776,64,Female,Beauty,12436.83,4,Cash on Delivery,Davao,2026-05-26,In Transit,49747.32
+11376,5943,63,Male,Books,43550.42,2,Cash on Delivery,Cavite,2026-02-02,In Transit,87100.84
+11377,9997,33,Female,Books,22320.73,5,Cash on Delivery,Cebu,2026-01-04,Delivered,111603.65
+11378,8798,46,Male,Clothing,25789.39,4,Credit Card,Cebu,2026-03-28,Pending,103157.56
+11379,4791,26,Male,Clothing,18025.75,1,Cash on Delivery,Baguio,2026-03-16,Cancelled,18025.75
+11380,2357,50,Female,Beauty,29688.25,3,Cash on Delivery,Manila,2026-06-29,Delivered,89064.75
+11381,9092,46,Male,Clothing,8259.84,2,Cash on Delivery,Baguio,2026-01-09,Pending,16519.68
+11382,4225,30,Male,Home Appliances,19614.97,1,Maya,Cebu,2026-03-05,Delivered,19614.97
+11383,3460,38,Female,Home Appliances,48473.67,2,Cash on Delivery,Davao,2026-01-30,Pending,96947.34
+11384,9737,38,Male,Sports,12980.86,5,Credit Card,Manila,2026-05-16,Cancelled,64904.3
+11385,3728,22,Female,Home Appliances,32871.16,3,Bank Transfer,Cebu,2026-05-13,Delivered,98613.48000000001
+11386,7726,27,Male,Home Appliances,16326.98,3,Maya,Davao,2026-03-17,Cancelled,48980.94
+11387,8481,23,Female,Beauty,38696.31,5,GCash,Cavite,2026-05-09,Delivered,193481.55
+11388,7430,30,Female,Books,6630.6,3,Cash on Delivery,Iloilo,2026-01-15,Pending,19891.800000000003
+11389,4114,18,Male,Home Appliances,48494.07,4,Bank Transfer,Cebu,2026-03-30,Delivered,193976.28
+11390,1616,37,Female,Sports,22744.1,2,Bank Transfer,Iloilo,2026-06-15,In Transit,45488.2
+11391,4644,64,Male,Clothing,11878.92,1,Maya,Baguio,2026-06-19,In Transit,11878.92
+11392,7413,63,Male,Home Appliances,3767.49,5,GCash,Iloilo,2026-05-08,Delivered,18837.449999999997
+11393,2203,25,Female,Sports,8570.92,4,Credit Card,Cebu,2026-06-23,In Transit,34283.68
+11394,3565,27,Male,Beauty,26036.72,1,Bank Transfer,Iloilo,2026-01-26,Cancelled,26036.72
+11395,4174,26,Female,Clothing,16916.46,1,Bank Transfer,Manila,2026-03-02,In Transit,16916.46
+11396,4081,58,Male,Sports,41461.28,5,Bank Transfer,Cebu,2026-05-03,In Transit,207306.4
+11397,3630,20,Male,Home Appliances,21601.29,4,Bank Transfer,Davao,2026-03-08,Cancelled,86405.16
+11398,4161,28,Female,Books,12510.84,1,Maya,Iloilo,2026-05-30,Cancelled,12510.84
+11399,5321,29,Male,Clothing,30895.53,1,GCash,Manila,2026-01-26,Pending,30895.53
+11400,9861,27,Male,Clothing,35368.18,4,Bank Transfer,Baguio,2026-03-24,Cancelled,141472.72
+11401,7269,42,Male,Books,8435.39,3,Credit Card,Baguio,2026-04-18,Delivered,25306.17
+11402,8099,42,Male,Clothing,8464.2,1,Credit Card,Iloilo,2026-04-21,In Transit,8464.2
+11403,8376,28,Male,Home Appliances,1929.9,2,Cash on Delivery,Baguio,2026-03-01,Pending,3859.8
+11404,5078,53,Male,Clothing,36846.46,4,Bank Transfer,Davao,2026-02-08,Cancelled,147385.84
+11405,6801,56,Male,Home Appliances,33223.85,1,Bank Transfer,Cebu,2026-05-03,In Transit,33223.85
+11406,5151,43,Male,Books,23784.08,5,Bank Transfer,Manila,2026-02-05,Delivered,118920.40000000001
+11407,9911,31,Female,Electronics,42224.11,2,Bank Transfer,Cavite,2026-01-21,Delivered,84448.22
+11408,3600,56,Male,Books,40302.94,1,Bank Transfer,Iloilo,2026-06-18,Pending,40302.94
+11409,7175,57,Male,Home Appliances,29309.18,2,Credit Card,Baguio,2026-04-28,Delivered,58618.36
+11410,1666,18,Female,Beauty,43426.74,2,GCash,Cebu,2026-02-17,In Transit,86853.48
+11411,1283,21,Female,Books,10371.48,3,GCash,Cavite,2026-01-26,Cancelled,31114.44
+11412,6840,47,Female,Beauty,5684.79,2,Cash on Delivery,Davao,2026-02-05,Delivered,11369.58
+11413,4565,29,Male,Beauty,13560.51,3,Credit Card,Baguio,2026-06-01,Cancelled,40681.53
+11414,5593,52,Female,Home Appliances,2948.63,4,Bank Transfer,Baguio,2026-05-08,In Transit,11794.52
+11415,2465,30,Female,Home Appliances,26605.36,3,GCash,Manila,2026-05-29,In Transit,79816.08
+11416,9321,48,Male,Electronics,46836.62,5,Maya,Davao,2026-05-26,Cancelled,234183.1
+11417,5734,55,Male,Sports,2063.24,1,Maya,Davao,2026-01-15,In Transit,2063.24
+11418,7257,60,Female,Clothing,6193.28,4,Maya,Iloilo,2026-03-20,Pending,24773.12
+11419,8366,40,Female,Books,22664.73,4,Bank Transfer,Cavite,2026-05-14,Delivered,90658.92
+11420,4672,21,Male,Home Appliances,46700.36,5,Bank Transfer,Manila,2026-06-20,Pending,233501.8
+11421,8382,33,Male,Books,15876.19,3,Cash on Delivery,Iloilo,2026-06-08,Pending,47628.57
+11422,7587,24,Male,Sports,25411.02,1,Cash on Delivery,Manila,2026-01-28,Pending,25411.02
+11423,1992,39,Male,Sports,2174.49,3,Cash on Delivery,Davao,2026-05-16,Cancelled,6523.469999999999
+11424,7858,46,Male,Beauty,7502.33,2,Maya,Manila,2026-06-06,Cancelled,15004.66
+11425,3121,28,Female,Clothing,49332.84,3,Bank Transfer,Manila,2026-05-29,In Transit,147998.52
+11426,3223,50,Male,Electronics,48259.42,4,Maya,Manila,2026-04-30,Cancelled,193037.68
+11427,5522,46,Male,Books,346.51,1,Cash on Delivery,Cebu,2026-03-29,In Transit,346.51
+11428,4188,56,Male,Clothing,47595.41,3,Bank Transfer,Cebu,2026-06-27,Cancelled,142786.23
+11429,4237,29,Male,Electronics,31992.08,1,Credit Card,Cavite,2026-01-31,In Transit,31992.08
+11430,5136,24,Male,Books,43409.12,1,GCash,Cavite,2026-02-16,Delivered,43409.12
+11431,1343,56,Female,Clothing,22791.52,2,GCash,Davao,2026-02-03,In Transit,45583.04
+11432,5704,59,Male,Home Appliances,25828.24,2,Cash on Delivery,Manila,2026-01-02,Delivered,51656.48
+11433,5823,43,Female,Books,24493.44,4,Maya,Davao,2026-04-16,In Transit,97973.76
+11434,5920,57,Male,Clothing,33376.53,5,Credit Card,Cebu,2026-04-04,Cancelled,166882.65
+11435,4201,26,Female,Sports,7068.6,1,Bank Transfer,Manila,2026-03-13,Cancelled,7068.6
+11436,6471,58,Female,Electronics,1595.68,5,Maya,Iloilo,2026-02-21,Delivered,7978.400000000001
+11437,1888,51,Male,Clothing,15465.7,4,Cash on Delivery,Cebu,2026-05-15,Pending,61862.8
+11438,8127,62,Male,Home Appliances,35263.57,1,Maya,Cebu,2026-05-27,Pending,35263.57
+11439,4720,30,Male,Books,10172.49,1,Cash on Delivery,Cebu,2026-03-31,In Transit,10172.49
+11440,3883,53,Male,Books,33704.28,5,GCash,Manila,2026-04-02,Cancelled,168521.4
+11441,5212,42,Male,Books,48498.61,3,GCash,Cavite,2026-05-23,Pending,145495.83000000002
+11442,7961,41,Female,Home Appliances,4785.65,2,Maya,Baguio,2026-03-19,Cancelled,9571.3
+11443,3415,61,Male,Electronics,33662.85,3,Credit Card,Iloilo,2026-06-25,Cancelled,100988.54999999999
+11444,4001,34,Male,Books,22243.14,5,Bank Transfer,Iloilo,2026-05-05,Cancelled,111215.7
+11445,2738,19,Female,Electronics,43420.3,2,Cash on Delivery,Davao,2026-05-22,In Transit,86840.6
+11446,2364,30,Male,Clothing,8939.77,3,Bank Transfer,Manila,2026-05-11,Delivered,26819.31
+11447,3708,48,Female,Sports,34662.04,2,GCash,Cavite,2026-02-19,In Transit,69324.08
+11448,1924,46,Male,Sports,41921.95,1,Credit Card,Cebu,2026-04-03,Pending,41921.95
+11449,1151,45,Female,Electronics,47236.25,3,Credit Card,Baguio,2026-05-04,Delivered,141708.75
+11450,9777,44,Male,Electronics,34194.08,2,Bank Transfer,Manila,2026-02-23,Pending,68388.16
+11451,9044,32,Female,Sports,24909.02,2,GCash,Manila,2026-05-14,Delivered,49818.04
+11452,1912,48,Female,Books,30930.58,2,Bank Transfer,Cavite,2026-06-26,Delivered,61861.16
+11453,3321,57,Male,Beauty,43458.36,3,Maya,Baguio,2026-05-31,In Transit,130375.08
+11454,1495,32,Male,Beauty,28573.43,4,Credit Card,Cebu,2026-03-19,Cancelled,114293.72
+11455,3148,50,Male,Home Appliances,1616.31,3,Credit Card,Manila,2026-03-19,Cancelled,4848.93
+11456,1556,37,Female,Sports,46554.34,5,Maya,Iloilo,2026-01-20,Delivered,232771.69999999998
+11457,2552,59,Female,Sports,34507.38,3,GCash,Iloilo,2026-04-01,In Transit,103522.13999999998
+11458,3120,29,Female,Home Appliances,33858.02,2,Credit Card,Baguio,2026-04-09,Pending,67716.04
+11459,4085,54,Male,Beauty,10862.19,1,Cash on Delivery,Cebu,2026-06-22,Pending,10862.19
+11460,4504,26,Male,Clothing,32978.38,3,Cash on Delivery,Baguio,2026-02-25,Cancelled,98935.13999999998
+11461,1156,40,Female,Books,19753.83,3,GCash,Manila,2026-01-02,Cancelled,59261.490000000005
+11462,9926,25,Male,Books,32596.53,2,Maya,Iloilo,2026-04-15,Pending,65193.06
+11463,8505,49,Female,Clothing,5418.99,1,Bank Transfer,Davao,2026-06-22,Pending,5418.99
+11464,8162,31,Male,Clothing,32926.48,1,GCash,Baguio,2026-06-17,In Transit,32926.48
+11465,6523,44,Male,Beauty,49970.74,5,Bank Transfer,Davao,2026-04-22,Pending,249853.69999999998
+11466,8543,42,Female,Home Appliances,2505.78,3,GCash,Davao,2026-01-24,In Transit,7517.34
+11467,9055,30,Male,Clothing,48860.99,1,Cash on Delivery,Cavite,2026-06-06,Cancelled,48860.99
+11468,5654,38,Male,Home Appliances,20404.71,1,Maya,Iloilo,2026-04-19,Pending,20404.71
+11469,7250,62,Male,Electronics,43550.6,4,Cash on Delivery,Baguio,2026-03-09,Cancelled,174202.4
+11470,8246,48,Male,Books,39141.04,4,Maya,Davao,2026-04-24,Delivered,156564.16
+11471,1154,54,Male,Beauty,28394.11,1,Bank Transfer,Manila,2026-03-25,Delivered,28394.11
+11472,8950,60,Female,Books,36948.62,5,GCash,Cavite,2026-02-18,Delivered,184743.1
+11473,1996,22,Male,Beauty,43937.93,1,Credit Card,Cebu,2026-02-01,Pending,43937.93
+11474,5626,30,Female,Electronics,20266.6,2,Credit Card,Cavite,2026-03-02,Cancelled,40533.2
+11475,3905,45,Male,Books,16418.95,3,Maya,Cebu,2026-06-19,Pending,49256.850000000006
+11476,1153,60,Male,Electronics,33412.91,5,Maya,Iloilo,2026-05-09,Cancelled,167064.55000000002
+11477,8853,42,Female,Beauty,40411.51,2,Cash on Delivery,Baguio,2026-04-12,In Transit,80823.02
+11478,7481,52,Female,Clothing,38138.03,5,Credit Card,Baguio,2026-02-04,Pending,190690.15
+11479,6599,64,Male,Books,39910.9,2,Cash on Delivery,Cebu,2026-02-20,Delivered,79821.8
+11480,2716,56,Male,Electronics,21835.61,3,Bank Transfer,Manila,2026-02-14,In Transit,65506.83
+11481,1786,24,Female,Sports,40909.93,3,Credit Card,Cebu,2026-03-18,Cancelled,122729.79000000001
+11482,5368,55,Female,Books,6098.43,4,Bank Transfer,Cebu,2026-04-23,Pending,24393.72
+11483,9096,49,Female,Books,27270.01,2,GCash,Baguio,2026-03-06,Cancelled,54540.02
+11484,5272,20,Female,Books,387.36,4,Cash on Delivery,Davao,2026-01-14,Cancelled,1549.44
+11485,4767,62,Male,Home Appliances,16296.83,2,Maya,Manila,2026-04-03,Pending,32593.66
+11486,9834,56,Male,Electronics,18386.43,4,Credit Card,Baguio,2026-05-11,Pending,73545.72
+11487,6994,54,Male,Electronics,19869.02,3,Cash on Delivery,Cavite,2026-01-24,Cancelled,59607.06
+11488,8216,39,Male,Books,34803.81,5,Maya,Cebu,2026-03-06,Cancelled,174019.05
+11489,9857,25,Male,Clothing,19489.05,4,GCash,Davao,2026-06-25,In Transit,77956.2
+11490,4426,34,Female,Books,22489.81,2,Credit Card,Manila,2026-05-18,Delivered,44979.62
+11491,4783,44,Female,Home Appliances,11953.45,2,Bank Transfer,Iloilo,2026-01-13,Cancelled,23906.9
+11492,6427,50,Female,Beauty,18725.26,3,GCash,Manila,2026-05-22,Delivered,56175.78
+11493,8011,63,Male,Home Appliances,11440.75,2,Maya,Manila,2026-04-10,In Transit,22881.5
+11494,9052,34,Female,Clothing,3752.48,1,Credit Card,Cebu,2026-05-18,Delivered,3752.48
+11495,4701,59,Male,Books,30212.08,5,Credit Card,Cebu,2026-06-17,Delivered,151060.40000000002
+11496,3349,29,Male,Electronics,33443.82,4,GCash,Iloilo,2026-05-31,In Transit,133775.28
+11497,8011,63,Male,Sports,31012.57,5,Credit Card,Iloilo,2026-04-09,Cancelled,155062.85
+11498,8055,44,Female,Books,23228.35,3,Maya,Iloilo,2026-02-24,Delivered,69685.04999999999
+11499,2212,25,Male,Clothing,19051.31,4,GCash,Baguio,2026-03-04,Cancelled,76205.24
+11500,7965,40,Male,Electronics,43180.35,4,Bank Transfer,Baguio,2026-03-12,Cancelled,172721.4
+11501,7704,59,Female,Home Appliances,26002.18,1,GCash,Cebu,2026-06-19,Pending,26002.18
+11502,8433,46,Male,Beauty,24011.18,3,GCash,Cebu,2026-04-09,Cancelled,72033.54000000001
+11503,3511,37,Female,Beauty,1379.54,2,Bank Transfer,Iloilo,2026-03-07,Cancelled,2759.08
+11504,1143,33,Male,Books,17128.27,1,Maya,Baguio,2026-03-20,Delivered,17128.27
+11505,8367,34,Female,Home Appliances,19071.76,1,Cash on Delivery,Davao,2026-03-14,Cancelled,19071.76
+11506,4228,33,Male,Sports,20001.26,5,Cash on Delivery,Baguio,2026-02-16,Cancelled,100006.29999999999
+11507,5582,36,Male,Sports,29050.6,5,Bank Transfer,Cebu,2026-03-22,Pending,145253.0
+11508,7031,25,Female,Clothing,26726.77,5,Maya,Baguio,2026-05-06,Pending,133633.85
+11509,5243,55,Male,Beauty,30434.46,1,Credit Card,Cebu,2026-02-21,Delivered,30434.46
+11510,3713,55,Female,Home Appliances,38267.67,2,Bank Transfer,Iloilo,2026-05-26,Delivered,76535.34
+11511,5185,46,Male,Books,40667.99,4,Cash on Delivery,Iloilo,2026-05-26,Pending,162671.96
+11512,8328,58,Female,Electronics,35934.34,5,Maya,Iloilo,2026-06-01,Pending,179671.69999999998
+11513,5633,53,Male,Books,47780.63,2,GCash,Davao,2026-01-23,In Transit,95561.26
+11514,4192,43,Male,Books,1009.81,3,Maya,Davao,2026-05-20,Cancelled,3029.43
+11515,1300,48,Male,Home Appliances,9869.32,5,Maya,Cebu,2026-05-31,Delivered,49346.6
+11516,1723,61,Female,Beauty,477.39,4,Cash on Delivery,Manila,2026-01-21,Delivered,1909.56
+11517,6694,29,Female,Home Appliances,32408.99,3,Cash on Delivery,Cavite,2026-03-05,Cancelled,97226.97
+11518,4010,34,Female,Electronics,44911.72,3,Credit Card,Davao,2026-03-13,Cancelled,134735.16
+11519,6555,32,Female,Home Appliances,12249.77,4,Credit Card,Cebu,2026-06-11,Delivered,48999.08
+11520,1067,26,Female,Clothing,46359.02,5,Bank Transfer,Baguio,2026-05-10,Pending,231795.09999999998
+11521,3506,56,Male,Books,3107.34,1,GCash,Iloilo,2026-03-10,Pending,3107.34
+11522,2537,59,Male,Beauty,46728.36,4,Credit Card,Iloilo,2026-06-08,Cancelled,186913.44
+11523,1397,29,Male,Sports,17645.97,4,Cash on Delivery,Iloilo,2026-03-09,Delivered,70583.88
+11524,6680,49,Male,Electronics,5160.9,4,Maya,Cebu,2026-05-27,Cancelled,20643.6
+11525,5825,42,Male,Sports,24345.0,3,Bank Transfer,Iloilo,2026-05-08,Pending,73035.0
+11526,9747,56,Female,Books,12913.15,2,Credit Card,Davao,2026-04-17,In Transit,25826.3
+11527,7048,35,Male,Home Appliances,14315.16,1,Maya,Baguio,2026-04-19,In Transit,14315.16
+11528,4661,32,Female,Sports,15433.77,5,Maya,Iloilo,2026-03-13,Pending,77168.85
+11529,3941,49,Male,Clothing,40170.99,5,Credit Card,Cebu,2026-04-13,Cancelled,200854.94999999998
+11530,8067,23,Female,Home Appliances,27004.15,2,GCash,Baguio,2026-05-21,In Transit,54008.3
+11531,6091,61,Female,Books,15634.25,4,GCash,Iloilo,2026-03-06,Pending,62537.0
+11532,2601,60,Female,Sports,30555.66,1,Bank Transfer,Manila,2026-05-14,Delivered,30555.66
+11533,2480,52,Male,Electronics,35835.92,5,GCash,Iloilo,2026-04-22,Cancelled,179179.59999999998
+11534,7230,51,Male,Sports,13703.94,5,Bank Transfer,Cavite,2026-06-04,Cancelled,68519.7
+11535,4276,55,Male,Sports,20736.1,4,Cash on Delivery,Davao,2026-03-20,In Transit,82944.4
+11536,7447,22,Male,Beauty,6182.12,2,Credit Card,Baguio,2026-06-29,Cancelled,12364.24
+11537,6499,35,Female,Sports,9139.35,1,Maya,Davao,2026-05-06,In Transit,9139.35
+11538,7273,33,Female,Books,34087.78,2,Bank Transfer,Manila,2026-05-01,In Transit,68175.56
+11539,2299,25,Female,Electronics,9153.77,2,GCash,Manila,2026-03-28,Pending,18307.54
+11540,6818,42,Female,Books,26305.65,1,Bank Transfer,Cavite,2026-02-17,In Transit,26305.65
+11541,7701,49,Male,Clothing,35481.41,1,Bank Transfer,Davao,2026-03-29,Delivered,35481.41
+11542,5994,43,Female,Home Appliances,5433.16,5,GCash,Baguio,2026-03-09,Cancelled,27165.8
+11543,8489,39,Male,Sports,28408.88,5,GCash,Manila,2026-06-21,In Transit,142044.4
+11544,9269,48,Female,Beauty,12902.48,1,Credit Card,Manila,2026-04-11,Cancelled,12902.48
+11545,3831,60,Female,Electronics,48150.05,3,Maya,Iloilo,2026-01-17,In Transit,144450.15000000002
+11546,3721,27,Female,Beauty,24228.93,5,Credit Card,Cavite,2026-02-07,Pending,121144.65
+11547,2532,29,Male,Beauty,40319.03,3,Credit Card,Cebu,2026-05-18,Delivered,120957.09
+11548,9429,45,Male,Beauty,27556.3,1,GCash,Manila,2026-02-23,Cancelled,27556.3
+11549,6253,23,Female,Sports,2266.29,5,GCash,Baguio,2026-05-14,Pending,11331.45
+11550,2996,37,Female,Electronics,31694.25,2,Maya,Baguio,2026-05-14,Cancelled,63388.5
+11551,6311,22,Female,Electronics,47575.03,1,Bank Transfer,Iloilo,2026-02-21,Pending,47575.03
+11552,1277,40,Male,Beauty,30120.43,4,Credit Card,Baguio,2026-01-15,Delivered,120481.72
+11553,4089,26,Male,Home Appliances,40977.52,3,Maya,Iloilo,2026-03-09,In Transit,122932.56
+11554,1523,46,Male,Sports,44221.9,1,Credit Card,Manila,2026-04-22,Pending,44221.9
+11555,5275,33,Female,Sports,11481.18,1,Bank Transfer,Manila,2026-04-14,Cancelled,11481.18
+11556,6365,63,Male,Books,10681.04,5,Credit Card,Manila,2026-01-07,Cancelled,53405.200000000004
+11557,4122,39,Female,Sports,30587.95,5,Cash on Delivery,Manila,2026-02-20,Pending,152939.75
+11558,9167,25,Male,Beauty,20610.32,5,Maya,Cebu,2026-02-27,Delivered,103051.6
+11559,6190,37,Female,Clothing,42009.08,4,GCash,Cavite,2026-04-19,Delivered,168036.32
+11560,5575,31,Female,Beauty,45011.15,5,Credit Card,Cavite,2026-04-21,In Transit,225055.75
+11561,8727,56,Male,Electronics,17735.73,1,Maya,Cebu,2026-06-03,In Transit,17735.73
+11562,2797,54,Female,Sports,11919.84,5,Maya,Manila,2026-01-31,Cancelled,59599.2
+11563,3131,51,Female,Sports,39048.22,2,Credit Card,Baguio,2026-04-02,Cancelled,78096.44
+11564,8322,28,Female,Books,13812.82,5,GCash,Iloilo,2026-04-16,In Transit,69064.1
+11565,7500,57,Male,Clothing,41148.45,4,GCash,Cavite,2026-01-13,In Transit,164593.8
+11566,1815,50,Female,Sports,21244.54,2,Credit Card,Davao,2026-05-26,In Transit,42489.08
+11567,9634,48,Male,Books,33410.74,1,Maya,Iloilo,2026-04-29,Pending,33410.74
+11568,7666,61,Male,Books,4867.21,1,GCash,Davao,2026-05-21,In Transit,4867.21
+11569,1142,51,Female,Clothing,31230.58,3,Credit Card,Davao,2026-04-25,Pending,93691.74
+11570,2410,24,Male,Beauty,22643.21,2,Credit Card,Manila,2026-06-01,Pending,45286.42
+11571,1534,40,Female,Beauty,29371.76,3,Credit Card,Davao,2026-02-26,In Transit,88115.28
+11572,4364,63,Male,Beauty,8483.91,2,Maya,Manila,2026-05-06,Delivered,16967.82
+11573,2032,24,Female,Home Appliances,36870.0,2,GCash,Cebu,2026-06-06,Delivered,73740.0
+11574,4342,42,Male,Beauty,43153.57,4,Maya,Baguio,2026-02-23,Cancelled,172614.28
+11575,7085,20,Female,Clothing,10915.32,3,Cash on Delivery,Davao,2026-05-13,In Transit,32745.96
+11576,5500,55,Female,Home Appliances,4876.16,4,GCash,Baguio,2026-06-12,Cancelled,19504.64
+11577,2172,37,Female,Beauty,1279.57,2,Maya,Manila,2026-01-19,In Transit,2559.14
+11578,5517,51,Female,Home Appliances,32134.38,1,GCash,Davao,2026-03-18,Cancelled,32134.38
+11579,9007,61,Male,Clothing,30393.99,2,Cash on Delivery,Iloilo,2026-03-10,Pending,60787.98
+11580,2641,61,Male,Beauty,27380.2,4,Bank Transfer,Cebu,2026-02-13,In Transit,109520.8
+11581,1471,47,Female,Electronics,11674.16,3,Credit Card,Cavite,2026-02-07,Delivered,35022.479999999996
+11582,3940,34,Male,Sports,19606.21,3,Maya,Cebu,2026-03-03,In Transit,58818.63
+11583,9738,27,Female,Clothing,29764.37,4,Cash on Delivery,Davao,2026-01-22,Cancelled,119057.48
+11584,5726,52,Female,Books,24888.67,3,Cash on Delivery,Cebu,2026-03-14,Cancelled,74666.01
+11585,8670,37,Male,Books,49390.5,5,GCash,Cavite,2026-06-17,Cancelled,246952.5
+11586,4723,35,Male,Clothing,6908.34,1,GCash,Iloilo,2026-06-03,Cancelled,6908.34
+11587,1363,62,Female,Books,34787.71,1,Credit Card,Baguio,2026-05-05,Cancelled,34787.71
+11588,4309,61,Male,Clothing,20275.51,1,GCash,Iloilo,2026-01-05,Cancelled,20275.51
+11589,1545,44,Female,Electronics,21467.16,3,Maya,Cebu,2026-02-23,Delivered,64401.479999999996
+11590,4240,53,Male,Clothing,35908.13,3,Maya,Cavite,2026-03-27,Cancelled,107724.38999999998
+11591,7665,40,Male,Beauty,34652.56,2,Maya,Baguio,2026-06-26,Delivered,69305.12
+11592,2936,49,Male,Beauty,49563.67,2,Bank Transfer,Cavite,2026-01-03,In Transit,99127.34
+11593,1882,27,Male,Home Appliances,6506.88,1,Maya,Iloilo,2026-02-07,Pending,6506.88
+11594,4840,28,Male,Books,5295.07,5,GCash,Manila,2026-05-22,Delivered,26475.35
+11595,7923,55,Female,Sports,36244.51,2,GCash,Manila,2026-06-24,In Transit,72489.02
+11596,5611,23,Male,Books,28961.51,2,Maya,Baguio,2026-05-22,Pending,57923.02
+11597,6204,58,Male,Clothing,13780.62,3,Cash on Delivery,Baguio,2026-03-14,Delivered,41341.86
+11598,8288,64,Female,Sports,4063.03,5,Cash on Delivery,Baguio,2026-02-07,Delivered,20315.15
+11599,4203,51,Female,Sports,4374.35,1,Cash on Delivery,Manila,2026-06-21,In Transit,4374.35
+11600,3244,53,Female,Books,44720.12,2,Credit Card,Iloilo,2026-05-05,Cancelled,89440.24
+11601,1018,54,Male,Sports,9674.18,5,Bank Transfer,Baguio,2026-03-11,Delivered,48370.9
+11602,1641,34,Male,Sports,16236.24,5,Maya,Manila,2026-03-06,Delivered,81181.2
+11603,4083,57,Female,Beauty,11410.15,1,Credit Card,Baguio,2026-01-25,In Transit,11410.15
+11604,6200,57,Female,Electronics,17814.32,5,Cash on Delivery,Baguio,2026-01-16,Cancelled,89071.6
+11605,9521,29,Female,Clothing,3564.25,5,Maya,Cavite,2026-01-15,Pending,17821.25
+11606,1865,38,Female,Books,26001.08,5,Credit Card,Baguio,2026-05-11,Cancelled,130005.40000000001
+11607,1773,57,Male,Beauty,3473.87,2,GCash,Manila,2026-02-06,Cancelled,6947.74
+11608,5732,36,Male,Home Appliances,40037.79,1,Cash on Delivery,Iloilo,2026-05-05,In Transit,40037.79
+11609,4518,20,Male,Sports,11762.23,5,Credit Card,Manila,2026-04-23,Cancelled,58811.149999999994
+11610,7795,35,Male,Sports,27046.59,5,GCash,Manila,2026-06-15,In Transit,135232.95
+11611,7984,36,Male,Books,44015.95,2,Cash on Delivery,Baguio,2026-01-01,Pending,88031.9
+11612,3567,64,Female,Electronics,32578.78,1,Bank Transfer,Cavite,2026-03-12,Delivered,32578.78
+11613,2674,23,Male,Electronics,26694.59,3,Cash on Delivery,Davao,2026-04-13,Delivered,80083.77
+11614,1739,33,Female,Books,16284.25,2,Bank Transfer,Davao,2026-01-19,In Transit,32568.5
+11615,2545,25,Female,Books,16716.8,1,Bank Transfer,Davao,2026-02-21,In Transit,16716.8
+11616,6127,35,Female,Beauty,33507.4,5,Bank Transfer,Manila,2026-04-28,Cancelled,167537.0
+11617,7947,60,Male,Books,49707.55,1,Maya,Baguio,2026-06-07,Cancelled,49707.55
+11618,7620,56,Female,Home Appliances,33125.78,1,Maya,Davao,2026-04-17,Delivered,33125.78
+11619,5555,29,Male,Beauty,27933.39,1,Bank Transfer,Cebu,2026-02-24,Delivered,27933.39
+11620,6645,62,Female,Sports,36559.46,3,GCash,Cebu,2026-01-14,Delivered,109678.38
+11621,9943,27,Male,Sports,23313.76,1,Bank Transfer,Cebu,2026-01-13,In Transit,23313.76
+11622,8124,24,Female,Sports,3101.1,3,Credit Card,Iloilo,2026-03-25,Pending,9303.3
+11623,4732,63,Male,Sports,28158.61,5,Bank Transfer,Baguio,2026-03-31,Pending,140793.05
+11624,3283,18,Female,Clothing,47885.5,3,Maya,Manila,2026-01-27,In Transit,143656.5
+11625,9669,53,Female,Home Appliances,8847.62,5,Maya,Manila,2026-03-30,Cancelled,44238.100000000006
+11626,7998,38,Female,Beauty,34531.24,5,Credit Card,Baguio,2026-05-17,Pending,172656.19999999998
+11627,6413,54,Female,Beauty,10126.59,3,Credit Card,Cavite,2026-02-10,Cancelled,30379.77
+11628,2269,41,Male,Sports,26837.8,2,Cash on Delivery,Cavite,2026-02-17,Delivered,53675.6
+11629,8868,42,Male,Electronics,4924.15,4,GCash,Iloilo,2026-01-12,Delivered,19696.6
+11630,3603,24,Male,Beauty,22573.51,1,GCash,Baguio,2026-05-18,Cancelled,22573.51
+11631,6961,59,Female,Home Appliances,37832.55,4,GCash,Cavite,2026-01-06,Delivered,151330.2
+11632,9569,34,Female,Books,17443.82,1,Maya,Iloilo,2026-06-11,In Transit,17443.82
+11633,8557,46,Female,Home Appliances,33279.1,1,GCash,Davao,2026-06-29,Cancelled,33279.1
+11634,2680,47,Female,Sports,39792.95,5,Cash on Delivery,Davao,2026-02-10,Cancelled,198964.75
+11635,9433,24,Female,Sports,46366.17,1,Cash on Delivery,Iloilo,2026-01-06,Cancelled,46366.17
+11636,6682,50,Female,Clothing,11808.64,1,GCash,Baguio,2026-05-10,Pending,11808.64
+11637,9084,24,Male,Beauty,20025.86,3,Credit Card,Davao,2026-01-15,Cancelled,60077.58
+11638,6367,41,Male,Beauty,7705.56,4,Cash on Delivery,Baguio,2026-05-25,Cancelled,30822.24
+11639,1069,28,Male,Beauty,49624.93,3,Credit Card,Cavite,2026-01-16,Cancelled,148874.79
+11640,4924,26,Male,Sports,46357.35,1,Maya,Davao,2026-06-05,Pending,46357.35
+11641,7200,29,Male,Beauty,27043.86,5,Cash on Delivery,Cavite,2026-03-26,Delivered,135219.3
+11642,3007,52,Male,Electronics,42117.46,3,Credit Card,Baguio,2026-01-10,Pending,126352.38
+11643,9992,21,Male,Electronics,26095.8,3,GCash,Baguio,2026-05-18,In Transit,78287.4
+11644,9119,53,Male,Books,31216.93,2,Maya,Cebu,2026-05-18,Cancelled,62433.86
+11645,3779,45,Female,Beauty,4547.31,1,Bank Transfer,Iloilo,2026-06-05,In Transit,4547.31
+11646,5920,30,Female,Clothing,37787.99,5,Bank Transfer,Manila,2026-06-01,Pending,188939.94999999998
+11647,1755,40,Female,Books,6472.9,3,GCash,Iloilo,2026-01-19,Delivered,19418.699999999997
+11648,7495,36,Female,Sports,41320.77,3,Maya,Baguio,2026-03-09,Delivered,123962.31
+11649,6935,59,Female,Beauty,39123.2,5,Maya,Baguio,2026-02-11,Cancelled,195616.0
+11650,3330,54,Female,Electronics,35466.36,1,Maya,Iloilo,2026-05-20,Delivered,35466.36
+11651,6705,56,Female,Clothing,1904.4,2,Maya,Baguio,2026-05-26,Pending,3808.8
+11652,9301,41,Male,Books,15226.1,3,Bank Transfer,Cavite,2026-05-31,Pending,45678.3
+11653,2016,33,Male,Clothing,13229.32,2,Credit Card,Davao,2026-03-25,Delivered,26458.64
+11654,8347,50,Female,Beauty,18070.81,4,Maya,Baguio,2026-05-14,Cancelled,72283.24
+11655,9216,29,Male,Home Appliances,4473.37,1,Credit Card,Iloilo,2026-02-22,Cancelled,4473.37
+11656,5938,51,Male,Clothing,46854.2,4,Maya,Iloilo,2026-04-08,Pending,187416.8
+11657,3838,24,Male,Clothing,27734.73,4,Cash on Delivery,Iloilo,2026-02-11,Delivered,110938.92
+11658,1737,28,Male,Sports,15345.66,4,Cash on Delivery,Cebu,2026-01-30,Pending,61382.64
+11659,7200,48,Male,Electronics,19909.38,1,Cash on Delivery,Cavite,2026-01-09,Pending,19909.38
+11660,9371,46,Female,Beauty,22415.41,1,Maya,Cavite,2026-06-19,In Transit,22415.41
+11661,1231,30,Male,Clothing,30069.66,5,Credit Card,Cebu,2026-02-03,Pending,150348.3
+11662,2917,48,Female,Beauty,25832.4,2,Bank Transfer,Cavite,2026-06-17,Cancelled,51664.8
+11663,9534,19,Female,Electronics,45977.66,2,GCash,Cebu,2026-03-29,Delivered,91955.32
+11664,6918,56,Female,Sports,24898.48,5,Bank Transfer,Cavite,2026-05-25,Delivered,124492.4
+11665,3623,32,Male,Beauty,49608.68,5,Maya,Cebu,2026-06-06,In Transit,248043.4
+11666,9646,28,Female,Electronics,42586.11,4,Cash on Delivery,Cebu,2026-02-19,In Transit,170344.44
+11667,7401,51,Female,Electronics,10504.67,5,Cash on Delivery,Cavite,2026-03-17,Cancelled,52523.35
+11668,8072,56,Female,Books,46536.7,3,Credit Card,Cebu,2026-06-26,In Transit,139610.09999999998
+11669,3276,21,Female,Sports,5906.68,2,Maya,Cavite,2026-02-15,Pending,11813.36
+11670,8393,28,Male,Sports,40890.74,5,Bank Transfer,Cebu,2026-02-15,Pending,204453.69999999998
+11671,9787,46,Female,Beauty,19093.1,3,Maya,Iloilo,2026-05-06,Cancelled,57279.299999999996
+11672,4874,19,Female,Home Appliances,43910.92,3,Maya,Manila,2026-01-17,Delivered,131732.76
+11673,5530,33,Female,Books,43416.03,3,Cash on Delivery,Cavite,2026-03-07,Cancelled,130248.09
+11674,8164,56,Female,Sports,40315.68,3,Bank Transfer,Cebu,2026-04-14,In Transit,120947.04000000001
+11675,5497,30,Male,Electronics,39522.52,4,GCash,Iloilo,2026-01-05,Delivered,158090.08
+11676,8933,54,Female,Sports,15303.49,3,Cash on Delivery,Manila,2026-05-03,Delivered,45910.47
+11677,3135,34,Female,Home Appliances,4137.87,4,Bank Transfer,Cebu,2026-05-05,Delivered,16551.48
+11678,7727,38,Female,Clothing,20208.71,4,Credit Card,Manila,2026-04-22,In Transit,80834.84
+11679,2565,61,Female,Clothing,8758.87,3,Cash on Delivery,Cavite,2026-01-16,Pending,26276.61
+11680,1308,36,Female,Sports,34778.06,2,Credit Card,Manila,2026-03-22,Pending,69556.12
+11681,9534,24,Female,Sports,17370.38,3,Cash on Delivery,Davao,2026-04-01,In Transit,52111.14
+11682,9627,55,Male,Books,48782.95,3,Maya,Baguio,2026-05-15,In Transit,146348.84999999998
+11683,9368,25,Female,Sports,32084.51,3,Bank Transfer,Davao,2026-05-16,Cancelled,96253.53
+11684,1138,30,Male,Home Appliances,41141.78,2,Credit Card,Cavite,2026-03-13,Cancelled,82283.56
+11685,1193,54,Male,Sports,6712.98,1,Cash on Delivery,Cavite,2026-04-06,Pending,6712.98
+11686,4257,19,Female,Beauty,43114.52,1,Credit Card,Manila,2026-04-21,In Transit,43114.52
+11687,4235,58,Male,Home Appliances,46145.58,4,Cash on Delivery,Iloilo,2026-03-23,Cancelled,184582.32
+11688,1942,28,Female,Books,24404.39,4,Cash on Delivery,Cebu,2026-02-07,In Transit,97617.56
+11689,5620,41,Male,Beauty,30352.02,2,GCash,Baguio,2026-02-23,In Transit,60704.04
+11690,6720,23,Female,Beauty,38264.01,5,GCash,Cebu,2026-03-17,Pending,191320.05000000002
+11691,7353,43,Male,Clothing,8824.45,1,GCash,Iloilo,2026-01-15,Pending,8824.45
+11692,5957,24,Male,Home Appliances,25178.05,4,Credit Card,Cavite,2026-06-27,In Transit,100712.2
+11693,4381,56,Female,Beauty,19993.29,1,Maya,Baguio,2026-04-26,Delivered,19993.29
+11694,6839,36,Male,Books,7404.06,2,Cash on Delivery,Davao,2026-01-09,Delivered,14808.12
+11695,3880,23,Male,Clothing,18439.97,2,Bank Transfer,Cavite,2026-01-08,In Transit,36879.94
+11696,5887,60,Male,Beauty,3501.8,5,GCash,Cavite,2026-04-20,Pending,17509.0
+11697,1545,46,Male,Home Appliances,1388.01,5,Credit Card,Manila,2026-05-27,Delivered,6940.05
+11698,2927,60,Male,Clothing,6844.8,2,Credit Card,Iloilo,2026-02-20,Pending,13689.6
+11699,5152,56,Female,Home Appliances,48159.44,4,Credit Card,Manila,2026-01-31,Delivered,192637.76
+11700,1004,19,Male,Home Appliances,27521.52,1,Bank Transfer,Manila,2026-04-12,In Transit,27521.52
+11701,6533,36,Male,Home Appliances,48294.53,3,Bank Transfer,Cebu,2026-01-03,Cancelled,144883.59
+11702,6378,21,Female,Clothing,21681.64,5,GCash,Cavite,2026-04-09,Cancelled,108408.2
+11703,7233,23,Female,Beauty,15659.63,3,Bank Transfer,Iloilo,2026-03-24,Pending,46978.89
+11704,3663,54,Female,Sports,25356.48,4,GCash,Manila,2026-02-12,Pending,101425.92
+11705,4326,45,Male,Electronics,22031.63,5,Bank Transfer,Davao,2026-01-29,Delivered,110158.15000000001
+11706,4659,47,Male,Beauty,5372.67,3,Bank Transfer,Baguio,2026-01-10,In Transit,16118.01
+11707,2131,24,Male,Clothing,32077.23,4,Bank Transfer,Iloilo,2026-05-20,Delivered,128308.92
+11708,5763,26,Male,Electronics,10880.31,1,GCash,Cebu,2026-02-15,In Transit,10880.31
+11709,7737,42,Female,Electronics,31017.44,4,Cash on Delivery,Iloilo,2026-01-30,In Transit,124069.76
+11710,6092,50,Female,Electronics,32545.03,5,GCash,Cavite,2026-04-04,Pending,162725.15
+11711,7022,18,Male,Sports,7686.04,2,Cash on Delivery,Cebu,2026-02-01,Cancelled,15372.08
+11712,4159,23,Male,Books,3161.35,1,Credit Card,Baguio,2026-02-16,Cancelled,3161.35
+11713,7159,35,Male,Clothing,39060.0,3,Credit Card,Davao,2026-03-29,Pending,117180.0
+11714,8318,27,Male,Sports,23044.04,5,GCash,Manila,2026-03-04,Cancelled,115220.20000000001
+11715,9445,45,Female,Sports,3002.37,2,Cash on Delivery,Iloilo,2026-06-03,Pending,6004.74
+11716,6307,28,Female,Books,49743.83,4,Cash on Delivery,Cebu,2026-05-11,Delivered,198975.32
+11717,9520,50,Male,Electronics,2983.25,2,Cash on Delivery,Baguio,2026-01-23,In Transit,5966.5
+11718,4044,18,Female,Books,34782.26,5,Credit Card,Manila,2026-03-15,Cancelled,173911.30000000002
+11719,6636,30,Male,Books,49185.58,5,GCash,Baguio,2026-02-19,Cancelled,245927.90000000002
+11720,3892,54,Male,Sports,12035.09,2,Maya,Davao,2026-06-13,Delivered,24070.18
+11721,6288,37,Female,Clothing,7198.24,4,Cash on Delivery,Manila,2026-05-04,Delivered,28792.96
+11722,6812,18,Male,Home Appliances,6157.11,2,Cash on Delivery,Manila,2026-01-13,Cancelled,12314.22
+11723,1654,20,Female,Books,15233.43,5,Maya,Manila,2026-05-06,Cancelled,76167.15
+11724,6481,35,Male,Books,5142.19,5,GCash,Cebu,2026-01-29,Pending,25710.949999999997
+11725,1759,58,Female,Electronics,34638.85,3,Cash on Delivery,Manila,2026-06-15,Pending,103916.54999999999
+11726,7782,31,Male,Electronics,3208.36,3,GCash,Baguio,2026-05-01,Cancelled,9625.08
+11727,2798,48,Female,Sports,25520.16,1,Cash on Delivery,Cebu,2026-03-31,Pending,25520.16
+11728,6159,44,Male,Electronics,49835.17,5,Bank Transfer,Manila,2026-05-13,Delivered,249175.84999999998
+11729,9446,34,Male,Beauty,40717.12,3,Cash on Delivery,Baguio,2026-05-28,In Transit,122151.36000000002
+11730,6262,63,Female,Books,30799.45,2,Bank Transfer,Baguio,2026-03-19,Pending,61598.9
+11731,4823,46,Male,Electronics,15382.06,4,GCash,Iloilo,2026-04-19,In Transit,61528.24
+11732,2876,53,Female,Clothing,31232.4,2,Cash on Delivery,Baguio,2026-01-14,Pending,62464.8
+11733,7154,54,Female,Beauty,26399.37,4,Credit Card,Cavite,2026-05-16,Cancelled,105597.48
+11734,8787,43,Male,Sports,21361.56,3,Credit Card,Davao,2026-02-17,Pending,64084.68000000001
+11735,5516,34,Male,Home Appliances,6622.45,1,Maya,Manila,2026-05-21,In Transit,6622.45
+11736,4734,39,Male,Books,44341.55,2,Credit Card,Manila,2026-01-24,In Transit,88683.1
+11737,6972,42,Male,Books,22544.25,2,Bank Transfer,Manila,2026-03-20,Cancelled,45088.5
+11738,7639,19,Female,Clothing,9811.66,2,Credit Card,Baguio,2026-06-11,In Transit,19623.32
+11739,6356,39,Male,Home Appliances,18451.19,4,Credit Card,Baguio,2026-02-20,Cancelled,73804.76
+11740,7380,22,Male,Home Appliances,20765.07,3,Credit Card,Manila,2026-01-03,Cancelled,62295.21
+11741,2008,21,Male,Sports,41394.14,2,Cash on Delivery,Cavite,2026-05-08,In Transit,82788.28
+11742,5314,53,Female,Sports,36707.36,2,Maya,Cebu,2026-04-29,Delivered,73414.72
+11743,3508,23,Male,Beauty,38488.31,1,GCash,Cebu,2026-02-27,In Transit,38488.31
+11744,5758,38,Female,Books,650.46,1,Maya,Davao,2026-05-05,In Transit,650.46
+11745,3682,30,Male,Electronics,20866.08,3,Bank Transfer,Iloilo,2026-04-23,Pending,62598.240000000005
+11746,8311,54,Female,Sports,24119.07,3,Cash on Delivery,Davao,2026-02-24,In Transit,72357.20999999999
+11747,1989,42,Male,Clothing,1057.69,5,Cash on Delivery,Manila,2026-04-29,Pending,5288.450000000001
+11748,9446,43,Male,Clothing,13064.68,1,Credit Card,Manila,2026-04-30,Pending,13064.68
+11749,5711,56,Female,Clothing,38038.46,5,Credit Card,Manila,2026-03-21,In Transit,190192.3
+11750,7479,37,Male,Sports,6941.77,4,Bank Transfer,Iloilo,2026-02-11,Cancelled,27767.08
+11751,7964,50,Male,Sports,26811.98,5,Cash on Delivery,Baguio,2026-01-21,Delivered,134059.9
+11752,9075,31,Male,Clothing,10838.57,2,GCash,Iloilo,2026-01-10,In Transit,21677.14
+11753,5452,53,Female,Sports,704.83,5,Maya,Davao,2026-02-26,In Transit,3524.15
+11754,9447,34,Male,Electronics,12135.95,3,Cash on Delivery,Baguio,2026-06-02,Cancelled,36407.850000000006
+11755,2007,38,Female,Electronics,48796.1,4,GCash,Baguio,2026-02-25,Pending,195184.4
+11756,7496,63,Female,Beauty,40096.7,2,GCash,Davao,2026-02-07,Cancelled,80193.4
+11757,8688,33,Female,Books,47982.87,5,Maya,Baguio,2026-03-27,Cancelled,239914.35
+11758,4908,63,Male,Electronics,24443.92,4,GCash,Cebu,2026-04-23,Pending,97775.68
+11759,3803,33,Female,Beauty,5575.84,4,Bank Transfer,Davao,2026-04-22,In Transit,22303.36
+11760,5379,37,Female,Home Appliances,27443.18,2,GCash,Davao,2026-06-24,Cancelled,54886.36
+11761,1098,46,Male,Books,22773.43,5,Bank Transfer,Cebu,2026-02-23,Cancelled,113867.15
+11762,9388,45,Female,Electronics,42233.42,4,GCash,Iloilo,2026-02-15,In Transit,168933.68
+11763,1877,25,Female,Home Appliances,4994.32,4,Credit Card,Iloilo,2026-01-04,In Transit,19977.28
+11764,2868,41,Male,Beauty,24463.23,1,GCash,Iloilo,2026-06-20,Delivered,24463.23
+11765,3665,20,Male,Electronics,7587.43,4,Bank Transfer,Baguio,2026-03-03,Cancelled,30349.72
+11766,2388,42,Female,Electronics,16301.33,1,GCash,Cebu,2026-05-04,Delivered,16301.33
+11767,3415,36,Male,Sports,36894.12,5,GCash,Davao,2026-05-08,Pending,184470.6
+11768,9761,50,Male,Home Appliances,23853.3,5,GCash,Davao,2026-04-22,In Transit,119266.5
+11769,3637,19,Male,Electronics,18856.83,5,Bank Transfer,Davao,2026-03-26,In Transit,94284.15000000001
+11770,8242,32,Female,Clothing,19784.37,3,GCash,Baguio,2026-01-04,Delivered,59353.11
+11771,9613,39,Female,Sports,23026.39,5,Maya,Baguio,2026-03-06,Cancelled,115131.95
+11772,3883,27,Male,Sports,39272.33,4,Maya,Cavite,2026-03-03,Pending,157089.32
+11773,2204,35,Female,Electronics,44615.03,2,Bank Transfer,Iloilo,2026-03-31,Cancelled,89230.06
+11774,1544,39,Male,Sports,47771.2,1,Credit Card,Cavite,2026-04-30,Cancelled,47771.2
+11775,2223,63,Male,Books,39366.48,3,Maya,Cavite,2026-05-10,Delivered,118099.44
+11776,4172,44,Male,Home Appliances,15838.8,5,Cash on Delivery,Baguio,2026-05-17,Cancelled,79194.0
+11777,9959,30,Male,Books,34437.92,5,Maya,Iloilo,2026-02-14,Delivered,172189.59999999998
+11778,7450,50,Male,Beauty,21936.4,2,Cash on Delivery,Iloilo,2026-05-26,In Transit,43872.8
+11779,7520,22,Female,Books,12808.06,2,Bank Transfer,Davao,2026-04-22,In Transit,25616.12
+11780,1654,43,Female,Clothing,42059.49,3,Credit Card,Baguio,2026-06-25,In Transit,126178.47
+11781,7821,30,Female,Sports,2017.47,1,Cash on Delivery,Iloilo,2026-02-11,Pending,2017.47
+11782,3446,44,Female,Sports,45097.92,5,Cash on Delivery,Cavite,2026-02-10,Pending,225489.59999999998
+11783,6892,31,Male,Clothing,23127.73,3,Maya,Cebu,2026-03-30,Cancelled,69383.19
+11784,9412,41,Male,Sports,31896.35,4,Cash on Delivery,Cebu,2026-02-11,Delivered,127585.4
+11785,4666,20,Female,Books,33001.76,4,Bank Transfer,Baguio,2026-02-04,Cancelled,132007.04
+11786,5277,64,Female,Beauty,44766.38,3,Bank Transfer,Davao,2026-06-15,In Transit,134299.13999999998
+11787,5402,47,Male,Electronics,31869.82,5,Bank Transfer,Davao,2026-03-08,Cancelled,159349.1
+11788,3569,52,Male,Clothing,30735.29,3,Maya,Iloilo,2026-02-10,Cancelled,92205.87
+11789,6515,31,Male,Books,3425.94,5,Credit Card,Baguio,2026-04-09,Cancelled,17129.7
+11790,4985,29,Female,Books,25968.56,2,Maya,Cebu,2026-02-19,In Transit,51937.12
+11791,9167,45,Male,Books,7593.43,3,Bank Transfer,Cavite,2026-04-14,Delivered,22780.29
+11792,8448,61,Male,Electronics,36897.95,5,Maya,Iloilo,2026-03-27,Cancelled,184489.75
+11793,5310,46,Female,Home Appliances,25659.87,3,Bank Transfer,Cavite,2026-03-20,In Transit,76979.61
+11794,4019,60,Female,Sports,34043.37,3,GCash,Iloilo,2026-02-14,Pending,102130.11000000002
+11795,4681,34,Female,Sports,2179.48,5,GCash,Manila,2026-05-27,Delivered,10897.4
+11796,5196,57,Male,Beauty,4331.12,5,Cash on Delivery,Cavite,2026-04-16,In Transit,21655.6
+11797,1572,38,Male,Home Appliances,35844.54,1,Credit Card,Baguio,2026-05-25,Cancelled,35844.54
+11798,5753,40,Female,Sports,3697.01,3,GCash,Cavite,2026-05-02,In Transit,11091.03
+11799,8082,37,Male,Beauty,3655.71,4,Bank Transfer,Cavite,2026-03-18,Delivered,14622.84
+11800,5002,28,Male,Beauty,704.21,3,Maya,Iloilo,2026-02-25,Cancelled,2112.63
+11801,6629,51,Male,Books,47829.42,3,Maya,Cebu,2026-04-22,Pending,143488.26
+11802,9417,27,Female,Clothing,36901.67,5,Cash on Delivery,Manila,2026-04-03,Pending,184508.34999999998
+11803,5200,27,Female,Books,17727.25,3,Maya,Cavite,2026-02-10,Pending,53181.75
+11804,2997,60,Male,Electronics,14897.13,3,GCash,Cebu,2026-06-19,In Transit,44691.39
+11805,9963,23,Male,Sports,17550.19,4,Maya,Davao,2026-01-06,Delivered,70200.76
+11806,8422,53,Male,Beauty,38755.21,5,GCash,Manila,2026-04-08,Pending,193776.05
+11807,5524,41,Male,Clothing,33102.39,3,GCash,Manila,2026-03-14,Cancelled,99307.17
+11808,9625,29,Female,Sports,9341.26,2,Credit Card,Iloilo,2026-06-17,Cancelled,18682.52
+11809,4407,60,Female,Beauty,8788.06,1,Cash on Delivery,Cavite,2026-02-10,Cancelled,8788.06
+11810,7731,40,Male,Beauty,5009.94,4,Bank Transfer,Davao,2026-01-09,In Transit,20039.76
+11811,8795,44,Male,Books,33049.11,3,GCash,Iloilo,2026-01-08,Delivered,99147.33
+11812,3793,62,Female,Clothing,38242.2,2,Cash on Delivery,Baguio,2026-06-21,Delivered,76484.4
+11813,8334,54,Male,Clothing,13325.82,3,Bank Transfer,Cebu,2026-04-14,Pending,39977.46
+11814,3911,23,Female,Sports,1145.15,3,Maya,Cebu,2026-01-13,Delivered,3435.4500000000003
+11815,8952,18,Male,Beauty,4200.37,5,Cash on Delivery,Iloilo,2026-01-19,Cancelled,21001.85
+11816,3415,23,Female,Clothing,48396.22,5,Cash on Delivery,Cebu,2026-04-08,Cancelled,241981.1
+11817,1250,39,Male,Clothing,14842.69,5,Cash on Delivery,Cavite,2026-04-06,In Transit,74213.45
+11818,5951,58,Male,Sports,38484.24,2,Maya,Cebu,2026-02-18,Cancelled,76968.48
+11819,9098,41,Female,Books,31270.71,3,Maya,Cavite,2026-04-10,Delivered,93812.13
+11820,6289,42,Female,Home Appliances,19158.79,1,Cash on Delivery,Baguio,2026-03-23,Cancelled,19158.79
+11821,9102,32,Male,Electronics,10363.79,4,Credit Card,Davao,2026-06-07,Pending,41455.16
+11822,8257,43,Male,Home Appliances,6157.18,5,GCash,Manila,2026-03-07,In Transit,30785.9
+11823,6565,25,Female,Clothing,30789.15,5,Maya,Iloilo,2026-04-01,In Transit,153945.75
+11824,7437,41,Female,Beauty,38754.23,3,Credit Card,Iloilo,2026-02-28,Delivered,116262.69
+11825,2173,55,Male,Electronics,32230.82,3,Maya,Cavite,2026-02-22,Cancelled,96692.45999999999
+11826,9624,23,Male,Electronics,26562.08,2,Cash on Delivery,Baguio,2026-02-21,Cancelled,53124.16
+11827,1835,52,Female,Beauty,2193.37,2,Credit Card,Baguio,2026-03-22,Delivered,4386.74
+11828,3262,59,Female,Electronics,48427.59,5,Bank Transfer,Manila,2026-06-08,Delivered,242137.94999999998
+11829,5567,18,Female,Beauty,39955.84,3,GCash,Davao,2026-01-15,Pending,119867.51999999999
+11830,4815,63,Female,Electronics,14711.82,1,GCash,Iloilo,2026-05-01,Delivered,14711.82
+11831,1246,53,Female,Sports,49000.52,4,Maya,Cavite,2026-05-28,Cancelled,196002.08
+11832,3429,29,Male,Sports,30133.89,3,GCash,Baguio,2026-01-05,Pending,90401.67
+11833,6287,55,Male,Home Appliances,29162.89,3,Bank Transfer,Iloilo,2026-05-15,In Transit,87488.67
+11834,3607,28,Female,Electronics,37428.85,2,Credit Card,Cavite,2026-01-18,Cancelled,74857.7
+11835,6930,29,Male,Books,40607.31,4,Credit Card,Cebu,2026-02-25,In Transit,162429.24
+11836,5022,59,Male,Beauty,32858.28,5,Cash on Delivery,Iloilo,2026-03-16,In Transit,164291.4
+11837,5784,56,Female,Electronics,6491.98,3,Credit Card,Davao,2026-04-06,In Transit,19475.94
+11838,7617,24,Male,Sports,16979.55,5,Maya,Cavite,2026-04-24,Cancelled,84897.75
+11839,4151,28,Male,Sports,46411.37,3,Bank Transfer,Davao,2026-04-11,In Transit,139234.11000000002
+11840,6580,53,Male,Beauty,11308.32,5,Cash on Delivery,Iloilo,2026-06-22,Cancelled,56541.6
+11841,8054,48,Female,Books,18671.13,4,Maya,Cebu,2026-01-28,In Transit,74684.52
+11842,8706,50,Female,Electronics,21660.64,2,Maya,Davao,2026-02-19,Delivered,43321.28
+11843,8619,30,Male,Electronics,22026.31,4,Maya,Baguio,2026-01-02,Delivered,88105.24
+11844,5573,35,Male,Books,30685.69,1,GCash,Cavite,2026-03-09,Cancelled,30685.69
+11845,4491,58,Male,Books,47159.48,2,Maya,Iloilo,2026-05-08,In Transit,94318.96
+11846,1706,41,Male,Books,12110.57,4,GCash,Cebu,2026-03-18,In Transit,48442.28
+11847,7997,26,Male,Sports,6162.92,1,Credit Card,Baguio,2026-01-24,In Transit,6162.92
+11848,6233,48,Male,Beauty,9953.78,3,GCash,Iloilo,2026-04-22,Delivered,29861.340000000004
+11849,9945,58,Female,Books,44357.55,3,Maya,Cebu,2026-06-25,In Transit,133072.65000000002
+11850,6755,27,Male,Beauty,32325.96,5,Bank Transfer,Baguio,2026-06-22,In Transit,161629.8
+11851,7960,19,Male,Home Appliances,14366.75,2,Bank Transfer,Davao,2026-04-29,Cancelled,28733.5
+11852,9779,55,Female,Electronics,40815.75,3,Credit Card,Iloilo,2026-02-05,In Transit,122447.25
+11853,2334,32,Male,Electronics,43082.36,2,Maya,Iloilo,2026-01-02,Delivered,86164.72
+11854,6588,20,Male,Clothing,42341.07,3,GCash,Davao,2026-05-07,In Transit,127023.20999999999
+11855,2847,60,Male,Home Appliances,45954.43,5,Bank Transfer,Manila,2026-04-15,Delivered,229772.15
+11856,7851,48,Male,Books,12686.83,4,Cash on Delivery,Baguio,2026-01-18,Delivered,50747.32
+11857,8211,23,Female,Books,37776.59,5,Maya,Davao,2026-06-26,Pending,188882.94999999998
+11858,8865,20,Male,Sports,23080.92,1,Maya,Iloilo,2026-01-08,Delivered,23080.92
+11859,4317,28,Female,Home Appliances,42115.73,3,Cash on Delivery,Baguio,2026-01-15,Pending,126347.19
+11860,7811,32,Male,Books,36451.68,1,Bank Transfer,Baguio,2026-05-25,Pending,36451.68
+11861,1164,62,Male,Clothing,38844.73,1,Cash on Delivery,Manila,2026-01-23,In Transit,38844.73
+11862,8060,45,Female,Beauty,32842.48,2,Credit Card,Iloilo,2026-04-03,Pending,65684.96
+11863,4057,27,Male,Electronics,8953.7,3,GCash,Cebu,2026-06-04,Cancelled,26861.100000000002
+11864,5428,55,Female,Home Appliances,27296.84,1,GCash,Manila,2026-06-14,Delivered,27296.84
+11865,1402,64,Female,Electronics,49235.02,4,Bank Transfer,Manila,2026-02-18,Cancelled,196940.08
+11866,9605,24,Female,Beauty,46875.66,1,Cash on Delivery,Cebu,2026-03-05,Pending,46875.66
+11867,9236,32,Male,Home Appliances,2254.37,4,Maya,Cebu,2026-02-03,In Transit,9017.48
+11868,7349,35,Male,Beauty,8324.26,2,Maya,Manila,2026-01-18,Delivered,16648.52
+11869,5157,35,Male,Books,6673.27,1,Maya,Baguio,2026-03-05,Cancelled,6673.27
+11870,1867,58,Male,Books,36326.4,5,Credit Card,Davao,2026-04-16,In Transit,181632.0
+11871,9210,41,Female,Books,40907.49,2,Credit Card,Davao,2026-03-15,Pending,81814.98
+11872,1364,19,Male,Beauty,10754.22,4,Maya,Manila,2026-04-12,In Transit,43016.88
+11873,8467,57,Male,Beauty,25342.05,2,Bank Transfer,Baguio,2026-06-21,Cancelled,50684.1
+11874,7571,37,Female,Beauty,42051.08,1,Credit Card,Cebu,2026-01-17,In Transit,42051.08
+11875,1579,51,Female,Electronics,36666.8,3,Credit Card,Cavite,2026-05-21,Cancelled,110000.40000000001
+11876,8674,60,Male,Beauty,27157.64,3,GCash,Manila,2026-02-21,In Transit,81472.92
+11877,9737,43,Female,Books,29558.35,4,GCash,Iloilo,2026-06-19,Delivered,118233.4
+11878,7468,24,Female,Clothing,25467.19,4,Bank Transfer,Baguio,2026-03-05,In Transit,101868.76
+11879,5150,55,Female,Beauty,14947.67,3,Credit Card,Iloilo,2026-02-03,Delivered,44843.01
+11880,4039,47,Female,Clothing,28294.6,4,Credit Card,Iloilo,2026-04-05,Cancelled,113178.4
+11881,5137,59,Female,Books,34475.38,2,Cash on Delivery,Manila,2026-03-28,Delivered,68950.76
+11882,1452,22,Male,Beauty,43678.81,5,Bank Transfer,Baguio,2026-04-12,In Transit,218394.05
+11883,7537,28,Male,Electronics,31850.94,5,Bank Transfer,Iloilo,2026-06-10,Delivered,159254.69999999998
+11884,2381,18,Male,Electronics,38079.96,2,Cash on Delivery,Baguio,2026-05-20,Cancelled,76159.92
+11885,9154,51,Male,Clothing,8087.57,5,Cash on Delivery,Davao,2026-03-17,In Transit,40437.85
+11886,2467,18,Male,Sports,23131.72,1,GCash,Cavite,2026-01-19,Delivered,23131.72
+11887,3738,36,Male,Electronics,565.65,2,Bank Transfer,Iloilo,2026-05-17,Delivered,1131.3
+11888,8572,19,Male,Electronics,12409.28,4,Bank Transfer,Iloilo,2026-03-15,Pending,49637.12
+11889,7747,38,Female,Electronics,36350.44,2,Cash on Delivery,Baguio,2026-05-25,Delivered,72700.88
+11890,1880,37,Male,Books,49591.32,3,Maya,Cavite,2026-02-19,Pending,148773.96
+11891,4149,40,Male,Electronics,5048.99,4,Maya,Davao,2026-02-08,Cancelled,20195.96
+11892,9276,38,Male,Home Appliances,20134.57,3,GCash,Iloilo,2026-06-18,Pending,60403.71
+11893,8892,41,Female,Beauty,40023.54,4,Maya,Manila,2026-05-18,Cancelled,160094.16
+11894,5144,21,Male,Electronics,10281.38,5,Maya,Baguio,2026-01-12,Delivered,51406.899999999994
+11895,2168,29,Male,Sports,27798.74,2,Maya,Baguio,2026-03-20,Delivered,55597.48
+11896,4129,39,Female,Sports,36680.26,1,Credit Card,Iloilo,2026-01-15,Pending,36680.26
+11897,4645,37,Male,Electronics,30837.67,4,GCash,Davao,2026-01-28,Cancelled,123350.68
+11898,3526,35,Male,Electronics,9482.43,4,Cash on Delivery,Iloilo,2026-05-12,Delivered,37929.72
+11899,4516,18,Female,Home Appliances,17833.69,3,Maya,Cebu,2026-02-05,Pending,53501.06999999999
+11900,4367,47,Male,Electronics,39211.21,5,Credit Card,Iloilo,2026-04-29,Pending,196056.05
+11901,8338,50,Female,Electronics,27755.9,3,Maya,Cavite,2026-03-06,Pending,83267.70000000001
+11902,4555,41,Male,Beauty,360.96,3,Credit Card,Cavite,2026-04-08,Delivered,1082.8799999999999
+11903,6111,31,Male,Sports,38073.44,5,GCash,Cebu,2026-02-16,Cancelled,190367.2
+11904,7752,53,Male,Home Appliances,1862.04,1,Maya,Cavite,2026-03-22,Delivered,1862.04
+11905,1445,22,Female,Sports,37312.12,3,Credit Card,Cavite,2026-02-08,In Transit,111936.36000000002
+11906,7364,28,Female,Home Appliances,10203.78,3,Bank Transfer,Manila,2026-02-07,In Transit,30611.340000000004
+11907,4626,41,Female,Sports,47907.87,4,Bank Transfer,Baguio,2026-02-13,Delivered,191631.48
+11908,5016,48,Male,Electronics,18460.24,5,Credit Card,Cavite,2026-06-28,Cancelled,92301.20000000001
+11909,4875,30,Male,Sports,16413.89,2,Maya,Baguio,2026-04-07,Pending,32827.78
+11910,6497,33,Female,Sports,7529.51,1,Maya,Davao,2026-05-04,In Transit,7529.51
+11911,7238,41,Female,Home Appliances,15349.65,1,GCash,Iloilo,2026-01-26,In Transit,15349.65
+11912,1261,30,Male,Clothing,43844.87,5,GCash,Manila,2026-06-13,Delivered,219224.35
+11913,5992,41,Male,Home Appliances,49817.08,4,Cash on Delivery,Cebu,2026-04-07,In Transit,199268.32
+11914,5025,43,Male,Home Appliances,18478.65,4,GCash,Davao,2026-01-01,In Transit,73914.6
+11915,9283,19,Male,Home Appliances,22485.67,5,Maya,Manila,2026-02-22,Pending,112428.34999999999
+11916,5222,33,Female,Books,36131.34,4,Cash on Delivery,Manila,2026-01-06,Pending,144525.36
+11917,5175,55,Male,Books,44321.17,1,GCash,Cebu,2026-02-06,Cancelled,44321.17
+11918,4443,63,Male,Books,29692.91,1,Credit Card,Cebu,2026-01-02,In Transit,29692.91
+11919,6011,18,Male,Home Appliances,19637.13,2,Bank Transfer,Baguio,2026-05-03,Cancelled,39274.26
+11920,1693,28,Male,Clothing,20689.83,5,GCash,Iloilo,2026-03-10,Cancelled,103449.15000000001
+11921,9347,52,Male,Home Appliances,34811.35,3,GCash,Davao,2026-06-18,Pending,104434.04999999999
+11922,2812,60,Male,Electronics,260.59,3,Credit Card,Iloilo,2026-06-28,Pending,781.77
+11923,6724,46,Male,Clothing,31017.51,2,Maya,Davao,2026-06-24,Delivered,62035.02
+11924,2407,54,Female,Books,17839.1,2,Credit Card,Manila,2026-01-13,Pending,35678.2
+11925,9032,34,Female,Sports,39730.45,4,GCash,Cavite,2026-03-10,Cancelled,158921.8
+11926,2410,56,Female,Sports,4740.23,2,Maya,Cavite,2026-03-07,In Transit,9480.46
+11927,4497,59,Male,Beauty,29451.29,2,Cash on Delivery,Cebu,2026-02-28,Cancelled,58902.58
+11928,5372,45,Female,Clothing,24100.55,3,GCash,Cebu,2026-03-09,Cancelled,72301.65
+11929,8394,46,Male,Books,32152.04,4,Credit Card,Manila,2026-02-28,Cancelled,128608.16
+11930,1551,60,Male,Clothing,3336.19,2,Cash on Delivery,Manila,2026-04-27,Pending,6672.38
+11931,5332,20,Male,Clothing,29041.19,2,Bank Transfer,Davao,2026-01-10,Cancelled,58082.38
+11932,1997,27,Male,Sports,28118.08,4,Cash on Delivery,Manila,2026-05-21,Delivered,112472.32
+11933,5076,59,Female,Home Appliances,28076.94,5,Credit Card,Davao,2026-05-10,In Transit,140384.69999999998
+11934,7099,31,Male,Electronics,30214.03,4,Cash on Delivery,Iloilo,2026-01-15,Pending,120856.12
+11935,6555,29,Male,Beauty,33855.75,3,Credit Card,Cebu,2026-02-15,Cancelled,101567.25
+11936,5052,64,Female,Books,40268.95,5,GCash,Cebu,2026-05-18,Delivered,201344.75
+11937,6303,59,Female,Clothing,13564.05,1,Maya,Cavite,2026-05-30,In Transit,13564.05
+11938,9118,47,Female,Beauty,41269.97,4,Bank Transfer,Cavite,2026-03-30,Cancelled,165079.88
+11939,7102,49,Male,Clothing,24962.96,3,Maya,Cebu,2026-03-18,In Transit,74888.88
+11940,6490,49,Female,Sports,3945.21,5,Maya,Iloilo,2026-05-16,Pending,19726.05
+11941,9564,59,Male,Electronics,3021.69,4,Maya,Iloilo,2026-05-29,Pending,12086.76
+11942,6616,49,Male,Sports,16778.49,2,Credit Card,Baguio,2026-05-30,Delivered,33556.98
+11943,3248,43,Female,Beauty,39266.36,4,Credit Card,Davao,2026-04-20,Pending,157065.44
+11944,1848,18,Female,Books,35413.28,1,Bank Transfer,Cavite,2026-04-07,Delivered,35413.28
+11945,7354,59,Female,Clothing,39451.89,4,Credit Card,Davao,2026-02-14,Cancelled,157807.56
+11946,9695,19,Male,Electronics,25911.73,5,Credit Card,Cavite,2026-04-01,In Transit,129558.65
+11947,9070,34,Male,Sports,22065.93,5,Credit Card,Baguio,2026-06-17,Pending,110329.65
+11948,9894,47,Male,Beauty,7457.88,4,Credit Card,Cebu,2026-04-24,In Transit,29831.52
+11949,4625,56,Male,Sports,16476.82,5,GCash,Davao,2026-05-30,In Transit,82384.1
+11950,1314,24,Male,Clothing,21757.57,2,Bank Transfer,Cavite,2026-06-07,Cancelled,43515.14
+11951,3376,44,Male,Clothing,4521.16,4,Credit Card,Davao,2026-03-14,Cancelled,18084.64
+11952,5378,26,Female,Books,11108.54,2,Bank Transfer,Cebu,2026-06-22,Pending,22217.08
+11953,9449,39,Male,Electronics,29951.44,2,Cash on Delivery,Manila,2026-02-04,Cancelled,59902.88
+11954,1574,51,Female,Home Appliances,36809.59,3,GCash,Cavite,2026-02-11,In Transit,110428.76999999999
+11955,6585,63,Female,Sports,49917.54,4,Credit Card,Manila,2026-05-13,Delivered,199670.16
+11956,6492,18,Female,Clothing,46662.36,5,GCash,Baguio,2026-01-27,Delivered,233311.8
+11957,9949,26,Female,Beauty,32164.0,2,GCash,Iloilo,2026-02-01,Delivered,64328.0
+11958,3810,37,Female,Sports,21120.28,3,Cash on Delivery,Davao,2026-05-16,Pending,63360.84
+11959,9134,36,Male,Books,31845.25,4,Bank Transfer,Cavite,2026-04-13,Cancelled,127381.0
+11960,6670,53,Male,Books,39304.02,4,GCash,Davao,2026-03-26,Cancelled,157216.08
+11961,8715,57,Male,Clothing,6004.98,1,Maya,Baguio,2026-05-26,Cancelled,6004.98
+11962,7567,62,Male,Clothing,20554.25,1,Cash on Delivery,Baguio,2026-03-19,Cancelled,20554.25
+11963,4459,21,Female,Clothing,42006.13,2,Maya,Davao,2026-05-23,In Transit,84012.26
+11964,7117,26,Female,Home Appliances,19253.26,1,Cash on Delivery,Cavite,2026-06-03,Delivered,19253.26
+11965,4992,58,Female,Clothing,28636.43,2,Maya,Cebu,2026-02-13,In Transit,57272.86
+11966,8837,39,Male,Sports,29429.69,5,Maya,Cebu,2026-02-01,Pending,147148.44999999998
+11967,1203,35,Male,Sports,9305.37,2,GCash,Iloilo,2026-01-28,Delivered,18610.74
+11968,3775,29,Male,Electronics,18175.55,1,GCash,Davao,2026-06-16,Delivered,18175.55
+11969,2992,59,Male,Beauty,16792.11,5,Cash on Delivery,Davao,2026-06-09,In Transit,83960.55
+11970,3243,60,Female,Clothing,1407.22,1,Bank Transfer,Cavite,2026-03-18,Pending,1407.22
+11971,9498,56,Female,Sports,1307.17,2,GCash,Davao,2026-01-18,Pending,2614.34
+11972,2687,26,Male,Sports,41601.68,3,GCash,Cavite,2026-04-13,Delivered,124805.04000000001
+11973,5109,23,Male,Sports,13726.23,4,Credit Card,Davao,2026-03-11,Cancelled,54904.92
+11974,2860,36,Female,Home Appliances,25952.13,1,GCash,Baguio,2026-04-29,Pending,25952.13
+11975,6176,64,Female,Beauty,15006.41,2,Bank Transfer,Manila,2026-05-19,In Transit,30012.82
+11976,1722,24,Female,Books,47039.89,5,Credit Card,Davao,2026-06-09,Pending,235199.45
+11977,9971,33,Female,Sports,13038.91,1,Maya,Manila,2026-05-28,Delivered,13038.91
+11978,9720,22,Male,Clothing,21539.87,1,Maya,Cebu,2026-04-07,Cancelled,21539.87
+11979,5893,33,Female,Sports,43649.24,4,Credit Card,Iloilo,2026-06-17,Pending,174596.96
+11980,1343,18,Female,Beauty,42112.48,2,Credit Card,Cebu,2026-05-16,Delivered,84224.96
+11981,6398,54,Female,Books,9386.46,3,Credit Card,Davao,2026-02-04,Pending,28159.379999999997
+11982,9400,56,Female,Home Appliances,40151.9,5,Cash on Delivery,Cavite,2026-03-10,Cancelled,200759.5
+11983,5736,36,Male,Electronics,22963.53,2,Bank Transfer,Cebu,2026-05-06,In Transit,45927.06
+11984,4406,54,Male,Clothing,24200.15,5,Bank Transfer,Baguio,2026-04-09,Delivered,121000.75
+11985,1919,34,Male,Electronics,6760.65,1,Maya,Manila,2026-03-19,Delivered,6760.65
+11986,6819,43,Male,Home Appliances,4122.02,4,Maya,Cavite,2026-05-29,Cancelled,16488.08
+11987,3044,39,Male,Beauty,36424.17,4,Maya,Cavite,2026-04-21,Delivered,145696.68
+11988,1418,25,Male,Beauty,24873.41,3,GCash,Davao,2026-06-01,Cancelled,74620.23
+11989,2749,50,Female,Home Appliances,21898.85,4,Maya,Baguio,2026-01-17,Delivered,87595.4
+11990,8378,19,Female,Sports,36502.46,1,Credit Card,Manila,2026-05-26,Cancelled,36502.46
+11991,2099,47,Female,Home Appliances,38299.09,3,Maya,Baguio,2026-05-20,Pending,114897.26999999999
+11992,4392,64,Female,Clothing,8029.52,2,Credit Card,Cebu,2026-05-24,Pending,16059.04
+11993,3772,37,Male,Books,30550.23,4,Cash on Delivery,Davao,2026-01-04,Pending,122200.92
+11994,7784,35,Female,Electronics,6854.17,3,GCash,Cavite,2026-06-11,Delivered,20562.510000000002
+11995,2545,60,Male,Electronics,37593.62,1,GCash,Cavite,2026-04-02,Cancelled,37593.62
+11996,2070,27,Female,Beauty,32882.06,5,Bank Transfer,Cebu,2026-06-23,Cancelled,164410.3
+11997,7522,41,Female,Sports,47835.07,5,Cash on Delivery,Cavite,2026-03-16,In Transit,239175.35
+11998,2850,21,Female,Beauty,3541.01,1,Credit Card,Iloilo,2026-06-08,Pending,3541.01
+11999,6053,54,Male,Clothing,2947.03,1,Cash on Delivery,Davao,2026-06-02,In Transit,2947.03
+12000,3939,21,Female,Home Appliances,14181.14,5,GCash,Cebu,2026-04-13,Pending,70905.7
